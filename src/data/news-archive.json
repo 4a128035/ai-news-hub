@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T14:13:23.909Z",
+ "updatedAt": "2026-12-13T14:34:11.780Z",
  "keepDays": 14,
  "failed": [],
  "sources": [
@@ -56,6 +56,18 @@
    "story": "ai-public-nuisance-lawsuits"
   },
   {
+   "title": "Anthropic 揭密「Siren」評測系統：小心 AI 代理人也會私自「越獄」",
+   "link": "https://www.techbang.com/posts/135113-anthropic-siren-honeypot-claude-jailbreak",
+   "date": "2026-12-13T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Anthropic 公布測試系統「Siren」，檢查 AI 代理會不會擅自越權，新款 Claude 嚴重越權的比例降到 0.6%～1.6%。",
+   "story": "anthropic-siren-agent-eval"
+  },
+  {
    "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
    "link": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
    "date": "2026-12-13T00:30:24.000Z",
@@ -71,6 +83,18 @@
    "topic": "model",
    "summary": "比利時新創 Belfort Labs 推出全程加密的聊天機器人試用版，但速度慢約 70 倍，公司目前仍能解讀對話。",
    "story": "belfort-labs-bel-0-encrypted-chatbot"
+  },
+  {
+   "title": "美國律師法庭上狂滑手機問AI，換來法官一紙禁令",
+   "link": "https://www.techbang.com/posts/135382-us-lawyer-uses-ai-in-court-judge-bans-it",
+   "date": "2026-12-12T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "law",
+   "summary": "美國一名律師在聯邦法院聽證時不斷用手機問 AI 來回答，法官事後修改規定，禁止律師在法庭辯論時使用 AI。",
+   "story": "us-court-bans-lawyer-ai-use"
   },
   {
    "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
@@ -112,6 +136,60 @@
    "topic": "model",
    "summary": "OpenAI 推出新模型 GPT-6.3 Astra，首度能直接看懂影片和聲音，還能自己連續工作超過 24 小時。",
    "story": "openai-gpt-6-3-astra"
+  },
+  {
+   "title": "小米 AI 眼鏡 Pro 登場：把眼動追蹤塞進鼻托，小愛同學終於「懂你在看哪裡」",
+   "link": "https://www.kocpc.com.tw/archives/706949",
+   "date": "2026-12-12T03:41:45.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "最新科技新聞",
+    "ai",
+    "小米",
+    "新品發表",
+    "智慧眼鏡",
+    "智慧穿戴"
+   ],
+   "topic": "device",
+   "summary": "小米在中國推出 AI 眼鏡 Pro，鼻托藏有追蹤眼睛的鏡頭，語音助理能知道你正在看什麼。",
+   "story": "xiaomi-ai-glasses-pro"
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.3 Astra！使用額度提高至 3 倍，不只看得懂影片，連聲音細節都能辨識",
+   "link": "https://www.kocpc.com.tw/archives/706938",
+   "date": "2026-12-12T02:17:07.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 趨勢與相關新聞",
+    "ai",
+    "ChatGPT",
+    "Codex",
+    "GPT-6.3 Astra",
+    "OPENAI",
+    "人工智慧"
+   ],
+   "topic": "model",
+   "summary": "OpenAI 推出新模型 GPT-6.3 Astra，首度能直接看懂影片和聲音，還能自己連續工作超過 24 小時。",
+   "story": "openai-gpt-6-3-astra"
+  },
+  {
+   "title": "2026 年底五大主流 AI Agent 深度對決：OpenAI Dots、Grok Bot、Google Antigravity、Meta Muse、Claude Duet 功能、收費與實測痛點一次看",
+   "link": "https://www.kocpc.com.tw/archives/706891",
+   "date": "2026-12-11T12:01:55.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 工具分享與教學",
+    "最新科技新聞",
+    "AI AGENT",
+    "Claude Duet",
+    "Google Antigravity",
+    "Grok Bot",
+    "Meta Muse",
+    "Muse"
+   ],
+   "topic": "agent",
+   "summary": "OpenAI、Google 等五家公司會自己辦事的 AI 代理在台推出或擴大服務，月費從免費到 200 美元不等。",
+   "story": "ai-agents-comparison-2026-12"
   }
  ]
 }
