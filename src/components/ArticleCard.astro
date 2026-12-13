@@ -1,0 +1,21 @@
+---
+// Card linking to one 新技術 article.
+import { articleUrl, type Article } from '../lib/articles'
+import { articleBadge } from '../data/updates'
+interface Props { a: Article }
+const { a } = Astro.props
+const badge = articleBadge(a.id)
+---
+
+<li>
+  <a href={articleUrl(a)} class="group flex h-full flex-col rounded-[var(--radius-card)] border border-line bg-surface p-6 shadow-[var(--shadow-soft)] transition-all hover:-translate-y-1 hover:shadow-[var(--shadow-lift)]">
+    <div class="flex items-start justify-between gap-3">
+      <span aria-hidden="true" class="grid h-14 w-14 place-items-center rounded-2xl bg-accent-soft text-3xl">{a.data.emoji}</span>
+      {badge && <span class="rounded-full bg-info-soft px-2.5 py-1 text-xs font-extrabold text-info">{badge.kind === 'new' ? '新文章' : '已更新'}</span>}
+    </div>
+    <p class="mt-4 text-sm font-extrabold text-accent">{a.data.tag}</p>
+    <p class="mt-1 text-xl font-extrabold leading-[1.4] group-hover:text-brand">{a.data.title}</p>
+    <p class="mt-2 flex-1 text-[15px] leading-[1.75] text-ink-2">{a.data.description}</p>
+    <p class="mt-4 text-sm font-bold text-ink-2">⏱️ 約 {a.data.minutes} 分鐘</p>
+  </a>
+</li>

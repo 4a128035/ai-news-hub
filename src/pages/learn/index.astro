@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import PageHero from '../../components/PageHero.astro'
+import ArticleCard from '../../components/ArticleCard.astro'
+import { getArticles } from '../../lib/articles'
+import { url } from '../../lib/url'
+
+const articles = await getArticles()
+---
+
+<BaseLayout title="新技術" description="新聞裡常出現的 AI 新技術，一篇講一個：用生活比喻、圖解和互動小實驗，白話說明它是什麼、怎麼運作、要注意什麼。">
+  <PageHero emoji="🧩" title="新技術" lead="新聞裡一直出現、卻沒人好好解釋的 AI 名詞，一篇講一個。用生活比喻、圖解和可以動手玩的小實驗，看懂它是什麼、怎麼運作、要注意什麼。" tone="accent" />
+
+  <div class="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {articles.map(a => <ArticleCard a={a} />)}
+    </ul>
+    <p class="mt-10 rounded-[var(--radius-card)] bg-surface-2 p-5 text-ink-2">
+      有新技術在新聞裡變熱門，就會新增一篇。新增和修改都記在<a class="font-bold text-brand underline underline-offset-4" href={url('updates/')}>更新紀錄</a>。
+    </p>
+  </div>
+</BaseLayout>

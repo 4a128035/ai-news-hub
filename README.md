@@ -1,15 +1,20 @@
-# AI 讀書會
+# AI 新知站
 
-iPAS AI 應用規劃師（初級）互動式學習網站：用生活比喻、互動圖解和情境小測驗，給不懂 AI 的上班族一次讀懂一個概念。
+每天自動整理的中文 AI 新聞，加上用生活比喻、圖解和互動小實驗講懂 AI 新技術的白話文章。
 
 🌐 網站：https://4a128035.github.io/AI-Application-Planner/
 
-- 〈[設計規範](https://4a128035.github.io/AI-Application-Planner/design/)〉：設計原則、色彩、字體、元件、RWD、無障礙
-- 〈[資安設計](https://4a128035.github.io/AI-Application-Planner/security/)〉：威脅模型、分層防護、已知限制
+## 網站內容
+
+| 頁面 | 內容 | 更新方式 |
+|---|---|---|
+| AI 新聞 `/news/` | 每日新聞（依 9 個主題篩選，保留 30 天） | 每天早上自動抓取 |
+| 新技術 `/learn/` | 一篇講一個 AI 技術，文末自動列出相關新聞 | 手動新增 |
+| 更新紀錄 `/updates/` | 新文章、內容修改、網站功能 | 每次內容變更時手動新增 |
 
 ## 技術
 
-Astro 7・Tailwind CSS 4・Vue 3（互動元件）・MDX（教材）・GitHub Actions → GitHub Pages
+Astro 7・Tailwind CSS 4・Vue 3（互動元件）・MDX（文章）・GitHub Actions → GitHub Pages
 
 ## 本機開發
 
@@ -22,22 +27,29 @@ npm run build     # 建置正式版到 dist/
 npm run preview   # 預覽建置結果（含 CSP）
 ```
 
-推送到 `main` 後，GitHub Actions 會先跑 `npm audit`，通過才建置並部署。
+推送到 `main` 後，GitHub Actions 會先跑 `npm audit`，通過才建置並部署。每天早上 6 點（台灣時間）另外執行 `scripts/update-news.mjs` 抓新聞，有變動就自動 commit 再部署，所以本機修改前請先 `git pull`。
 
-## 新增教學單元
+## 常見維護
 
-1. 在 `src/content/lessons/` 新增 `.mdx`，frontmatter 欄位見 `src/content.config.ts`
-   - `subject`：`l11`（科目一）或 `l12`（科目二）
-   - `code`：官方評鑑代碼，例如 `L11302`，單元會自動出現在科目總覽對應的位置
-   - `quiz`：情境題，每題 4 個選項，每個選項都要有 `why` 解析
+- **新聞分類規則**：`src/data/news-topics.ts`。依序比對標題關鍵字，第一個符合的分類勝出；`NOISE` 列出不收錄的股價與八卦字詞。封存檔保留所有 AI 標題，改規則後舊新聞會重新分類。
+- **新聞來源**：`scripts/update-news.mjs` 的 `sources`。
+- **更新紀錄**：`src/data/updates.ts`，新增或修改文章時記得加一筆（`articles` 會帶出文章的「新文章／已更新」標籤）。
+
+## 新增新技術文章
+
+1. 在 `src/content/articles/` 新增 `.mdx`，檔名就是網址，frontmatter 欄位見 `src/content.config.ts`
+   - `tag`：卡片上的短標籤，例如「AI 代理」「模型」
+   - `keywords`：標題含這些字的新聞會列在文末「相關新聞」
 2. 可用元件（在 MDX 內 import）：
-   - `<Callout type="analogy|key|trap|note">`：生活比喻／重點／考試陷阱／補充
+   - `<Callout type="analogy|key|trap|note">`：生活比喻／重點／容易搞混／補充
    - `<Misconception claim="…">`：可點開的常見誤區
    - `<DecisionTree client:visible tree={…} />`：互動判斷流程
-   - `<YouTube id="…" title="…" />`：點擊後才載入的影片
+   - `<SortGame client:visible … />`：分類小遊戲
+   - 各篇專用的互動實驗：`RagLab`、`McpFlow`、`ReactLab`、`LoraLab`
+3. 在 `src/data/updates.ts` 加一筆 `type: 'new'` 的紀錄。
 
-範例見 `src/content/lessons/ml-types.mdx`。
+範例見 `src/content/articles/rag.mdx`。
 
-## 架構與聲明
+## 授權
 
-模擬考題庫存放於私人後端（Google Apps Script＋試算表），不在本 repo 中。本站為個人學習用途，非 iPAS 官方網站；教材與示範題為自行撰寫。
+文章內容採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)。新聞只列出標題與原文連結，內容版權屬於各媒體。

@@ -1,52 +1,37 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
 import PageHero from '../components/PageHero.astro'
+import { sources } from '../lib/news'
+
+const parts = [
+  { emoji: '📰', title: '每日新聞', text: '每天早上 6 點，自動從幾家中文科技媒體的 RSS 抓取 AI 相關標題，依關鍵字分成九個主題，保留 30 天。只存標題、日期和原文連結，不轉載內文。' },
+  { emoji: '🧩', title: '新技術', text: '新聞裡一直出現的 AI 名詞，一篇講一個，用生活比喻、圖解和可以動手玩的小實驗說明。' }
+]
 
 const stack = [
-  { name: 'Astro', role: '把 Markdown 教材組成網站，只在需要互動的地方載入 JavaScript' },
+  { name: 'Astro', role: '把 Markdown 文章組成網站，只在需要互動的地方載入 JavaScript' },
   { name: 'Tailwind CSS', role: '把設計規範（色彩、字級、間距）變成可重複使用的樣式' },
-  { name: 'Vue', role: '互動元件：情境測驗、判斷流程圖、學習進度' },
-  { name: 'GitHub Actions', role: '推送後自動做安全檢查、建置、部署到 GitHub Pages' },
-  { name: 'Google Apps Script＋試算表', role: '模擬考後端：登入驗證、題庫、批改（建置中）' }
+  { name: 'Vue', role: '文章裡的互動小實驗' },
+  { name: 'GitHub Actions', role: '每天早上抓新聞；推送後自動做安全檢查、建置、部署到 GitHub Pages' }
 ]
 ---
 
-<BaseLayout title="關於本站" description="iPAS AI 應用規劃師（初級）學習網站，也是一個與 AI 協作開發的實作專案。">
-  <PageHero emoji="🎓" title="關於本站" lead="準備 iPAS AI 應用規劃師（初級）的學習網站，也是一個「與 AI 協作開發網站」的實作專案：架構、程式、設計與教材都是和 AI 程式助理 Claude Code 一起完成的。" />
+<BaseLayout title="關於本站" description="AI 新知站：每天的 AI 新聞＋白話新技術。也是一個與 AI 協作開發網站的實作專案。">
+  <PageHero emoji="📡" title="關於本站" lead="想跟上 AI 的變化，又不想每天翻好幾個網站、查一堆看不懂的名詞，所以做了這個網站。它也是一個「與 AI 協作開發網站」的實作專案：架構、程式、設計與文章都是和 AI 程式助理 Claude Code 一起完成的。" />
 
   <div class="mx-auto max-w-6xl space-y-14 px-4 pb-16 sm:px-6">
-    <section aria-labelledby="arch-title">
-      <h2 id="arch-title" class="text-2xl font-extrabold tracking-tight">系統架構</h2>
-      <p class="mt-2 max-w-2xl text-ink-2">公開的部分任何人都看得到；題庫和個人資料只存在私人後端。</p>
-
-      <div class="mt-6 grid items-stretch gap-4 lg:grid-cols-[1fr_auto_1fr_auto_1fr]">
-        <div class="rounded-[var(--radius-card)] border-2 border-brand bg-surface p-5">
-          <p class="text-sm font-extrabold text-brand">🌐 公開・GitHub Pages</p>
-          <ul class="mt-3 list-disc space-y-1 pl-5 text-[15px] leading-[1.75]">
-            <li>教學單元、互動圖解、延伸影片連結</li>
-            <li>示範測驗（瀏覽器內批改）</li>
-            <li>模擬考介面</li>
-          </ul>
-        </div>
-        <div aria-hidden="true" class="grid place-items-center text-2xl font-extrabold text-ink-2"><span class="lg:hidden">↓↑</span><span class="hidden lg:inline">⇄</span></div>
-        <div class="rounded-[var(--radius-card)] border-2 border-accent bg-surface p-5">
-          <p class="text-sm font-extrabold text-accent">🔒 私人・Google Apps Script</p>
-          <ul class="mt-3 list-disc space-y-1 pl-5 text-[15px] leading-[1.75]">
-            <li>驗證 Google 登入與使用權限</li>
-            <li>出題時不送答案</li>
-            <li>交卷後由伺服器批改、記錄</li>
-          </ul>
-        </div>
-        <div aria-hidden="true" class="grid place-items-center text-2xl font-extrabold text-ink-2"><span class="lg:hidden">↓↑</span><span class="hidden lg:inline">⇄</span></div>
-        <div class="rounded-[var(--radius-card)] border-2 border-dashed border-line bg-surface p-5">
-          <p class="text-sm font-extrabold text-ink-2">🗄️ 私人・Google 試算表</p>
-          <ul class="mt-3 list-disc space-y-1 pl-5 text-[15px] leading-[1.75]">
-            <li>題庫</li>
-            <li>授權名單</li>
-            <li>作答紀錄</li>
-          </ul>
-        </div>
-      </div>
+    <section aria-labelledby="parts-title">
+      <h2 id="parts-title" class="text-2xl font-extrabold tracking-tight">網站內容</h2>
+      <ul class="mt-6 grid gap-4 md:grid-cols-2">
+        {parts.map(p => (
+          <li class="rounded-[var(--radius-card)] border border-line bg-surface p-5 shadow-[var(--shadow-soft)]">
+            <span aria-hidden="true" class="text-3xl">{p.emoji}</span>
+            <p class="mt-3 text-lg font-extrabold">{p.title}</p>
+            <p class="mt-1 text-[15px] leading-[1.75] text-ink-2">{p.text}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-6 max-w-2xl text-ink-2">新聞來源：{sources.map(s => s.name).join('、')}。分類由關鍵字自動判斷，偶爾會分錯；股價漲跌和八卦新聞不收錄。</p>
     </section>
 
     <section aria-labelledby="stack-title">
@@ -60,6 +45,5 @@ const stack = [
         ))}
       </dl>
     </section>
-
   </div>
 </BaseLayout>

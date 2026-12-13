@@ -106,7 +106,7 @@
   }
 }
 
-/* ── Lesson prose ────────────────────────────────────────────────
+/* ── Article prose ────────────────────────────────────────────────
    Typography plugin, re-coloured with our tokens and tuned for Chinese:
    ~38 characters per line, generous line height.                     */
 @layer components {
@@ -142,4 +142,20 @@
   .lesson :where(table):not(:where(.not-prose *)) { @apply block overflow-x-auto rounded-[var(--radius-card)] border border-line; }
   .lesson :where(thead):not(:where(.not-prose *)) { @apply bg-surface-2; }
   .lesson :where(th, td):not(:where(.not-prose *)) { @apply min-w-[7em] px-4 py-3 align-top; }
+}
+
+/* ── News filter chips (AI 新聞 page) ─────────────────────────── */
+@layer components {
+  .filter-chip {
+    @apply inline-flex min-h-11 items-center whitespace-nowrap rounded-full border-2 border-line bg-surface px-4 text-sm font-bold text-ink-2 transition-colors hover:border-brand hover:text-ink;
+  }
+  .filter-chip[aria-pressed='true'] { @apply border-brand bg-brand text-on-brand; }
+}
+
+/* ── News headline row (NewsRow.astro) ───────────────────────────── */
+@layer components {
+  .news-row > a { @apply block px-4 py-3 transition-colors hover:bg-surface-2; }
+  .news-row b { @apply block font-bold leading-[1.6]; }
+  .news-row small { @apply mt-0.5 block text-xs font-bold text-ink-2; }
+  .news-row i { @apply mr-1.5 rounded-full bg-brand-soft px-2 py-0.5 not-italic text-brand; }
 }

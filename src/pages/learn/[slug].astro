@@ -1,0 +1,160 @@
+---
+import { render } from 'astro:content'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Row from '../../components/NewsRow.astro'
+import { getArticles, articleUrl, type Article } from '../../lib/articles'
+import { newsAbout } from '../../lib/news'
+import { url } from '../../lib/url'
+import { lastChange, articleBadge, fmtDate } from '../../data/updates'
+
+export async function getStaticPaths() {
+  const articles = await getArticles()
+  return articles.map(article => ({
+    params: { slug: article.id },
+    props: { article, others: articles.filter(a => a.id !== article.id) }
+  }))
+}
+
+interface Props { article: Article; others: Article[] }
+const { article, others } = Astro.props
+const { Content, headings } = await render(article)
+const d = article.data
+const changed = lastChange(article.id)
+const badge = articleBadge(article.id)
+const related = newsAbout(d.keywords)
+
+const sections = [
+  ...headings.filter(h => h.depth === 2).map(h => ({ slug: h.slug, text: h.text })),
+  ...(related.length ? [{ slug: 'related-news', text: '相關新聞' }] : [])
+]
+---
+
+<BaseLayout title={d.title} description={d.description}>
+  <!-- Reading progress: width is driven by JS through CSSOM (allowed under our CSP). -->
+  <div class="fixed inset-x-0 top-0 z-40 h-1 bg-transparent" aria-hidden="true">
+    <div data-reading-bar class="h-full origin-left scale-x-0 bg-accent"></div>
+  </div>
+
+  <!-- 58rem = 13rem TOC + 2.5rem gap + ~38-character content column, centred as one block -->
+  <div class="mx-auto max-w-[58rem] px-4 sm:px-6">
+    <header class="pb-8 pt-8 sm:pt-12">
+      <nav aria-label="麵包屑" class="mb-6 text-sm font-semibold text-ink-2">
+        <ol class="flex flex-wrap items-center gap-2">
+          <li><a class="hover:text-ink" href={url('')}>首頁</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a class="hover:text-ink" href={url('learn/')}>新技術</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="text-ink">{d.title.split('：')[0]}</li>
+        </ol>
+      </nav>
+
+      <div class="flex flex-col gap-5 sm:flex-row sm:items-center">
+        <span aria-hidden="true" class="grid h-20 w-20 flex-none place-items-center rounded-3xl bg-accent-soft text-5xl">{d.emoji}</span>
+        <div>
+          <span class="inline-flex rounded-full bg-accent-soft px-3 py-1 text-sm font-extrabold text-accent">{d.tag}</span>
+          <h1 class="mt-2 text-[28px] font-extrabold leading-tight tracking-tight sm:text-[40px]">{d.title}</h1>
+          <p class="mt-2 max-w-2xl text-ink-2">{d.description}</p>
+        </div>
+      </div>
+
+      <ul class="mt-6 flex flex-wrap gap-2 text-sm font-bold">
+        <li class="rounded-full bg-surface px-4 py-1.5 shadow-[var(--shadow-soft)]">⏱️ 約 {d.minutes} 分鐘</li>
+        <li class="rounded-full bg-surface px-4 py-1.5 shadow-[var(--shadow-soft)]">🗓️ {changed && changed.date > d.published ? `更新於 ${fmtDate(changed.date)}` : `發布於 ${fmtDate(d.published)}`}</li>
+      </ul>
+      {badge?.kind === 'updated' && (
+        <p class="mt-4 max-w-2xl rounded-[var(--radius-btn)] bg-info-soft px-4 py-3 text-[15px] leading-[1.7]">
+          <strong class="text-info">🔄 這篇在 {fmtDate(badge.update.date)} 更新了</strong>：{badge.update.title}。
+          <a class="font-bold text-brand underline underline-offset-4" href={url('updates/')}>看更新紀錄</a>
+        </p>
+      )}
+    </header>
+
+    <!-- Phone/tablet: section chips -->
+    <nav aria-label="本頁段落" class="-mx-4 mb-6 overflow-x-auto px-4 lg:hidden">
+      <ul class="flex w-max gap-2">
+        {sections.map(s => (
+          <li><a href={`#${s.slug}`} class="inline-flex min-h-11 items-center whitespace-nowrap rounded-full border border-line bg-surface px-4 text-sm font-bold">{s.text}</a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="grid gap-10 pb-16 lg:grid-cols-[13rem_minmax(0,1fr)]">
+      <aside class="hidden lg:block">
+        <nav aria-label="本頁段落" class="sticky top-24">
+          <p class="mb-3 text-xs font-extrabold uppercase tracking-widest text-ink-2">本頁重點</p>
+          <ol class="space-y-1 border-l-2 border-line">
+            {sections.map(s => (
+              <li>
+                <a href={`#${s.slug}`} data-toc={s.slug}
+                   class="-ml-0.5 block border-l-2 border-transparent py-1.5 pl-4 text-[15px] font-semibold text-ink-2 transition-colors hover:text-ink data-[active]:border-accent data-[active]:text-accent">
+                  {s.text}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="min-w-0">
+        <article class="lesson">
+          <Content />
+        </article>
+
+        {related.length > 0 && (
+          <section class="max-w-[38em]">
+            <h2 id="related-news" class="mt-14 text-2xl font-extrabold tracking-tight">相關新聞</h2>
+            <p class="mt-2 text-ink-2">最近 30 天標題提到這個技術的新聞，點標題會在新分頁開啟原文。</p>
+            <ul class="mt-4 divide-y divide-line overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface">
+              {related.map(it => <Row it={it} />)}
+            </ul>
+            <a class="mt-3 inline-block text-sm font-bold text-brand underline underline-offset-4" href={url('news/')}>看全部 AI 新聞 →</a>
+          </section>
+        )}
+
+        {others.length > 0 && (
+          <nav aria-label="其他新技術" class="mt-14 max-w-[38em]">
+            <h2 class="text-lg font-extrabold">繼續看其他技術</h2>
+            <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+              {others.slice(0, 4).map(o => (
+                <li>
+                  <a href={articleUrl(o)} class="block h-full rounded-[var(--radius-card)] border border-line bg-surface p-4 transition-shadow hover:shadow-[var(--shadow-lift)]">
+                    <span class="text-sm font-bold text-ink-2">{o.data.tag}</span>
+                    <span class="mt-1 block font-extrabold">{o.data.emoji} {o.data.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        <p class="mt-10 max-w-[38em] border-t border-line pt-4 text-sm leading-[1.7] text-ink-2">
+          © {new Date().getFullYear()} 4a128035。本文內容（文字、圖解與互動元件）採用 <a class="font-semibold text-brand underline underline-offset-4" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0（姓名標示－非商業性）</a> 授權：分享或改作時請標示出處並附上本站網址，禁止用於商業用途（包括販售）。
+        </p>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  // Reading progress bar
+  const bar = document.querySelector<HTMLElement>('[data-reading-bar]')
+  const update = () => {
+    const max = document.documentElement.scrollHeight - innerHeight
+    if (bar) bar.style.transform = `scaleX(${max > 0 ? Math.min(scrollY / max, 1) : 0})`
+  }
+  addEventListener('scroll', update, { passive: true })
+  update()
+
+  // Highlight the table-of-contents entry for the section being read
+  const links = new Map(
+    [...document.querySelectorAll<HTMLElement>('[data-toc]')].map(a => [a.dataset.toc!, a])
+  )
+  const observer = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue
+      links.forEach(a => a.removeAttribute('data-active'))
+      links.get(e.target.id)?.setAttribute('data-active', '')
+    }
+  }, { rootMargin: '-20% 0px -70% 0px' })
+  links.forEach((_, id) => { const el = document.getElementById(id); if (el) observer.observe(el) })
+</script>

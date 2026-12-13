@@ -11,18 +11,17 @@ interface Props {
   description?: string
 }
 
-const { title, description = 'iPAS AI 應用規劃師（初級）互動式學習網站：用生活比喻、圖解與情境小測驗準備考試。' } = Astro.props
-const siteName = 'AI 應用規劃師養成所'
-const tagline = '從零開始的 iPAS 初級備考'
+const { title, description = '每天自動整理的中文 AI 新聞，加上用生活比喻與互動小實驗講懂 AI 新技術的白話文章。' } = Astro.props
+const siteName = 'AI 新知站'
+const tagline = '每天的 AI 新聞＋白話新技術'
 const year = new Date().getFullYear()
 const pageTitle = title === siteName ? title : `${title}｜${siteName}`
 
 const nav = [
   { key: 'home', label: '首頁', icon: '🏠', href: url('') },
-  { key: 'l11', label: '科目一', icon: '🧠', href: url('l11/') },
-  { key: 'l12', label: '科目二', icon: '🛠️', href: url('l12/') },
   { key: 'news', label: 'AI 新聞', icon: '📡', href: url('news/') },
-  { key: 'exam', label: '模擬考', icon: '⏱️', href: url('exam/') }
+  { key: 'learn', label: '新技術', icon: '🧩', href: url('learn/') },
+  { key: 'updates', label: '更新紀錄', icon: '🗒️', href: url('updates/') }
 ]
 const path = Astro.url.pathname
 const isActive = (href: string) => (href === url('') ? path === href : path.startsWith(href))
@@ -95,13 +94,11 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
     <footer class="border-t border-line pb-28 md:pb-0">
       <div class="mx-auto grid max-w-6xl gap-6 px-4 py-10 text-sm text-ink-2 sm:px-6 md:grid-cols-[1fr_auto]">
         <p class="max-w-prose">
-          本站為個人學習用途，非 iPAS 官方網站；教材與示範題為自行撰寫。考試資訊請以
-          <a class="font-semibold text-brand underline underline-offset-4" href="https://ipd.nat.gov.tw/ipas/AIAP/" rel="noopener noreferrer" target="_blank">iPAS 官方網站</a>為準。
-          <span class="mt-2 block">© {year} 4a128035。本站教材採用 <a class="font-semibold text-brand underline underline-offset-4" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0（姓名標示－非商業性）</a> 授權：歡迎分享與改作，但須標示出處，且不得用於商業用途。</span>
+          本站為個人學習用途。新聞只列出標題與原文連結，內容版權屬於各媒體；新技術文章為自行撰寫。
+          <span class="mt-2 block">© {year} 4a128035。本站文章採用 <a class="font-semibold text-brand underline underline-offset-4" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0（姓名標示－非商業性）</a> 授權：歡迎分享與改作，但須標示出處，且不得用於商業用途。</span>
         </p>
         <ul class="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
-          <li><a class="hover:text-ink" href={url('updates/')}>更新紀錄</a></li>
-          <li><a class="hover:text-ink" href={url('about/')}>關於本站</a></li>
+                    <li><a class="hover:text-ink" href={url('about/')}>關於本站</a></li>
           <li><a class="hover:text-ink" href="https://github.com/4a128035/AI-Application-Planner" rel="noopener noreferrer" target="_blank">GitHub</a></li>
         </ul>
       </div>
@@ -109,7 +106,7 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
 
     <!-- Phone: app-style bottom tab bar (thumb reach). Desktop uses the header nav. -->
     <nav aria-label="主選單" class="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface/95 backdrop-blur md:hidden pb-[env(safe-area-inset-bottom)]">
-      <ul class="mx-auto grid max-w-md grid-cols-5">
+      <ul class="mx-auto grid max-w-md grid-cols-4">
         {nav.map(item => (
           <li>
             <a
