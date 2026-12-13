@@ -3,14 +3,19 @@
 export type UpdateType = 'new' | 'update' | 'fix' | 'site'
 export interface Update { date: string; type: UpdateType; title: string; detail: string }
 
-export const typeLabel: Record<UpdateType, { text: string; emoji: string; cls: string }> = {
-  new: { text: '新文章', emoji: '🆕', cls: 'bg-info-soft text-info' },
-  update: { text: '內容更新', emoji: '🔄', cls: 'bg-ok-soft text-ok' },
-  fix: { text: '修正', emoji: '🔧', cls: 'bg-warn-soft text-warn' },
-  site: { text: '網站功能', emoji: '✨', cls: 'bg-surface-2 text-ink-2' }
+// Each type's icon in Icon.astro has the type's own name.
+export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
+  new: { text: '新文章', cls: 'bg-info-soft text-info' },
+  update: { text: '內容更新', cls: 'bg-ok-soft text-ok' },
+  fix: { text: '修正', cls: 'bg-warn-soft text-warn' },
+  site: { text: '網站功能', cls: 'bg-surface-2 text-ink-2' }
 }
 
 export const updates: Update[] = [
+  {
+    date: '2026-12-13', type: 'site', title: '「關於」與「更新紀錄」換上新圖示',
+    detail: '這兩頁的表情符號也換成和主題相同的未來科技風線條圖示，整個網站的圖示風格統一。'
+  },
   {
     date: '2026-12-13', type: 'site', title: '整個網站改成未來科技風',
     detail: '預設改成深色模式：深藍黑底、霓虹青與洋紅配色，背景有淡淡的網格與光暈；上方選單列改成半透明深色玻璃，底部一條霓虹漸層線；卡片滑過會發光，英文與數字改用較有科技感的字型。想要淺色的話，按右上角的切換按鈕即可，網站會記住你的選擇。'

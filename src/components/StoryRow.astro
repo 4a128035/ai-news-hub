@@ -3,7 +3,7 @@
 // a 🔥 badge when several media reported it, links to their reports, and 名詞小卡 buttons.
 import type { Story } from '../lib/news'
 import { url } from '../lib/url'
-import TopicIcon from './TopicIcon.astro'
+import Icon from './Icon.astro'
 interface Props { story: Story; showTopic?: boolean; showDay?: boolean }
 const { story, showTopic = true, showDay = false } = Astro.props
 const { main, others, sourceCount, terms } = story
@@ -13,7 +13,7 @@ const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12:
 <li class="story">
   <a class="story-title" href={main.link} target="_blank" rel="noopener noreferrer">{main.title}<span class="sr-only">（在新分頁開啟）</span></a>
   <p class="story-meta">
-    {showTopic && <a class={`story-topic t-${main.topic.id}`} href={url(`topic/${main.topic.id}/`)}><TopicIcon id={main.topic.id} class="-mt-0.5 align-middle" /> {main.topic.name}</a>}
+    {showTopic && <a class={`story-topic t-${main.topic.id}`} href={url(`topic/${main.topic.id}/`)}><Icon name={main.topic.id} class="-mt-0.5 align-middle" /> {main.topic.name}</a>}
     <span>{when}・{main.source}</span>
     {sourceCount > 1 && <span class="story-hot"><span aria-hidden="true">🔥</span> {sourceCount} 家媒體報導</span>}
   </p>

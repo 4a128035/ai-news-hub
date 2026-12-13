@@ -1,7 +1,7 @@
 ---
 // One 熱門新聞 entry in the sidebar: a small topic-colour tile, the headline and how many media covered it.
 import type { Story } from '../lib/news'
-import TopicIcon from './TopicIcon.astro'
+import Icon from './Icon.astro'
 interface Props { story: Story }
 const { main, sourceCount } = Astro.props.story
 const day = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', month: 'numeric', day: 'numeric' }).format(new Date(main.date))
@@ -9,7 +9,7 @@ const day = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', month: '
 
 <li class:list={['py-3', `t-${main.topic.id}`]}>
   <a href={main.link} target="_blank" rel="noopener noreferrer" class="group grid grid-cols-[3.5rem_1fr] gap-3">
-    <span class="card-cover h-14 rounded-xl text-2xl" aria-hidden="true"><TopicIcon id={main.topic.id} /></span>
+    <span class="card-cover h-14 rounded-xl text-2xl" aria-hidden="true"><Icon name={main.topic.id} /></span>
     <span>
       <span class="block text-[15px] font-bold leading-[1.55] group-hover:underline">{main.title}<span class="sr-only">（在新分頁開啟）</span></span>
       <span class="mt-1 block text-xs font-bold text-ink-2">{day}・<span class="text-accent">🔥 {sourceCount} 家媒體</span></span>

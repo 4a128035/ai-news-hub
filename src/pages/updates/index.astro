@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import PageHero from '../../components/PageHero.astro'
+import Icon from '../../components/Icon.astro'
 import { updates, typeLabel, fmtDate } from '../../data/updates'
 
 const months: { month: string; list: typeof updates }[] = []
@@ -12,7 +13,7 @@ for (const u of updates) {
 ---
 
 <BaseLayout title="更新紀錄" description="網站修改過的內容與新功能，依時間排列。">
-  <PageHero emoji="🗒️" title="更新紀錄" lead="網站修改過的內容與新功能都記在這裡。每天自動更新的新聞不另外記錄。" />
+  <PageHero icon="notes" title="更新紀錄" lead="網站修改過的內容與新功能都記在這裡。每天自動更新的新聞不另外記錄。" />
 
   <div class="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
     {months.map(m => (
@@ -24,7 +25,7 @@ for (const u of updates) {
             return (
               <li class="rounded-[var(--radius-card)] border border-line bg-surface p-5 shadow-[var(--shadow-soft)]">
                 <div class="flex flex-wrap items-center gap-2 text-xs font-extrabold">
-                  <span class:list={['rounded-full px-2.5 py-1', t.cls]}><span aria-hidden="true">{t.emoji}</span> {t.text}</span>
+                  <span class:list={['inline-flex items-center gap-1 rounded-full px-2.5 py-1', t.cls]}><Icon name={u.type} class="text-[1.15em]" />{t.text}</span>
                   <time datetime={u.date} class="text-ink-2">{fmtDate(u.date)}</time>
                 </div>
                 <p class="mt-2 text-lg font-extrabold leading-[1.5]">{u.title}</p>

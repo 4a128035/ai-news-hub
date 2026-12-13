@@ -1,6 +1,6 @@
 ---
 import Logo from '../components/Logo.astro'
-import TopicIcon from '../components/TopicIcon.astro'
+import Icon from '../components/Icon.astro'
 import '@fontsource-variable/space-grotesk'
 import '@fontsource-variable/noto-sans-tc'
 import '../styles/global.css'
@@ -65,7 +65,7 @@ const path = Astro.url.pathname
             {topicLinks.map(item => (
               <li>
                 <a href={item.href} aria-current={path === item.href ? 'page' : undefined} class="topic-tab">
-                  {item.icon && <TopicIcon id={item.icon} class="text-[1.1em]" />}{item.label}
+                  {item.icon && <Icon name={item.icon} class="text-[1.1em]" />}{item.label}
                 </a>
               </li>
             ))}
