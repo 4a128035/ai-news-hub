@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   # 06:00 and 17:00 Taiwan: collect new AI headlines into the 待整理 inbox. Nothing is published then:
-  # the /curate-news skill publishes in the evening, and its push deploys the site.
+  # the /news skill publishes in the evening, and its push deploys the site.
   schedule:
     - cron: '0 22 * * *'
     - cron: '0 9 * * *'

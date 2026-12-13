@@ -1,4 +1,4 @@
-// Last step of the /curate-news skill: apply the skill's decisions in .news-work/decisions.json.
+// Last step of the /news skill: apply the skill's decisions in .news-work/decisions.json.
 // Kept headlines move from src/data/news-inbox.json into src/data/news-archive.json with their topic, plain
 // summary and story id; dropped ones only leave the inbox (and are remembered, so the collector never re-adds
 // them). News older than KEEP_DAYS leaves the site. Headlines without a decision stay in the inbox for next time.

@@ -1,5 +1,5 @@
 // News collection (GitHub Actions, 06:00 and 17:00 Taiwan): fetch a whitelist of RSS feeds and add new AI headlines
-// to src/data/news-inbox.json, the 待整理 list. Nothing is published here: every evening the /curate-news skill
+// to src/data/news-inbox.json, the 待整理 list. Nothing is published here: every evening the /news skill
 // reads each article, keeps or drops it, picks its topic and writes a plain summary, then scripts/news-publish.mjs
 // moves it into src/data/news-archive.json, which the site shows.
 // Feeds only carry their latest few dozen items, so collecting twice a day means a skipped evening loses nothing.

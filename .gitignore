@@ -8,5 +8,5 @@ dist/
 *.csv
 question-bank*
 
-# Article text the /curate-news skill downloads: it belongs to the media and must never be committed
+# Article text the /news skill downloads: it belongs to the media and must never be committed
 .news-work/

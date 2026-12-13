@@ -1,4 +1,4 @@
-// Step 1 of the /curate-news skill (run on the user's own computer): download the article behind every headline
+// Step 1 of the /news skill (run on the user's own computer): download the article behind every headline
 // in the inbox, keep only its paragraph text, and lay out the work for the skill in .news-work/ (git-ignored:
 // article text belongs to the media and must never reach this public repo).
 //   .news-work/pending.json   every waiting headline: n, title, source, date, link, tags, file (null if fetch failed)

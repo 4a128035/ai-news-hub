@@ -1,11 +1,11 @@
 ---
-name: curate-news
-description: 每天晚上整理並上架 AI 新聞：讀待整理清單裡每則新聞的原文（Haiku），判斷要不要收、分到哪個主題、寫白話摘要（Sonnet），使用者確認後推送上架。只在使用者輸入 /curate-news 時執行。
+name: news
+description: 每天晚上整理並上架 AI 新聞：讀待整理清單裡每則新聞的原文（Haiku），判斷要不要收、分到哪個主題、寫白話摘要（Sonnet），使用者確認後推送上架。只在使用者輸入 /news 時執行。
 model: sonnet
 disable-model-invocation: true
 ---
 
-# 整理新聞（/curate-news）
+# 整理新聞（/news）
 
 把 `src/data/news-inbox.json`（GitHub 每天 06:00、17:00 自動收集的「待整理」標題）整理成網站上的新聞。
 這個 skill 用 Sonnet 執行（上面的 `model: sonnet`）；讀原文的工作交給 Haiku 子代理，以節省 Pro 方案的額度。

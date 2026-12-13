@@ -1,4 +1,4 @@
-// Reads the archive that the /curate-news skill publishes every evening (scripts/news-publish.mjs) and prepares
+// Reads the archive that the /news skill publishes every evening (scripts/news-publish.mjs) and prepares
 // it for the pages. Every headline carries the topic, plain summary and story id the skill gave it after
 // reading the article.
 import archive from '../data/news-archive.json'

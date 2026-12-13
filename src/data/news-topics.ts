@@ -1,4 +1,4 @@
-// The site's six news topics, in menu order. The /curate-news skill files each headline under one of these ids
+// The site's six news topics, in menu order. The /news skill files each headline under one of these ids
 // after reading the article (scripts/news-publish.mjs only accepts these ids).
 
 export interface NewsTopic {
