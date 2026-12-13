@@ -219,6 +219,7 @@
 @layer components {
   .story { @apply px-4 py-3; }
   .story-title { @apply font-bold leading-[1.6] hover:text-brand hover:underline; }
+  .story-summary { @apply mt-1 text-[15px] leading-[1.7] text-ink-2; }
   .story-meta { @apply mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold text-ink-2; }
   .story-topic { @apply rounded-full px-2 py-0.5 hover:underline; color: var(--t); background: var(--t-soft); }
   .story-hot { @apply rounded-full bg-accent-soft px-2 py-0.5 text-accent; }

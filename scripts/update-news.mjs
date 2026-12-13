@@ -1,24 +1,18 @@
-// Daily AI news update: fetch a whitelist of RSS feeds, merge with the saved archive, keep the last 30 days,
-// and write src/data/news-archive.json (committed by the scheduled workflow, then read by the AI 新聞 page).
-// Feeds only carry their latest few dozen items, so the archive is what makes news last a month.
-// Only titles, dates, https links on each source's own domain, the media's own short tags, and `hints` are kept.
-// `hints` are the classification rule words (src/data/news-topics.ts) that appear in the RSS summary: the
-// summary helps put a headline in the right topic, but it is the media's text, so it is never stored.
-// Imports a .ts file, so it needs Node 22.18+ (type stripping); the workflow runs Node 24.
-// A failed feed is skipped and the existing archive is kept, so a bad day never empties the page.
+// News collection (GitHub Actions, 06:00 and 17:00 Taiwan): fetch a whitelist of RSS feeds and add new AI headlines
+// to src/data/news-inbox.json, the 待整理 list. Nothing is published here: every evening the /curate-news skill
+// reads each article, keeps or drops it, picks its topic and writes a plain summary, then scripts/news-publish.mjs
+// moves it into src/data/news-archive.json, which the site shows.
+// Feeds only carry their latest few dozen items, so collecting twice a day means a skipped evening loses nothing.
+// Only titles, dates, https links on each source's own domain and the media's own short tags are kept:
+// the RSS summary is the media's text, and this repo is public.
 // Usage: node scripts/update-news.mjs
 import { readFile, writeFile } from 'node:fs/promises'
-import { hintsIn } from '../src/data/news-topics.ts'
+import { sources, KEEP_DAYS } from './news-sources.mjs'
 
+const INBOX = new URL('../src/data/news-inbox.json', import.meta.url)
 const ARCHIVE = new URL('../src/data/news-archive.json', import.meta.url)
-const KEEP_DAYS = 30
-const MAX_ITEMS = 2000
+const MAX_ITEMS = 1000
 
-export const sources = [
-  { id: 'technews', name: 'TechNews 科技新報', url: 'https://technews.tw/category/ai/feed/', lang: 'zh', hosts: ['technews.tw'], aiOnly: false },
-  { id: 'ithome', name: 'iThome', url: 'https://www.ithome.com.tw/rss', lang: 'zh', hosts: ['ithome.com.tw'], aiOnly: false },
-  { id: 'inside', name: 'INSIDE', url: 'https://www.inside.com.tw/feed/rss', lang: 'zh', hosts: ['inside.com.tw'], aiOnly: false }
-]
 
 // Uppercase "AI" is matched case-sensitively so words like "Taiwan" don't count.
 const AI_UPPER = /AI|LLM|GPT/
@@ -67,47 +61,42 @@ async function fetchSource(src, since) {
     const date = parseDate(tag(block, 'pubDate') || tag(block, 'dc:date'))
     if (!title || !link || !date || date.getTime() < since || date.getTime() > Date.now() + 86400_000) continue
     if (!src.aiOnly && !(AI_UPPER.test(title) || AI_WORDS.test(title))) continue
-    const summary = tag(block, 'description').slice(0, 600)
     const tags = [...new Set([...block.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map(m => clean(m[1])))]
       .filter(t => t && t.length <= 20).slice(0, 8)
     const item = { title, link, date: date.toISOString(), source: src.name, lang: src.lang }
     if (tags.length) item.tags = tags
-    const hints = hintsIn(summary)
-    if (hints.length) item.hints = hints
     items.push(item)
   }
   return items
 }
 
-async function loadArchive() {
-  try {
-    const data = JSON.parse(await readFile(ARCHIVE, 'utf8'))
-    return Array.isArray(data.items) ? data.items : []
-  } catch { return [] }
+async function readJson(url, fallback) {
+  try { return JSON.parse(await readFile(url, 'utf8')) } catch { return fallback }
 }
 
 const since = Date.now() - KEEP_DAYS * 86400_000
-const old = await loadArchive()
+const inbox = await readJson(INBOX, { items: [], done: [] })
+const archive = await readJson(ARCHIVE, { items: [] })
 const results = await Promise.allSettled(sources.map(s => fetchSource(s, since)))
 const failed = sources.filter((_, i) => results[i].status === 'rejected').map(s => s.name)
 const fresh = results.flatMap(r => (r.status === 'fulfilled' ? r.value : []))
 
+// Already published, or already looked at and dropped by the skill: never back into the inbox.
+const handled = new Set([...archive.items.map(i => i.link), ...(inbox.done ?? []).map(d => d.link)])
+const handledTitle = new Set(archive.items.map(i => i.title.toLowerCase()))
+
 // Newest copy wins; drop duplicates by link and by title (the same story is often in two feeds).
 const byLink = new Map()
-for (const it of [...old, ...fresh]) byLink.set(it.link, it)
-const seenTitle = new Set()
+for (const it of [...(inbox.items ?? []), ...fresh]) if (!handled.has(it.link)) byLink.set(it.link, it)
+const seenTitle = new Set(handledTitle)
 const items = [...byLink.values()]
   .filter(it => new Date(it.date).getTime() >= since && sources.some(s => s.name === it.source))
   .sort((a, b) => b.date.localeCompare(a.date))
   .filter(it => { const k = it.title.toLowerCase(); if (seenTitle.has(k)) return false; seenTitle.add(k); return true })
   .slice(0, MAX_ITEMS)
+// `done` only has to outlive the feeds' memory, which is shorter than KEEP_DAYS.
+const done = (inbox.done ?? []).filter(d => Date.parse(d.at) >= since)
 
-const added = items.filter(it => !old.some(o => o.link === it.link)).length
-await writeFile(ARCHIVE, JSON.stringify({
-  updatedAt: new Date().toISOString(),
-  keepDays: KEEP_DAYS,
-  failed,
-  sources: sources.map(({ name, lang }) => ({ name, lang })),
-  items
-}, null, 1) + '\n')
-console.log(`news: ${items.length} kept, ${added} new, failed: ${failed.join(', ') || 'none'}`)
+const added = items.filter(it => !(inbox.items ?? []).some(o => o.link === it.link)).length
+await writeFile(INBOX, JSON.stringify({ updatedAt: new Date().toISOString(), failed, items, done }, null, 1) + '\n')
+console.log(`inbox: ${items.length} waiting, ${added} new, failed: ${failed.join(', ') || 'none'}`)

@@ -3,9 +3,11 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  # Every morning (06:00 Taiwan): update the AI news archive, then rebuild and deploy.
+  # 06:00 and 17:00 Taiwan: collect new AI headlines into the 待整理 inbox. Nothing is published then:
+  # the /curate-news skill publishes in the evening, and its push deploys the site.
   schedule:
     - cron: '0 22 * * *'
+    - cron: '0 9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Only on the daily schedule (or a manual run): fetch RSS, merge into src/data/news-archive.json and commit it.
+  # Only on the schedule (or a manual run): fetch RSS, add new headlines to src/data/news-inbox.json and commit it.
   # This is the only job with write access. It runs our own script with no npm dependencies, and feed content
   # is treated as plain data. A push made with GITHUB_TOKEN does not trigger this workflow again.
   news:
@@ -30,20 +32,19 @@ jobs:
           ref: main
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          # 24: the script imports src/data/news-topics.ts, which needs built-in type stripping.
           node-version: 24
       - run: node scripts/update-news.mjs
-      - name: Commit the archive if it changed
+      - name: Commit the inbox if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/news-archive.json
-          git diff --cached --quiet || { git commit -m "Update AI news archive" && git push; }
+          git add src/data/news-inbox.json
+          git diff --cached --quiet || { git commit -m "Collect AI headlines into the inbox" && git push; }
 
   build:
     needs: news
-    # Runs on every push (news is skipped) and after the daily news update, even if fetching news failed.
-    if: ${{ !cancelled() }}
+    # Runs on every push (news is skipped) and on a manual run. Not on the schedule: the inbox is not shown on the site.
+    if: ${{ !cancelled() && github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
     steps:
       # Actions are pinned to full commit SHAs; Dependabot keeps them current.

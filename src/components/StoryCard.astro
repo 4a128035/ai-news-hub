@@ -1,6 +1,6 @@
 ---
 // A story as a card, iThome style: a cover in the topic's colour with its icon (media photos are
-// copyrighted, so none are used), a 「主題｜來源」 line, the headline, date, flame badge and 名詞小卡 buttons.
+// copyrighted, so none are used), a 「主題｜來源」 line, the headline, its plain summary, date, flame badge and 名詞小卡 buttons.
 // `big` is the 大頭條 at the top of the page.
 import type { Story } from '../lib/news'
 import { url } from '../lib/url'
@@ -17,6 +17,7 @@ const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12:
     <div class="card-body pb-0">
       <p class="card-tag"><span>{main.topic.name}</span>｜{main.source}</p>
       <h3 class="card-title group-hover:underline">{main.title}<span class="sr-only">（在新分頁開啟）</span></h3>
+      {main.summary && <p class="story-summary">{main.summary}</p>}
     </div>
   </a>
   <div class="card-body pt-2">

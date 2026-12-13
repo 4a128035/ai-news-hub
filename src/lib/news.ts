@@ -1,12 +1,17 @@
-// Reads the archive that scripts/update-news.mjs refreshes every morning and prepares it for the pages:
-// Chinese headlines only, off-topic items dropped (see news-topics.ts), each tagged with its category,
-// and headlines about the same event from different media merged into one story.
+// Reads the archive that the /curate-news skill publishes every evening (scripts/news-publish.mjs) and prepares
+// it for the pages. Curated headlines carry the topic, plain summary and story id the skill gave them after
+// reading the article. Older headlines from before the skill (no `topic`) fall back to the keyword rules in
+// news-topics.ts and title similarity; they leave the archive within 14 days.
 import archive from '../data/news-archive.json'
 import { isShown, topicOf, topics, type NewsTopic } from '../data/news-topics'
 import { termsIn, type Term } from '../data/glossary'
 
-interface RawItem { title: string; link: string; date: string; source: string; lang: string; tags?: string[]; hints?: string[] }
-export interface NewsItem extends RawItem { topic: NewsTopic; day: string }
+interface RawItem {
+  title: string; link: string; date: string; source: string; lang: string; tags?: string[]; hints?: string[]
+  /** Set by the skill: topic id, one- or two-sentence plain summary, and an id shared by reports of one event. */
+  topic?: string; summary?: string; story?: string
+}
+export interface NewsItem extends Omit<RawItem, 'topic'> { topic: NewsTopic; day: string }
 
 /** One event: the first headline about it plus the same event as reported elsewhere. */
 export interface Story {
@@ -23,14 +28,18 @@ export const tz = 'Asia/Taipei'
 /** YYYY-MM-DD in Taiwan time. */
 export const taipeiDay = (d: string) => new Intl.DateTimeFormat('en-CA', { timeZone: tz }).format(new Date(d))
 
+const topicById = new Map(topics.map(t => [t.id, t]))
+const curatedTopic = (i: RawItem) => (i.topic ? topicById.get(i.topic) : undefined)
+
 export const news: NewsItem[] = data.items
-  .filter(i => i.lang === 'zh' && isShown(i))
-  .map(i => ({ ...i, topic: topicOf(i), day: taipeiDay(i.date) }))
+  .filter(i => i.lang === 'zh' && (i.topic ? !curatedTopic(i)?.hidden : isShown(i)))
+  .map(i => ({ ...i, topic: curatedTopic(i) ?? topicOf(i), day: taipeiDay(i.date) }))
   .sort((a, b) => b.date.localeCompare(a.date))
 
 export const { failed, updatedAt, keepDays, sources } = data
 
 // ── Same-event detection ──────────────────────────────────────────
+// Curated headlines say which event they belong to (`story`); this guesswork is only for older ones.
 // Titles become sets of Latin words, numbers and Chinese character pairs; words that appear in many
 // headlines (「AI」「推出」) count for little. Two headlines within MAX_GAP_H hours are the same event when
 // their shared weight reaches the threshold: a lower bar across media (they word the same news
@@ -60,6 +69,8 @@ function buildStories(items: NewsItem[]): Story[] {
   const root = (i: number): number => (parent[i] === i ? i : (parent[i] = root(parent[i])))
   for (let i = 0; i < items.length; i++) {
     for (let j = i + 1; j < items.length; j++) {
+      const a = items[i].story, b = items[j].story
+      if (a && b) { if (a === b) parent[root(j)] = root(i); continue }
       if (Math.abs(time[i] - time[j]) > MAX_GAP_H * 3600e3) continue
       let shared = 0
       for (const w of toks[i]) if (toks[j].has(w)) shared += idf(w)
@@ -76,7 +87,7 @@ function buildStories(items: NewsItem[]): Story[] {
       const [main, ...rest] = sorted
       // One extra link per other medium; a repost by the same medium adds nothing.
       const others = rest.filter((o, k) => o.source !== main.source && rest.findIndex(x => x.source === o.source) === k)
-      return { main, others, sourceCount: 1 + others.length, terms: termsIn(main.title) }
+      return { main, others, sourceCount: 1 + others.length, terms: termsIn(`${main.title} ${main.summary ?? ''}`) }
     })
     .sort((a, b) => b.main.date.localeCompare(a.main.date))
 }
@@ -89,8 +100,8 @@ export const storiesOf = (topicId?: string) => (topicId ? stories.filter(s => s.
 /** Visible topics, in menu order. */
 export const shownTopics = topics.filter(t => !t.hidden)
 
-// 「今日」 means the 24 hours before the newest headline, not the calendar day: the archive refreshes at
-// 06:00, so the calendar day would be nearly empty every morning, and a failed fetch would empty it too.
+// 「今日」 means the 24 hours before the newest headline, not the calendar day: news is published in the
+// evening, so the calendar day would be nearly empty every morning, and a skipped evening would empty it too.
 const newest = news.length ? Date.parse(news[0].date) : Date.now()
 export const recentSince = newest - 24 * 3600e3
 export const isRecent = (s: Story) => Date.parse(s.main.date) > recentSince
