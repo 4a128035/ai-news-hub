@@ -7,8 +7,8 @@ import StoryRow from './StoryRow.astro'
 import HotItem from './HotItem.astro'
 import TermCards from './TermCards.astro'
 import Icon from './Icon.astro'
-import type { NewsTopic } from '../data/news-topics'
-import { storiesOf, stories, shownTopics, featured, hot, byDay, isRecent, dayLabel, failed, updatedAt, keepDays, sources, tz } from '../lib/news'
+import { topics, type NewsTopic } from '../data/news-topics'
+import { storiesOf, stories, featured, hot, byDay, isRecent, dayLabel, failed, updatedAt, keepDays, sources, tz } from '../lib/news'
 import { url } from '../lib/url'
 
 interface Props { topic?: NewsTopic }
@@ -25,7 +25,7 @@ const recentDays = days.slice(0, OPEN_DAYS)
 const olderDays = days.slice(OPEN_DAYS)
 const olderCount = olderDays.reduce((n, d) => n + d.list.length, 0)
 const recentCount = list.filter(isRecent).length
-const todayByTopic = shownTopics.map(t => ({ topic: t, n: stories.filter(s => isRecent(s) && s.main.topic.id === t.id).length }))
+const todayByTopic = topics.map(t => ({ topic: t, n: stories.filter(s => isRecent(s) && s.main.topic.id === t.id).length }))
 const sourceNames = sources.map(s => s.name).join('、')
 const updated = new Intl.DateTimeFormat('zh-TW', { timeZone: tz, month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(updatedAt))
 const showTopic = !topic
@@ -133,7 +133,7 @@ const showTopic = !topic
       <section aria-labelledby="guide-title" class="side-box">
         <h2 id="guide-title" class="side-title">主題導覽</h2>
         <ul class="mt-1 divide-y divide-line">
-          {shownTopics.map(t => (
+          {topics.map(t => (
             <li class={`py-2.5 t-${t.id}`}>
               <a href={url(`topic/${t.id}/`)} aria-current={t.id === topic?.id ? 'page' : undefined} class:list={['font-extrabold hover:underline', t.id === topic?.id && 'topic-ink']}><Icon name={t.id} class="-mt-0.5 mr-1 align-middle topic-ink" />{t.name}</a>
               <p class="mt-0.5 text-sm leading-[1.7] text-ink-2">{t.plain}</p>

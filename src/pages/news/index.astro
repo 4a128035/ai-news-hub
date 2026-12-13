@@ -3,9 +3,9 @@
 // sent to the home page, or to the topic page when the old filter named one.
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import { url } from '../../lib/url'
-import { shownTopics } from '../../lib/news'
+import { topics } from '../../data/news-topics'
 const home = url('')
-const ids = shownTopics.map(t => t.id).join(' ')
+const ids = topics.map(t => t.id).join(' ')
 ---
 
 <BaseLayout title="AI 新聞已搬家">

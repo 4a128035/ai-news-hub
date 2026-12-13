@@ -60,10 +60,10 @@ async function fetchSource(src, since) {
     const link = safeLink(tag(block, 'link'), src.hosts)
     const date = parseDate(tag(block, 'pubDate') || tag(block, 'dc:date'))
     if (!title || !link || !date || date.getTime() < since || date.getTime() > Date.now() + 86400_000) continue
-    if (!src.aiOnly && !(AI_UPPER.test(title) || AI_WORDS.test(title))) continue
+    if (!(AI_UPPER.test(title) || AI_WORDS.test(title))) continue
     const tags = [...new Set([...block.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map(m => clean(m[1])))]
       .filter(t => t && t.length <= 20).slice(0, 8)
-    const item = { title, link, date: date.toISOString(), source: src.name, lang: src.lang }
+    const item = { title, link, date: date.toISOString(), source: src.name }
     if (tags.length) item.tags = tags
     items.push(item)
   }

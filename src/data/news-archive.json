@@ -4,16 +4,13 @@
  "failed": [],
  "sources": [
   {
-   "name": "TechNews 科技新報",
-   "lang": "zh"
+   "name": "TechNews 科技新報"
   },
   {
-   "name": "iThome",
-   "lang": "zh"
+   "name": "iThome"
   },
   {
-   "name": "INSIDE",
-   "lang": "zh"
+   "name": "INSIDE"
   }
  ],
  "items": [
@@ -22,17 +19,12 @@
    "link": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
    "date": "2026-12-13T09:13:41.000Z",
    "source": "TechNews 科技新報",
-   "lang": "zh",
    "tags": [
     "AI 人工智慧",
     "ChatGPT",
     "OpenAI",
     "AI 代理",
     "GPT-6.3 Astra"
-   ],
-   "hints": [
-    "模型",
-    "gpt"
    ],
    "topic": "model",
    "summary": "OpenAI 推出新模型 GPT-6.3 Astra，能自己連續工作超過一天，也看得懂影音；付費用戶的使用額度加倍。",
@@ -43,7 +35,6 @@
    "link": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
    "date": "2026-12-13T07:30:48.000Z",
    "source": "TechNews 科技新報",
-   "lang": "zh",
    "tags": [
     "AI 人工智慧",
     "環境科學",
@@ -63,7 +54,6 @@
    "link": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
    "date": "2026-12-13T00:30:24.000Z",
    "source": "TechNews 科技新報",
-   "lang": "zh",
    "tags": [
     "AI 人工智慧",
     "新創",
@@ -81,14 +71,6 @@
    "link": "https://www.ithome.com.tw/news/181251",
    "date": "2026-12-12T22:12:05.000Z",
    "source": "iThome",
-   "lang": "zh",
-   "hints": [
-    "資安",
-    "攻擊",
-    "新創",
-    "市場",
-    "企業"
-   ],
    "topic": "risk",
    "summary": "台灣資安公司安碁資訊推出 AI 紅隊服務，模擬駭客攻擊企業的 AI 系統，找出可能被利用的弱點。",
    "story": "acer-cybersecurity-ai-red-team"
@@ -98,20 +80,11 @@
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
    "date": "2026-12-12T09:53:00.000Z",
    "source": "INSIDE",
-   "lang": "zh",
    "tags": [
     "人工智慧",
     "資安",
     "Sakana AI",
     "主權 AI"
-   ],
-   "hints": [
-    "主權",
-    "資安",
-    "漏洞",
-    "新創",
-    "模型",
-    "研究"
    ],
    "topic": "risk",
    "summary": "日立和日本 AI 新創 Sakana AI 合作，用 AI 找出鐵路、工廠系統的漏洞並擬好修補方案，最後由專家決定是否套用。",
@@ -122,7 +95,6 @@
    "link": "https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio",
    "date": "2026-12-12T07:06:00.000Z",
    "source": "INSIDE",
-   "lang": "zh",
    "tags": [
     "人工智慧",
     "Codex",

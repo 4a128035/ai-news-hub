@@ -23,7 +23,7 @@ const inbox = await read(INBOX)
 const archive = await read(ARCHIVE)
 const pending = await read(new URL('.news-work/pending.json', root))
 const decisions = await read(new URL('.news-work/decisions.json', root))
-const visible = new Map(topics.filter(t => !t.hidden).map(t => [t.id, t.name]))
+const visible = new Map(topics.map(t => [t.id, t.name]))
 
 const errors = []
 const byN = new Map(pending.map(p => [p.n, p]))
@@ -73,7 +73,7 @@ await writeFile(ARCHIVE, JSON.stringify({
   updatedAt: now,
   keepDays: KEEP_DAYS,
   failed: inbox.failed ?? [],
-  sources: sources.map(({ name, lang }) => ({ name, lang })),
+  sources: sources.map(({ name }) => ({ name })),
   items: archiveItems
 }, null, 1) + '\n')
 await writeFile(INBOX, JSON.stringify({

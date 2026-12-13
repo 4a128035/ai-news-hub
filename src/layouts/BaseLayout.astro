@@ -21,7 +21,7 @@ const pageTitle = title === siteName ? title : `${title}｜${siteName}`
 // Topic menu: 全部 is the home page, each visible topic has its own page.
 const topicLinks = [
   { label: '全部', icon: '', href: url('') },
-  ...topics.filter(t => !t.hidden).map(t => ({ label: t.name, icon: t.id, href: url(`topic/${t.id}/`) }))
+  ...topics.map(t => ({ label: t.name, icon: t.id, href: url(`topic/${t.id}/`) }))
 ]
 const siteLinks = [
   { label: '更新紀錄', href: url('updates/') },

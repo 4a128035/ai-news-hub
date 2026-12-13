@@ -2,10 +2,10 @@
 // One page per visible news topic: /topic/<id>/
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import NewsPage from '../../components/NewsPage.astro'
-import { shownTopics } from '../../lib/news'
+import { topics } from '../../data/news-topics'
 
 export function getStaticPaths() {
-  return shownTopics.map(topic => ({ params: { id: topic.id }, props: { topic } }))
+  return topics.map(topic => ({ params: { id: topic.id }, props: { topic } }))
 }
 const { topic } = Astro.props
 ---
