@@ -6,6 +6,7 @@ import StoryCard from './StoryCard.astro'
 import StoryRow from './StoryRow.astro'
 import HotItem from './HotItem.astro'
 import TermCards from './TermCards.astro'
+import TopicIcon from './TopicIcon.astro'
 import type { NewsTopic } from '../data/news-topics'
 import { storiesOf, stories, shownTopics, featured, hot, byDay, isRecent, dayLabel, failed, updatedAt, keepDays, sources, tz } from '../lib/news'
 import { url } from '../lib/url'
@@ -33,7 +34,7 @@ const showTopic = !topic
 <div class="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
   {topic ? (
     <header class:list={['topic-head', `t-${topic.id}`]}>
-      <span class="card-cover h-16 w-16 flex-none rounded-2xl text-4xl" aria-hidden="true"><span>{topic.emoji}</span></span>
+      <span class="card-cover h-16 w-16 flex-none rounded-2xl text-4xl" aria-hidden="true"><TopicIcon id={topic.id} /></span>
       <div>
         <h1 class="text-[26px] font-extrabold leading-tight tracking-tight sm:text-[32px]">{topic.name}</h1>
         <p class="mt-1 max-w-2xl leading-[1.75] text-ink-2">{topic.plain}</p>
@@ -109,7 +110,7 @@ const showTopic = !topic
             {todayByTopic.map(({ topic: t, n }) => (
               <li class={`t-${t.id}`}>
                 <a href={url(`topic/${t.id}/`)} class="flex min-h-11 items-center gap-2 font-bold hover:underline">
-                  <span class="card-cover h-7 w-7 rounded-lg text-base" aria-hidden="true"><span>{t.emoji}</span></span>
+                  <span class="card-cover h-7 w-7 rounded-lg text-base" aria-hidden="true"><TopicIcon id={t.id} /></span>
                   {t.name}
                   <span class:list={['ml-auto text-sm', n ? 'topic-ink font-extrabold' : 'text-ink-2']}>{n} 則</span>
                 </a>
@@ -134,7 +135,7 @@ const showTopic = !topic
         <ul class="mt-1 divide-y divide-line">
           {shownTopics.map(t => (
             <li class={`py-2.5 t-${t.id}`}>
-              <a href={url(`topic/${t.id}/`)} aria-current={t.id === topic?.id ? 'page' : undefined} class:list={['font-extrabold hover:underline', t.id === topic?.id && 'topic-ink']}><span aria-hidden="true">{t.emoji}</span> {t.name}</a>
+              <a href={url(`topic/${t.id}/`)} aria-current={t.id === topic?.id ? 'page' : undefined} class:list={['font-extrabold hover:underline', t.id === topic?.id && 'topic-ink']}><TopicIcon id={t.id} class="-mt-0.5 mr-1 align-middle topic-ink" />{t.name}</a>
               <p class="mt-0.5 text-sm leading-[1.7] text-ink-2">{t.plain}</p>
             </li>
           ))}

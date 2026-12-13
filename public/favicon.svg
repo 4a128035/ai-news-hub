@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#0f766e"/>
-  <path d="M20 21 26 34" stroke="#99f6e4" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
-  <path d="M14 46 26 34l10 7 13-20" fill="none" stroke="#fbf8f3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M41 20.5 50 19l1 9" fill="none" stroke="#fbf8f3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="20" cy="21" r="3.5" fill="#99f6e4"/>
-  <circle cx="14" cy="46" r="5" fill="#99f6e4"/>
-  <circle cx="26" cy="34" r="5" fill="#99f6e4"/>
-  <circle cx="36" cy="41" r="5" fill="#99f6e4"/>
+  <defs><linearGradient id="logo-neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+  <rect width="64" height="64" rx="16" fill="#0b1222"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M10 50 21 16 32 50M14.5 38h13" fill="none" stroke="url(#logo-neon)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 33v17" stroke="url(#logo-neon)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M46 7C47.2 15.8 47.2 15.8 56 17 47.2 18.2 47.2 18.2 46 27 44.8 18.2 44.8 18.2 36 17 44.8 15.8 44.8 15.8 46 7Z" fill="#f472b6"/>
 </svg>

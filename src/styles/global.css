@@ -9,49 +9,53 @@
    themes — checked numerically, including colour-on-tint pairs such as
    accent on accent-soft and ok on ok-soft.                            */
 :root {
-  --canvas: #fbf8f3;
+  /* Futuristic light: cool blue-white panels, cyan brand, magenta accent */
+  --canvas: #eef2f9;
   --surface: #ffffff;
-  --surface-2: #f3eee6;
-  --line: #e7e0d5;
-  --ink: #2b2a28;
-  --ink-2: #6b6760;
+  --surface-2: #e6ecf6;
+  --line: #d3dcea;
+  --ink: #0f172a;
+  --ink-2: #475569;
 
-  --brand: #0f766e;        /* 科目一 · 主色 */
-  --brand-soft: #e0f2ef;
+  --brand: #0e7490;        /* cyan */
+  --brand-soft: #dff3f8;
   --on-brand: #ffffff;
-  --accent: #b93d0b;       /* 科目二 · 輔色 */
-  --accent-soft: #fdebdd;
+  --accent: #be185d;       /* magenta */
+  --accent-soft: #fce7f3;
 
   --ok: #137336;   --ok-soft: #e3f4e8;
   --bad: #be123c;  --bad-soft: #fce7ec;
   --warn: #b45309; --warn-soft: #fef3d7;
   --info: #1d4ed8; --info-soft: #e3ecfd;
 
-  --bar: #0f766e;  /* coloured top bar; white text on it is 5.4:1 */
+  --grid: rgb(14 116 144 / 0.07);    /* page background grid */
+  --glow: rgb(14 116 144 / 0.18);    /* card hover glow */
 
   color-scheme: light;
 }
 
 .dark {
-  --canvas: #1a1917;
-  --surface: #24221f;
-  --surface-2: #2e2b27;
-  --line: #3a3631;
-  --ink: #edeae4;
-  --ink-2: #a8a29a;
+  /* Futuristic dark (the default): near-black navy, neon cyan and magenta */
+  --canvas: #060a13;
+  --surface: #0c1322;
+  --surface-2: #121c30;
+  --line: #1e2a44;
+  --ink: #e6edf7;
+  --ink-2: #94a3bd;
 
-  --brand: #2dd4bf;
-  --brand-soft: #133a36;
-  --on-brand: #0b1f1d;
-  --accent: #fb923c;
-  --accent-soft: #3b2416;
+  --brand: #22d3ee;
+  --brand-soft: #0b2a35;
+  --on-brand: #03131a;
+  --accent: #f472b6;
+  --accent-soft: #3a1330;
 
   --ok: #4ade80;   --ok-soft: #14301e;
   --bad: #fb7185;  --bad-soft: #3a1820;
   --warn: #fbbf24; --warn-soft: #362a12;
   --info: #93c5fd; --info-soft: #172440;
 
-  --bar: #134e4a;
+  --grid: rgb(34 211 238 / 0.05);
+  --glow: rgb(34 211 238 / 0.28);
 
   color-scheme: dark;
 }
@@ -79,14 +83,14 @@
 }
 
 @theme {
-  /* Nunito draws Latin letters & digits (rounded, friendly); Noto Sans TC covers Chinese. */
-  --font-sans: 'Nunito Variable', 'Noto Sans TC Variable', ui-sans-serif, system-ui, sans-serif;
+  /* Space Grotesk draws Latin letters & digits (geometric, techy); Noto Sans TC covers Chinese. */
+  --font-sans: 'Space Grotesk Variable', 'Noto Sans TC Variable', ui-sans-serif, system-ui, sans-serif;
 
-  --radius-card: 1rem;   /* 16px cards */
-  --radius-btn: 0.75rem; /* 12px buttons */
+  --radius-card: 0.75rem; /* 12px cards: a little sharper than before */
+  --radius-btn: 0.5rem;   /* 8px buttons */
 
-  --shadow-soft: 0 1px 2px rgb(43 42 40 / 0.04), 0 8px 24px -8px rgb(43 42 40 / 0.12);
-  --shadow-lift: 0 2px 4px rgb(43 42 40 / 0.06), 0 16px 32px -12px rgb(43 42 40 / 0.2);
+  --shadow-soft: 0 1px 2px rgb(2 6 23 / 0.06), 0 8px 24px -10px rgb(2 6 23 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(2 6 23 / 0.08), 0 16px 36px -12px rgb(2 6 23 / 0.35);
 }
 
 @layer base {
@@ -98,7 +102,16 @@
     @apply bg-canvas text-ink font-sans antialiased;
     font-size: 17px;
     line-height: 1.8;
+    /* a faint grid with cyan and violet light at the top, fixed so it stays put while scrolling */
+    background-image:
+      radial-gradient(ellipse 60% 40% at 15% 0%, color-mix(in oklab, var(--brand) 14%, transparent), transparent 70%),
+      radial-gradient(ellipse 50% 35% at 90% 5%, rgb(139 92 246 / 0.12), transparent 70%),
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: auto, auto, 32px 32px, 32px 32px;
+    background-attachment: fixed;
   }
+  ::selection { background: color-mix(in oklab, var(--brand) 35%, transparent); }
   :focus-visible {
     outline: 3px solid var(--brand);
     outline-offset: 2px;
@@ -123,29 +136,67 @@
 .dark .t-gen    { --t: #f9a8d4; --t-soft: #3d1a2c; }
 .dark .t-device { --t: #fbbf24; --t-soft: #362a12; }
 .dark .t-model  { --t: #86efac; --t-soft: #14301e; }
+/* Neon versions for the dark, futuristic covers: the same in both themes, since covers are always dark. */
+.t-law    { --t-neon: #a78bfa; }
+.t-risk   { --t-neon: #60a5fa; }
+.t-agent  { --t-neon: #2dd4bf; }
+.t-gen    { --t-neon: #f472b6; }
+.t-device { --t-neon: #fbbf24; }
+.t-model  { --t-neon: #4ade80; }
 
-/* ── Coloured top bar with the topic menu (BaseLayout header) ─────────── */
+/* ── Top bar with the topic menu (BaseLayout header): dark glass with a neon line, in both themes ── */
 @layer components {
-  .topbar { background: var(--bar); color: #fff; }
-  .topbar-link { @apply inline-flex min-h-11 items-center rounded-full px-3 text-sm font-semibold text-white/90 transition-colors hover:bg-white/15 hover:text-white; }
-  .topbar-link[aria-current='page'] { @apply bg-white/20 text-white; }
+  .topbar {
+    color: #fff;
+    background: rgb(6 10 19 / 0.85);
+    backdrop-filter: blur(12px) saturate(140%);
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(90deg, #22d3ee, #8b5cf6 50%, #f472b6) 1;
+  }
+  .topbar-link { @apply inline-flex min-h-11 items-center rounded-[var(--radius-btn)] px-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/10 hover:text-white; }
+  .topbar-link[aria-current='page'] { @apply bg-white/15 text-white; }
   .topic-tabs { @apply flex overflow-x-auto; scrollbar-width: none; }
   .topic-tab {
-    @apply inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap border-b-[3px] border-transparent px-3 text-[15px] font-bold text-white/90 transition-colors hover:text-white;
+    @apply inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-3 text-[15px] font-bold text-white/75 transition-colors hover:text-white;
   }
-  .topic-tab[aria-current='page'] { @apply border-white text-white; }
+  .topic-tab:hover > svg { color: #67e8f9; filter: drop-shadow(0 0 4px #22d3ee); }
+  .topic-tab[aria-current='page'] { color: #fff; border-color: #22d3ee; box-shadow: inset 0 -10px 12px -10px rgb(34 211 238 / 0.7); }
+  .topic-tab[aria-current='page'] > svg { color: #67e8f9; filter: drop-shadow(0 0 4px #22d3ee); }
 }
 
 /* ── Cards (StoryCard.astro, iThome-style) and sidebar boxes ─────────── */
 @layer components {
-  .card { @apply flex flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface shadow-[var(--shadow-soft)]; }
+  .card { @apply flex flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface shadow-[var(--shadow-soft)] transition-[border-color,box-shadow,translate] duration-200; }
+  .card:hover { border-color: color-mix(in oklab, var(--brand) 55%, var(--line)); box-shadow: 0 0 0 1px color-mix(in oklab, var(--brand) 25%, transparent), 0 12px 32px -12px var(--glow); translate: 0 -2px; }
+  /* Futuristic cover: a dark panel with a neon grid, a glow rising from below and the icon lit in the
+     topic's neon colour. Big covers also get HUD corner brackets. Decorative only (aria-hidden). */
   .card-cover {
-    @apply grid aspect-[16/5] w-full place-items-center text-4xl sm:aspect-[16/8] sm:text-5xl;
+    @apply relative grid aspect-[16/5] w-full place-items-center overflow-hidden text-4xl sm:aspect-[16/8] sm:text-5xl;
+    --neon: var(--t-neon, #2dd4bf);
     background:
-      radial-gradient(circle at 80% 20%, color-mix(in oklab, var(--t) 30%, transparent), transparent 55%),
-      linear-gradient(135deg, var(--t-soft), color-mix(in oklab, var(--t) 22%, var(--t-soft)));
+      linear-gradient(color-mix(in oklab, var(--neon) 16%, transparent) 1px, transparent 1px) center / 18px 18px,
+      linear-gradient(90deg, color-mix(in oklab, var(--neon) 16%, transparent) 1px, transparent 1px) center / 18px 18px,
+      radial-gradient(ellipse at 50% 115%, color-mix(in oklab, var(--neon) 45%, transparent), transparent 60%),
+      radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--neon) 18%, transparent), transparent 45%),
+      linear-gradient(160deg, #0b1020, #101a33 55%, color-mix(in oklab, var(--neon) 14%, #0b1020));
   }
-  .card-cover > span { filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.15)); }
+  .card-cover > svg {
+    color: color-mix(in oklab, var(--neon) 70%, white);
+    filter: drop-shadow(0 0 2px var(--neon)) drop-shadow(0 0 10px var(--neon));
+  }
+  .card > a .card-cover::before {
+    content: ''; position: absolute; inset: 12px; pointer-events: none;
+    --c: color-mix(in oklab, var(--neon) 75%, transparent);
+    background:
+      linear-gradient(var(--c), var(--c)) top left / 18px 2px no-repeat,
+      linear-gradient(var(--c), var(--c)) top left / 2px 18px no-repeat,
+      linear-gradient(var(--c), var(--c)) top right / 18px 2px no-repeat,
+      linear-gradient(var(--c), var(--c)) top right / 2px 18px no-repeat,
+      linear-gradient(var(--c), var(--c)) bottom left / 18px 2px no-repeat,
+      linear-gradient(var(--c), var(--c)) bottom left / 2px 18px no-repeat,
+      linear-gradient(var(--c), var(--c)) bottom right / 18px 2px no-repeat,
+      linear-gradient(var(--c), var(--c)) bottom right / 2px 18px no-repeat;
+  }
   .card-body { @apply px-4 py-3; }
   .card-tag { @apply text-xs font-bold text-ink-2; }
   .card-tag > span, .topic-ink { color: var(--t); }
@@ -155,8 +206,12 @@
   .card-big .card-body { @apply px-5 sm:px-6; }
 
   .topic-head { @apply flex items-start gap-4; }
-  .section-title { @apply border-l-4 border-brand pl-3 text-xl font-extrabold tracking-tight; }
-  .side-box { @apply rounded-[var(--radius-card)] border border-line bg-surface p-5 shadow-[var(--shadow-soft)]; }
+  /* section titles: a glowing cyan-to-violet bar instead of a plain border */
+  .section-title { @apply relative pl-4 text-xl font-extrabold tracking-tight; }
+  .section-title::before { content: ''; position: absolute; left: 0; top: 0.2em; bottom: 0.2em; width: 4px; border-radius: 2px; background: linear-gradient(#22d3ee, #8b5cf6); box-shadow: 0 0 8px rgb(34 211 238 / 0.6); }
+  .side-box { @apply relative overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface p-5 shadow-[var(--shadow-soft)]; }
+  /* a thin neon line along the top edge */
+  .side-box::before { content: ''; position: absolute; inset: 0 0 auto; height: 2px; background: linear-gradient(90deg, #22d3ee, #8b5cf6, transparent); opacity: 0.8; }
   .side-title { @apply text-lg font-extrabold tracking-[0.2em]; }
 }
 
@@ -182,5 +237,6 @@
   }
   /* Tailwind's reset zeroes the margin the browser uses to centre popovers. */
   .term-card:popover-open { position: fixed; inset: 0; margin: auto; height: fit-content; }
-  .term-card::backdrop { background: rgb(0 0 0 / 0.25); }
+  .term-card::backdrop { background: rgb(2 6 23 / 0.55); backdrop-filter: blur(3px); }
+  .term-card { box-shadow: 0 0 0 1px color-mix(in oklab, var(--brand) 40%, transparent), 0 20px 50px -12px var(--glow); }
 }

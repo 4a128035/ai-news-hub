@@ -1,0 +1,27 @@
+---
+// A topic's line icon in a futuristic style: thin straight strokes, square corners and small circuit nodes.
+// It takes the text colour and is 1em square, so the surrounding text-* class sizes it.
+interface Props { id: string; class?: string }
+const { id, class: cls = '' } = Astro.props
+
+// 24×24: `d` is stroked, `dots` are filled circuit nodes. Topics without their own drawing (the hidden ones) get a newspaper.
+const icons: Record<string, { d: string; dots?: [number, number][] }> = {
+  // 法規與政策: scales with triangular pans
+  law: { d: 'M12 6v13M8 19h8M4 7h16M4 7l-2.5 6h5zM20 7l-2.5 6h5z', dots: [[12, 4]] },
+  // 資安與風險: angular shield with a lock
+  risk: { d: 'M12 2.5 20 5.5v7L12 21.5 4 12.5v-7zM9.5 11h5v4.5h-5zM10.5 11V9a1.5 1.5 0 0 1 3 0v2' },
+  // AI 代理: square robot head with an antenna node
+  agent: { d: 'M5 8h14v11H5zM12 8V6M9.5 12v2.5M14.5 12v2.5M2.5 11.5v4M21.5 11.5v4', dots: [[12, 4.5]] },
+  // 生成式影音: camera viewfinder with a play button
+  gen: { d: 'M3 8V3.5h4.5M16.5 3.5H21V8M21 16v4.5h-4.5M7.5 20.5H3V16M10 8.5v7l5.5-3.5z' },
+  // AI 裝置: phone with a chip inside
+  device: { d: 'M6.5 2.5h11v19h-11zM10.5 18.5h3M10 8h4v4h-4zM12 12v2.5', dots: [[12, 15]] },
+  // 模型與產品: AI chip with pins and a sparkle core
+  model: { d: 'M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4M12 9.5l.8 1.7 1.7.8-1.7.8-.8 1.7-.8-1.7-1.7-.8 1.7-.8z' },
+  // newspaper
+  other: { d: 'M4 4h13v15a2 2 0 0 0 2 2H5.5A1.5 1.5 0 0 1 4 19.5zM17 9h3v10a2 2 0 0 1-2 2M7 8h7M7 12h7M7 16h4' }
+}
+const icon = icons[id] ?? icons.other
+---
+
+<svg class:list={['inline-block h-[1em] w-[1em] flex-none', cls]} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true" focusable="false"><path d={icon.d} />{icon.dots?.map(([x, y]) => <circle cx={x} cy={y} r="1.6" fill="currentColor" stroke="none" />)}</svg>

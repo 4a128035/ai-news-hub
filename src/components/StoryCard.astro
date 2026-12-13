@@ -4,6 +4,7 @@
 // `big` is the 大頭條 at the top of the page.
 import type { Story } from '../lib/news'
 import { url } from '../lib/url'
+import TopicIcon from './TopicIcon.astro'
 interface Props { story: Story; big?: boolean }
 const { story, big = false } = Astro.props
 const { main, others, sourceCount, terms } = story
@@ -12,7 +13,7 @@ const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12:
 
 <article class:list={['card', `t-${main.topic.id}`, big && 'card-big']}>
   <a href={main.link} target="_blank" rel="noopener noreferrer" class="group block">
-    <div class="card-cover" aria-hidden="true"><span>{main.topic.emoji}</span></div>
+    <div class="card-cover" aria-hidden="true"><TopicIcon id={main.topic.id} /></div>
     <div class="card-body pb-0">
       <p class="card-tag"><span>{main.topic.name}</span>｜{main.source}</p>
       <h3 class="card-title group-hover:underline">{main.title}<span class="sr-only">（在新分頁開啟）</span></h3>
