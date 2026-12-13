@@ -52,7 +52,7 @@ function safeLink(raw, hosts) {
 async function fetchSource(src, since) {
   const res = await fetch(src.url, {
     signal: AbortSignal.timeout(15000),
-    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; AI-Application-Planner news fetcher)', Accept: 'application/rss+xml, application/xml, text/xml' }
+    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ai-news-hub news fetcher)', Accept: 'application/rss+xml, application/xml, text/xml' }
   })
   if (!res.ok) throw new Error(`HTTP ${res.status}`)
   const xml = (await res.text()).slice(0, 3_000_000)

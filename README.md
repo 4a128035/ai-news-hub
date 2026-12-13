@@ -2,7 +2,7 @@
 
 每天自動整理的中文 AI 新聞，加上用生活比喻、圖解和互動小實驗講懂 AI 新技術的白話文章。
 
-🌐 網站：https://4a128035.github.io/AI-Application-Planner/
+🌐 網站：https://4a128035.github.io/ai-news-hub/
 
 ## 網站內容
 

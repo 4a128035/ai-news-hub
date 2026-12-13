@@ -1,5 +1,5 @@
 {
-  "name": "ai-application-planner",
+  "name": "ai-news-hub",
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",

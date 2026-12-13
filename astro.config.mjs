@@ -13,7 +13,7 @@ const themeInitHash = /** @type {`sha256-${string}`} */ (`sha256-${createHash('s
 
 export default defineConfig({
   site: 'https://4a128035.github.io',
-  base: '/AI-Application-Planner',
+  base: '/ai-news-hub',
   trailingSlash: 'always',
   integrations: [mdx(), vue()],
   vite: {
