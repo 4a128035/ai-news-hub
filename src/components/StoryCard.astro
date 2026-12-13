@@ -1,0 +1,34 @@
+---
+// A story as a card, iThome style: a cover in the topic's colour with its icon (media photos are
+// copyrighted, so none are used), a 「主題｜來源」 line, the headline, date, 🔥 badge and 名詞小卡 buttons.
+// `big` is the 大頭條 at the top of the page.
+import type { Story } from '../lib/news'
+import { url } from '../lib/url'
+interface Props { story: Story; big?: boolean }
+const { story, big = false } = Astro.props
+const { main, others, sourceCount, terms } = story
+const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12: false, month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(main.date))
+---
+
+<article class:list={['card', `t-${main.topic.id}`, big && 'card-big']}>
+  <a href={main.link} target="_blank" rel="noopener noreferrer" class="group block">
+    <div class="card-cover" aria-hidden="true"><span>{main.topic.emoji}</span></div>
+    <div class="card-body pb-0">
+      <p class="card-tag"><span>{main.topic.name}</span>｜{main.source}</p>
+      <h3 class="card-title group-hover:underline">{main.title}<span class="sr-only">（在新分頁開啟）</span></h3>
+    </div>
+  </a>
+  <div class="card-body pt-2">
+    <p class="story-meta">
+      <span>{when}</span>
+      {sourceCount > 1 && <span class="story-hot"><span aria-hidden="true">🔥</span> {sourceCount} 家媒體報導</span>}
+      <a class="hover:underline" href={url(`topic/${main.topic.id}/`)}>更多{main.topic.name} →</a>
+    </p>
+    {others.length > 0 && (
+      <p class="story-more">其他報導：{others.map((o, i) => <>{i > 0 && '、'}<a href={o.link} target="_blank" rel="noopener noreferrer">{o.source}<span class="sr-only">：{o.title}（在新分頁開啟）</span></a></>)}</p>
+    )}
+    {terms.length > 0 && (
+      <p class="story-terms">{terms.map(t => <button type="button" class="term-btn" popovertarget={`term-${t.id}`}><span aria-hidden="true">📖</span> {t.term.split('（')[0]}是什麼？</button>)}</p>
+    )}
+  </div>
+</article>

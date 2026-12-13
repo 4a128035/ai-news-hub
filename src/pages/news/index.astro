@@ -1,139 +1,24 @@
 ---
+// The news used to live at /news/ (with ?t=<topic> filters). Old links and bookmarks land here and are
+// sent to the home page, or to the topic page when the old filter named one.
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import PageHero from '../../components/PageHero.astro'
-import Row from '../../components/NewsRow.astro'
-import { topics } from '../../data/news-topics'
-import { news, failed, updatedAt, keepDays, sources, tz, dayLabel } from '../../lib/news'
-
-// Headlines grouped by Taiwan calendar day, newest first. The first OPEN_DAYS days are listed directly;
-// older days sit in one <details> so the page stays short but nothing is hidden for good.
-const OPEN_DAYS = 7
-const days: { day: string; list: typeof news }[] = []
-for (const it of news) {
-  const last = days[days.length - 1]
-  if (last?.day === it.day) last.list.push(it); else days.push({ day: it.day, list: [it] })
-}
-const recentDays = days.slice(0, OPEN_DAYS)
-const olderDays = days.slice(OPEN_DAYS)
-const olderCount = olderDays.reduce((n, d) => n + d.list.length, 0)
-
-const counts = topics.map(t => ({ topic: t, n: news.filter(i => i.topic.id === t.id).length })).filter(c => c.n > 0)
-const updated = new Intl.DateTimeFormat('zh-TW', { timeZone: tz, dateStyle: 'long', timeStyle: 'short' }).format(new Date(updatedAt))
+import { url } from '../../lib/url'
+import { shownTopics } from '../../lib/news'
+const home = url('')
+const ids = shownTopics.map(t => t.id).join(' ')
 ---
 
-<BaseLayout title="AI 新聞" description="每天自動整理的中文 AI 新聞，可依主題篩選。">
-  <PageHero emoji="📡" title="AI 新聞" lead="每天早上自動整理中文媒體的 AI 新聞，可以依主題篩選。看到不懂的名詞，可以到「新技術」找白話解說。" />
-
-  <div class="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1fr_20rem]">
-    <div class="min-w-0 space-y-14">
-      <section id="daily" aria-labelledby="news-title" class="scroll-mt-24">
-        <h2 id="news-title" class="flex flex-wrap items-center gap-2 text-2xl font-extrabold tracking-tight"><span aria-hidden="true">📰</span>每日新聞<span class="rounded-full bg-info-soft px-3 py-1 text-sm font-extrabold text-info">每天早上自動更新</span></h2>
-        <p class="mt-2 text-ink-2">近 {keepDays} 天共 {news.length} 則。點標題會在新分頁開啟原文。</p>
-
-        <!-- Filter chips need JS, so they stay hidden until the script below shows them; without JS every headline is listed. -->
-        <div data-filter hidden class="sticky top-16 z-20 -mx-4 mt-5 border-b border-line bg-canvas/90 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-[var(--radius-card)] sm:border sm:px-3">
-          <p id="filter-label" class="sr-only">依主題篩選新聞</p>
-          <ul class="-mx-1 flex gap-2 overflow-x-auto px-1 pb-0.5" role="group" aria-labelledby="filter-label">
-            <li><button type="button" data-topic-btn="all" aria-pressed="true" class="filter-chip">全部<span class="ml-1 opacity-70">{news.length}</span></button></li>
-            {counts.map(({ topic, n }) => (
-              <li><button type="button" data-topic-btn={topic.id} aria-pressed="false" class="filter-chip"><span aria-hidden="true">{topic.emoji}</span> {topic.name}<span class="ml-1 opacity-70">{n}</span></button></li>
-            ))}
-          </ul>
-        </div>
-        <p data-filter-status class="sr-only" aria-live="polite"></p>
-
-        {news.length === 0 && (
-          <p class="mt-6 rounded-[var(--radius-card)] bg-surface-2 p-5 text-ink-2">目前沒有新聞，明天早上會再自動更新一次。</p>
-        )}
-
-        {recentDays.map(({ day, list }) => (
-          <section data-day class="mt-8" aria-label={dayLabel(day)}>
-            <h3 class="text-base font-extrabold">{dayLabel(day)}<span class="ml-1 text-sm font-bold text-ink-2">・<span data-day-count>{list.length}</span> 則</span></h3>
-            <ul class="mt-2 divide-y divide-line overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface">
-              {list.map(it => <Row it={it} showDay={false} />)}
-            </ul>
-          </section>
-        ))}
-
-        {olderDays.length > 0 && (
-          <details data-older class="mt-10 rounded-[var(--radius-card)] border border-line bg-surface">
-            <summary class="flex min-h-12 cursor-pointer items-center px-4 font-bold text-brand">更早的新聞<span class="ml-2 text-sm text-ink-2">・<span data-older-count>{olderCount}</span> 則</span></summary>
-            <div class="border-t border-line px-4 pb-6">
-              {olderDays.map(({ day, list }) => (
-                <section data-day class="mt-6" aria-label={dayLabel(day)}>
-                  <h3 class="text-base font-extrabold">{dayLabel(day)}<span class="ml-1 text-sm font-bold text-ink-2">・<span data-day-count>{list.length}</span> 則</span></h3>
-                  <ul class="mt-2 divide-y divide-line overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface">
-                    {list.map(it => <Row it={it} showDay={false} />)}
-                  </ul>
-                </section>
-              ))}
-            </div>
-          </details>
-        )}
-        <p data-filter-empty hidden class="mt-6 rounded-[var(--radius-card)] bg-surface-2 p-5 text-ink-2">這個主題近 {keepDays} 天沒有新聞。</p>
-      </section>
-    </div>
-
-    <aside class="h-fit space-y-5 rounded-[var(--radius-card)] bg-info-soft p-6 lg:sticky lg:top-24">
-      <div>
-        <p class="font-extrabold text-info">🔄 更新時間</p>
-        <ul class="mt-1 list-disc space-y-0.5 pl-5 text-[15px] leading-[1.75]">
-          <li>每天早上 6 點自動抓取，保留 {keepDays} 天</li>
-        </ul>
-        <p class="mt-2 text-sm leading-[1.7]">新聞最後抓取：{updated}</p>
-        {failed.length > 0 && <p class="mt-2 text-sm leading-[1.7]">這次沒抓到：{failed.join('、')}，下次更新會再試。</p>}
-      </div>
-      <div>
-        <p class="font-extrabold text-info">📚 新聞來源</p>
-        <ul class="mt-1 space-y-0.5 text-[15px] leading-[1.75]">
-          {sources.map(s => <li>{s.name}</li>)}
-        </ul>
-        <p class="mt-2 text-sm leading-[1.7]">本站只列出標題與連結，內容版權屬於各媒體。分類由關鍵字自動判斷，偶爾會分錯。股價漲跌和八卦新聞不收錄。</p>
-      </div>
-    </aside>
-  </div>
+<BaseLayout title="AI 新聞已搬家">
+  <meta slot="head" http-equiv="refresh" content={`2; url=${home}`} />
+  <section class="mx-auto max-w-xl px-4 py-24 text-center">
+    <h1 class="text-2xl font-extrabold">AI 新聞搬到首頁了</h1>
+    <p class="mt-3 text-ink-2">正在帶你過去；沒有自動跳轉的話，請按下面的按鈕。</p>
+    <a data-home data-topics={ids} href={home} class="mt-8 inline-flex min-h-12 items-center rounded-[var(--radius-btn)] bg-brand px-6 font-extrabold text-on-brand">前往 AI 新聞</a>
+  </section>
 </BaseLayout>
 
 <script>
-  // Topic filter: show only the headlines of the chosen category, hide days left empty,
-  // and keep the choice in the address (?t=agent) so a filtered view can be shared or reloaded.
-  const bar = document.querySelector<HTMLElement>('[data-filter]')
-  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-topic-btn]')]
-  const rows = [...document.querySelectorAll<HTMLElement>('li[data-topic]')]
-  const days = [...document.querySelectorAll<HTMLElement>('[data-day]')]
-  const older = document.querySelector<HTMLElement>('[data-older]')
-  const empty = document.querySelector<HTMLElement>('[data-filter-empty]')
-  const status = document.querySelector<HTMLElement>('[data-filter-status]')
-
-  function apply(topic: string) {
-    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.topicBtn === topic))
-    let total = 0
-    for (const r of rows) r.hidden = topic !== 'all' && r.dataset.topic !== topic
-    for (const d of days) {
-      const n = d.querySelectorAll('li[data-topic]:not([hidden])').length
-      d.hidden = n === 0
-      const c = d.querySelector('[data-day-count]')
-      if (c) c.textContent = String(n)
-      total += n
-    }
-    if (older) {
-      const n = older.querySelectorAll('li[data-topic]:not([hidden])').length
-      older.hidden = n === 0
-      const c = older.querySelector('[data-older-count]')
-      if (c) c.textContent = String(n)
-    }
-    if (empty) empty.hidden = total > 0
-    const name = buttons.find(b => b.dataset.topicBtn === topic)?.textContent?.replace(/\d+$/, '').trim()
-    if (status) status.textContent = `${name}：${total} 則`
-    const u = new URL(location.href)
-    if (topic === 'all') u.searchParams.delete('t'); else u.searchParams.set('t', topic)
-    history.replaceState(null, '', u)
-  }
-
-  if (bar && buttons.length) {
-    bar.hidden = false
-    for (const b of buttons) b.addEventListener('click', () => apply(b.dataset.topicBtn ?? 'all'))
-    const wanted = new URL(location.href).searchParams.get('t')
-    if (wanted && buttons.some(b => b.dataset.topicBtn === wanted)) apply(wanted)
-  }
+  const t = new URL(location.href).searchParams.get('t')
+  const link = document.querySelector<HTMLAnchorElement>('[data-home]')
+  if (link && t && link.dataset.topics?.split(' ').includes(t)) location.replace(`${link.href}topic/${t}/`)
 </script>

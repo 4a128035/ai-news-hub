@@ -2,8 +2,6 @@
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { defineConfig } from 'astro/config'
-import mdx from '@astrojs/mdx'
-import vue from '@astrojs/vue'
 import tailwindcss from '@tailwindcss/vite'
 
 // Astro hashes its bundled scripts automatically, but not `is:inline` ones.
@@ -15,7 +13,6 @@ export default defineConfig({
   site: 'https://4a128035.github.io',
   base: '/ai-news-hub',
   trailingSlash: 'always',
-  integrations: [mdx(), vue()],
   vite: {
     plugins: [tailwindcss()],
     // Never inline assets as data: URLs (Vite does this for files < 4 KB, e.g. small
@@ -28,7 +25,7 @@ export default defineConfig({
     inlineStylesheets: 'never'
   },
 
-  // Shiki highlighting relies on inline styles, which our CSP forbids; lessons have no code blocks.
+  // No Markdown pages, but Shiki's inline styles would break the CSP if any were added.
   markdown: { syntaxHighlight: false },
 
   security: {

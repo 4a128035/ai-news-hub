@@ -1,0 +1,25 @@
+---
+// One story: the first headline (opens the original in a new tab), its topic, time and source,
+// a 🔥 badge when several media reported it, links to their reports, and 名詞小卡 buttons.
+import type { Story } from '../lib/news'
+import { url } from '../lib/url'
+interface Props { story: Story; showTopic?: boolean; showDay?: boolean }
+const { story, showTopic = true, showDay = false } = Astro.props
+const { main, others, sourceCount, terms } = story
+const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12: false, ...(showDay ? { month: 'numeric', day: 'numeric' } : {}), hour: '2-digit', minute: '2-digit' }).format(new Date(main.date))
+---
+
+<li class="story">
+  <a class="story-title" href={main.link} target="_blank" rel="noopener noreferrer">{main.title}<span class="sr-only">（在新分頁開啟）</span></a>
+  <p class="story-meta">
+    {showTopic && <a class={`story-topic t-${main.topic.id}`} href={url(`topic/${main.topic.id}/`)}><span aria-hidden="true">{main.topic.emoji}</span> {main.topic.name}</a>}
+    <span>{when}・{main.source}</span>
+    {sourceCount > 1 && <span class="story-hot"><span aria-hidden="true">🔥</span> {sourceCount} 家媒體報導</span>}
+  </p>
+  {others.length > 0 && (
+    <p class="story-more">其他報導：{others.map((o, i) => <>{i > 0 && '、'}<a href={o.link} target="_blank" rel="noopener noreferrer">{o.source}<span class="sr-only">：{o.title}（在新分頁開啟）</span></a></>)}</p>
+  )}
+  {terms.length > 0 && (
+    <p class="story-terms">{terms.map(t => <button type="button" class="term-btn" popovertarget={`term-${t.id}`}><span aria-hidden="true">📖</span> {t.term.split('（')[0]}是什麼？</button>)}</p>
+  )}
+</li>

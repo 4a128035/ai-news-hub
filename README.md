@@ -1,20 +1,23 @@
 # AI 新知站
 
-每天自動整理的中文 AI 新聞，加上用生活比喻、圖解和互動小實驗講懂 AI 新技術的白話文章。
+每天自動整理的中文 AI 新聞，依六個主題分類，看不懂的名詞有白話解說，不是資訊背景也看得懂。
 
 🌐 網站：https://4a128035.github.io/ai-news-hub/
 
 ## 網站內容
 
-| 頁面 | 內容 | 更新方式 |
-|---|---|---|
-| AI 新聞 `/news/` | 每日新聞（依 6 個主題篩選，保留 30 天） | 每天早上自動抓取 |
-| 新技術 `/learn/` | 一篇講一個 AI 技術，文末自動列出相關新聞 | 手動新增 |
-| 更新紀錄 `/updates/` | 新文章、內容修改、網站功能 | 每次內容變更時手動新增 |
+| 頁面 | 內容 |
+|---|---|
+| 首頁 `/` | 全部新聞：大頭條、最新新聞卡片、每日新聞；側欄有今日重點、熱門新聞、主題導覽 |
+| 主題頁 `/topic/<id>/` | 單一主題的新聞與白話說明（主題選單在每頁最上方） |
+| 更新紀錄 `/updates/` | 網站內容修改與新功能 |
+| 關於 `/about/` | 網站說明 |
+
+`/news/` 是舊網址，會自動轉到首頁（`?t=<id>` 轉到對應主題頁）。
 
 ## 技術
 
-Astro 7・Tailwind CSS 4・Vue 3（互動元件）・MDX（文章）・GitHub Actions → GitHub Pages
+Astro 7・Tailwind CSS 4・GitHub Actions → GitHub Pages
 
 ## 本機開發
 
@@ -31,25 +34,13 @@ npm run preview   # 預覽建置結果（含 CSP）
 
 ## 常見維護
 
-- **新聞分類規則**：`src/data/news-topics.ts`。依序比對標題關鍵字，第一個符合的分類勝出；`NOISE` 列出不收錄的股價與八卦字詞；標 `hidden: true` 的分類（晶片與算力、產業與公司、研究與應用、社會與生活、其他）只用來排除新聞，不會顯示；分不進任何分類的新聞也不顯示。封存檔保留所有 AI 標題，改規則後舊新聞會重新分類。
+- **新聞分類規則**：`src/data/news-topics.ts`。依序比對標題關鍵字，第一個符合的分類勝出；`NOISE` 列出不收錄的股價與八卦字詞；標 `hidden: true` 的分類（晶片與算力、產業與公司、研究與應用、社會與生活、其他）只用來排除新聞，不會顯示，分不進任何分類的新聞也不顯示。每個主題的 `plain` 是給非資訊背景讀者的一句話說明。封存檔保留所有 AI 標題，改規則後舊新聞會重新分類。
+- **名詞小卡**：`src/data/glossary.ts`。標題符合 `match` 的名詞會出現「📖 是什麼？」按鈕（每則最多 2 個，依清單順序），點開是瀏覽器原生 popover，不需要 JavaScript。
+- **多家媒體報導（🔥）**：`src/lib/news.ts` 用標題相似度把 48 小時內同一事件的報導合併成一則，門檻 `CROSS_SOURCE`／`SAME_SOURCE` 是看過整份封存檔的配對結果調出來的。大頭條是 48 小時內最多家媒體報導的新聞；側欄「熱門新聞」列出近 7 天多家報導的新聞。
+- **主題顏色**：`src/styles/global.css` 的 `.t-<id>`（淺色／深色各一組）。媒體照片有版權，所以卡片封面用主題色塊加圖示。
 - **新聞來源**：`scripts/update-news.mjs` 的 `sources`。
-- **更新紀錄**：`src/data/updates.ts`，新增或修改文章時記得加一筆（`articles` 會帶出文章的「新文章／已更新」標籤）。
-
-## 新增新技術文章
-
-1. 在 `src/content/articles/` 新增 `.mdx`，檔名就是網址，frontmatter 欄位見 `src/content.config.ts`
-   - `tag`：卡片上的短標籤，例如「AI 代理」「模型」
-   - `keywords`：標題含這些字的新聞會列在文末「相關新聞」
-2. 可用元件（在 MDX 內 import）：
-   - `<Callout type="analogy|key|trap|note">`：生活比喻／重點／容易搞混／補充
-   - `<Misconception claim="…">`：可點開的常見誤區
-   - `<DecisionTree client:visible tree={…} />`：互動判斷流程
-   - `<SortGame client:visible … />`：分類小遊戲
-   - 各篇專用的互動實驗：`RagLab`、`McpFlow`、`ReactLab`、`LoraLab`
-3. 在 `src/data/updates.ts` 加一筆 `type: 'new'` 的紀錄。
-
-範例見 `src/content/articles/rag.mdx`。
+- **更新紀錄**：`src/data/updates.ts`，網站內容或功能變更時記得加一筆。
 
 ## 授權
 
-文章內容採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)。新聞只列出標題與原文連結，內容版權屬於各媒體。
+本站自行撰寫的內容（主題說明、名詞小卡）採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)。新聞只列出標題與原文連結，內容版權屬於各媒體。

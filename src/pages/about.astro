@@ -5,19 +5,18 @@ import { sources } from '../lib/news'
 
 const parts = [
   { emoji: '📰', title: '每日新聞', text: '每天早上 6 點，自動從幾家中文科技媒體的 RSS 抓取 AI 相關標題，依關鍵字分成六個主題（法規、資安、AI 代理、生成式影音、AI 裝置、模型與產品），其他類型的新聞不收錄，保留 30 天。只存標題、日期和原文連結，不轉載內文。' },
-  { emoji: '🧩', title: '新技術', text: '新聞裡一直出現的 AI 名詞，一篇講一個，用生活比喻、圖解和可以動手玩的小實驗說明。' }
+  { emoji: '📖', title: '名詞小卡', text: '新聞標題裡的專有名詞（例如 LLM、AI 代理、深偽），按一下「是什麼？」就跳出一句白話解說，不是資訊背景也看得懂。' }
 ]
 
 const stack = [
-  { name: 'Astro', role: '把 Markdown 文章組成網站，只在需要互動的地方載入 JavaScript' },
+  { name: 'Astro', role: '把新聞資料組成靜態網頁，幾乎不需要 JavaScript' },
   { name: 'Tailwind CSS', role: '把設計規範（色彩、字級、間距）變成可重複使用的樣式' },
-  { name: 'Vue', role: '文章裡的互動小實驗' },
   { name: 'GitHub Actions', role: '每天早上抓新聞；推送後自動做安全檢查、建置、部署到 GitHub Pages' }
 ]
 ---
 
-<BaseLayout title="關於本站" description="AI 新知站：每天的 AI 新聞＋白話新技術。也是一個與 AI 協作開發網站的實作專案。">
-  <PageHero emoji="📡" title="關於本站" lead="想跟上 AI 的變化，又不想每天翻好幾個網站、查一堆看不懂的名詞，所以做了這個網站。它也是一個「與 AI 協作開發網站」的實作專案：架構、程式、設計與文章都是和 AI 程式助理 Claude Code 一起完成的。" />
+<BaseLayout title="關於本站" description="AI 新知站：每天的 AI 新聞，依主題分類、白話看得懂。也是一個與 AI 協作開發網站的實作專案。">
+  <PageHero emoji="📡" title="關於本站" lead="想跟上 AI 的變化，又不想每天翻好幾個網站、查一堆看不懂的名詞，所以做了這個網站。它也是一個「與 AI 協作開發網站」的實作專案：架構、程式、設計與文字都是和 AI 程式助理 Claude Code 一起完成的。" />
 
   <div class="mx-auto max-w-6xl space-y-14 px-4 pb-16 sm:px-6">
     <section aria-labelledby="parts-title">

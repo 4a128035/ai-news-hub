@@ -1,0 +1,15 @@
+---
+// One page per visible news topic: /topic/<id>/
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import NewsPage from '../../components/NewsPage.astro'
+import { shownTopics } from '../../lib/news'
+
+export function getStaticPaths() {
+  return shownTopics.map(topic => ({ params: { id: topic.id }, props: { topic } }))
+}
+const { topic } = Astro.props
+---
+
+<BaseLayout title={`${topic.name}新聞`} description={`AI 新聞・${topic.name}：${topic.plain}`}>
+  <NewsPage topic={topic} />
+</BaseLayout>

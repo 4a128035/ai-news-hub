@@ -4,6 +4,7 @@ import '@fontsource-variable/nunito'
 import '@fontsource-variable/noto-sans-tc'
 import '../styles/global.css'
 import { url } from '../lib/url'
+import { topics } from '../data/news-topics'
 import themeInit from '../scripts/theme-init.js?raw'
 
 interface Props {
@@ -11,20 +12,21 @@ interface Props {
   description?: string
 }
 
-const { title, description = '每天自動整理的中文 AI 新聞，加上用生活比喻與互動小實驗講懂 AI 新技術的白話文章。' } = Astro.props
+const { title, description = '每天自動整理的中文 AI 新聞，依主題分類，看不懂的名詞有白話解說。' } = Astro.props
 const siteName = 'AI 新知站'
-const tagline = '每天的 AI 新聞＋白話新技術'
 const year = new Date().getFullYear()
 const pageTitle = title === siteName ? title : `${title}｜${siteName}`
 
-const nav = [
-  { key: 'home', label: '首頁', icon: '🏠', href: url('') },
-  { key: 'news', label: 'AI 新聞', icon: '📡', href: url('news/') },
-  { key: 'learn', label: '新技術', icon: '🧩', href: url('learn/') },
-  { key: 'updates', label: '更新紀錄', icon: '🗒️', href: url('updates/') }
+// Topic menu: 全部 is the home page, each visible topic has its own page.
+const topicLinks = [
+  { label: '全部', emoji: '', href: url('') },
+  ...topics.filter(t => !t.hidden).map(t => ({ label: t.name, emoji: t.emoji, href: url(`topic/${t.id}/`) }))
+]
+const siteLinks = [
+  { label: '更新紀錄', href: url('updates/') },
+  { label: '關於', href: url('about/') }
 ]
 const path = Astro.url.pathname
-const isActive = (href: string) => (href === url('') ? path === href : path.startsWith(href))
 ---
 
 <!doctype html>
@@ -36,10 +38,11 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <!-- Asks AI crawlers not to use the content for training (non-standard; respected by some crawlers only). -->
     <meta name="robots" content="noai, noimageai" />
-    <meta name="theme-color" content="#fbf8f3" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#1a1917" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#134e4a" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href={url('favicon.svg')} />
     <title>{pageTitle}</title>
+    <slot name="head" />
     <!-- Apply the saved/system theme before first paint to avoid a light flash.
          Must stay inline; astro.config.mjs hashes this exact file into the CSP. -->
     <script is:inline set:html={themeInit} />
@@ -48,29 +51,31 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
   <body class="min-h-dvh flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[var(--radius-btn)] focus:bg-surface focus:px-4 focus:py-2 focus:shadow-[var(--shadow-lift)]">跳到主要內容</a>
 
-    <header class="sticky top-0 z-30 border-b border-line bg-canvas/85 backdrop-blur supports-[backdrop-filter]:bg-canvas/70">
-      <div class="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 sm:px-6">
-        <a href={url('')} class="flex items-center gap-2.5" aria-label={`${siteName}：回首頁`}>
-          <Logo class="h-10 w-10 flex-none" />
-          <span class="flex flex-col leading-tight">
-            <span class="text-base font-extrabold tracking-tight sm:text-lg">{siteName}</span>
-            <span class="text-xs font-bold text-ink-2">{tagline}</span>
-          </span>
+    <!-- One coloured bar, iThome style: site name, the news topics, then 更新紀錄／關於 and the theme switch.
+         Below 1280px the topics drop to their own row and scroll sideways. -->
+    <header class="topbar sticky top-0 z-30 shadow-[var(--shadow-soft)]">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-2 px-4 sm:px-6 xl:flex-nowrap">
+        <a href={url('')} class="flex h-14 flex-none items-center gap-2.5" aria-label={`${siteName}：回首頁`}>
+          <Logo class="h-9 w-9 flex-none rounded-[10px] ring-2 ring-white/40" />
+          <span class="text-lg font-extrabold tracking-tight">{siteName}</span>
         </a>
 
-        <nav aria-label="主選單" class="ml-auto hidden md:block">
-          <ul class="flex items-center gap-1">
-            {nav.map(item => (
+        <nav aria-label="新聞主題" class="order-last -mx-4 w-[calc(100%+2rem)] border-t border-white/15 px-2 sm:-mx-6 sm:w-[calc(100%+3rem)] sm:px-4 xl:order-none xl:mx-0 xl:ml-4 xl:w-auto xl:min-w-0 xl:flex-1 xl:border-0 xl:px-0">
+          <ul class="topic-tabs">
+            {topicLinks.map(item => (
               <li>
-                <a
-                  href={item.href}
-                  aria-current={isActive(item.href) ? 'page' : undefined}
-                  class:list={[
-                    'inline-flex min-h-11 items-center rounded-full px-4 font-semibold transition-colors',
-                    isActive(item.href) ? 'bg-brand-soft text-brand' : 'text-ink-2 hover:bg-surface-2 hover:text-ink'
-                  ]}
-                >{item.label}</a>
+                <a href={item.href} aria-current={path === item.href ? 'page' : undefined} class="topic-tab">
+                  {item.emoji && <span aria-hidden="true">{item.emoji}</span>}{item.label}
+                </a>
               </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="網站" class="ml-auto flex-none">
+          <ul class="flex items-center">
+            {siteLinks.map(item => (
+              <li><a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined} class="topbar-link">{item.label}</a></li>
             ))}
           </ul>
         </nav>
@@ -78,7 +83,7 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
         <button
           type="button"
           data-theme-toggle
-          class="ml-auto grid h-11 w-11 place-items-center rounded-full text-xl transition-colors hover:bg-surface-2 md:ml-2"
+          class="grid h-11 w-11 flex-none place-items-center rounded-full text-xl transition-colors hover:bg-white/15"
           aria-label="切換深色／淺色模式"
         >
           <span class="dark:hidden" aria-hidden="true">🌙</span>
@@ -87,15 +92,15 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
       </div>
     </header>
 
-    <main id="main" class="flex-1 pb-28 md:pb-0">
+    <main id="main" class="flex-1">
       <slot />
     </main>
 
-    <footer class="border-t border-line pb-28 md:pb-0">
+    <footer class="border-t border-line">
       <div class="mx-auto grid max-w-6xl gap-6 px-4 py-10 text-sm text-ink-2 sm:px-6 md:grid-cols-[1fr_auto]">
         <p class="max-w-prose">
-          本站為個人學習用途。新聞只列出標題與原文連結，內容版權屬於各媒體；新技術文章為自行撰寫。
-          <span class="mt-2 block">© {year} 4a128035。本站文章採用 <a class="font-semibold text-brand underline underline-offset-4" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0（姓名標示－非商業性）</a> 授權：歡迎分享與改作，但須標示出處，且不得用於商業用途。</span>
+          本站為個人學習用途。新聞只列出標題與原文連結，內容版權屬於各媒體；分類、名詞解說為自行撰寫。
+          <span class="mt-2 block">© {year} 4a128035。本站自行撰寫的內容採用 <a class="font-semibold text-brand underline underline-offset-4" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0（姓名標示－非商業性）</a> 授權：歡迎分享與改作，但須標示出處，且不得用於商業用途。</span>
         </p>
         <ul class="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
                     <li><a class="hover:text-ink" href={url('about/')}>關於本站</a></li>
@@ -103,27 +108,6 @@ const isActive = (href: string) => (href === url('') ? path === href : path.star
         </ul>
       </div>
     </footer>
-
-    <!-- Phone: app-style bottom tab bar (thumb reach). Desktop uses the header nav. -->
-    <nav aria-label="主選單" class="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface/95 backdrop-blur md:hidden pb-[env(safe-area-inset-bottom)]">
-      <ul class="mx-auto grid max-w-md grid-cols-4">
-        {nav.map(item => (
-          <li>
-            <a
-              href={item.href}
-              aria-current={isActive(item.href) ? 'page' : undefined}
-              class:list={[
-                'flex min-h-16 flex-col items-center justify-center gap-0.5 text-xs font-bold transition-colors',
-                isActive(item.href) ? 'text-brand' : 'text-ink-2'
-              ]}
-            >
-              <span aria-hidden="true" class:list={['text-xl transition-transform', isActive(item.href) && 'scale-110']}>{item.icon}</span>
-              {item.label}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
 
     <script>
       document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {

@@ -1,5 +1,4 @@
 @import 'tailwindcss';
-@plugin '@tailwindcss/typography';
 
 /* Dark mode follows the `.dark` class on <html>, set before first paint by BaseLayout. */
 @custom-variant dark (&:where(.dark, .dark *));
@@ -28,6 +27,8 @@
   --warn: #b45309; --warn-soft: #fef3d7;
   --info: #1d4ed8; --info-soft: #e3ecfd;
 
+  --bar: #0f766e;  /* coloured top bar; white text on it is 5.4:1 */
+
   color-scheme: light;
 }
 
@@ -49,6 +50,8 @@
   --bad: #fb7185;  --bad-soft: #3a1820;
   --warn: #fbbf24; --warn-soft: #362a12;
   --info: #93c5fd; --info-soft: #172440;
+
+  --bar: #134e4a;
 
   color-scheme: dark;
 }
@@ -89,7 +92,7 @@
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 9rem;
   }
   body {
     @apply bg-canvas text-ink font-sans antialiased;
@@ -106,56 +109,78 @@
   }
 }
 
-/* ── Article prose ────────────────────────────────────────────────
-   Typography plugin, re-coloured with our tokens and tuned for Chinese:
-   ~38 characters per line, generous line height.                     */
+/* ── Topic colours: each news topic has an ink colour (text on canvas or its tint, ≥ 4.5:1)
+   and a soft tint; covers blend the two because media photos are not used. ── */
+.t-law    { --t: #6d28d9; --t-soft: #ede9fe; }
+.t-risk   { --t: #1d4ed8; --t-soft: #e3ecfd; }
+.t-agent  { --t: #0f766e; --t-soft: #dcf3ef; }
+.t-gen    { --t: #be185d; --t-soft: #fce7f3; }
+.t-device { --t: #b45309; --t-soft: #fef3d7; }
+.t-model  { --t: #137336; --t-soft: #e3f4e8; }
+.dark .t-law    { --t: #c4b5fd; --t-soft: #2e2150; }
+.dark .t-risk   { --t: #93c5fd; --t-soft: #172440; }
+.dark .t-agent  { --t: #5eead4; --t-soft: #133a36; }
+.dark .t-gen    { --t: #f9a8d4; --t-soft: #3d1a2c; }
+.dark .t-device { --t: #fbbf24; --t-soft: #362a12; }
+.dark .t-model  { --t: #86efac; --t-soft: #14301e; }
+
+/* ── Coloured top bar with the topic menu (BaseLayout header) ─────────── */
 @layer components {
-  .lesson {
-    @apply prose max-w-[38em];
-    --tw-prose-body: var(--ink);
-    --tw-prose-headings: var(--ink);
-    --tw-prose-bold: var(--ink);
-    --tw-prose-links: var(--brand);
-    --tw-prose-counters: var(--ink-2);
-    --tw-prose-bullets: var(--brand);
-    --tw-prose-hr: var(--line);
-    --tw-prose-quotes: var(--ink);
-    --tw-prose-quote-borders: var(--brand);
-    --tw-prose-code: var(--ink);
-    --tw-prose-th-borders: var(--line);
-    --tw-prose-td-borders: var(--line);
-    font-size: 17px;
-    line-height: 1.85;
+  .topbar { background: var(--bar); color: #fff; }
+  .topbar-link { @apply inline-flex min-h-11 items-center rounded-full px-3 text-sm font-semibold text-white/90 transition-colors hover:bg-white/15 hover:text-white; }
+  .topbar-link[aria-current='page'] { @apply bg-white/20 text-white; }
+  .topic-tabs { @apply flex overflow-x-auto; scrollbar-width: none; }
+  .topic-tab {
+    @apply inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap border-b-[3px] border-transparent px-3 text-[15px] font-bold text-white/90 transition-colors hover:text-white;
   }
-  /* Prose tweaks apply to Markdown output only, never inside components marked .not-prose */
-  .lesson :where(h2):not(:where(.not-prose, .not-prose *)) { @apply mt-14 mb-4 text-2xl font-extrabold tracking-tight; }
-  .lesson :where(h3):not(:where(.not-prose, .not-prose *)) { @apply mt-10 text-xl font-bold; }
-  .lesson :where(p):not(:where(.not-prose, .not-prose *)) { @apply my-4; }
-  .lesson :where(a):not(:where(.not-prose, .not-prose *)) { @apply font-semibold underline decoration-2 underline-offset-4; }
-  .lesson :where(blockquote):not(:where(.not-prose, .not-prose *)) {
-    @apply not-italic rounded-r-[var(--radius-card)] bg-brand-soft px-5 py-3 font-semibold;
-  }
-  /* The typography plugin adds curly quotes around blockquotes; Chinese text doesn't want them */
-  .lesson blockquote p:first-of-type::before,
-  .lesson blockquote p:last-of-type::after { content: none; }
-  /* Tables scroll sideways on phones instead of squashing Chinese text */
-  .lesson :where(table):not(:where(.not-prose *)) { @apply block overflow-x-auto rounded-[var(--radius-card)] border border-line; }
-  .lesson :where(thead):not(:where(.not-prose *)) { @apply bg-surface-2; }
-  .lesson :where(th, td):not(:where(.not-prose *)) { @apply min-w-[7em] px-4 py-3 align-top; }
+  .topic-tab[aria-current='page'] { @apply border-white text-white; }
 }
 
-/* ── News filter chips (AI 新聞 page) ─────────────────────────── */
+/* ── Cards (StoryCard.astro, iThome-style) and sidebar boxes ─────────── */
 @layer components {
-  .filter-chip {
-    @apply inline-flex min-h-11 items-center whitespace-nowrap rounded-full border-2 border-line bg-surface px-4 text-sm font-bold text-ink-2 transition-colors hover:border-brand hover:text-ink;
+  .card { @apply flex flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface shadow-[var(--shadow-soft)]; }
+  .card-cover {
+    @apply grid aspect-[16/5] w-full place-items-center text-4xl sm:aspect-[16/8] sm:text-5xl;
+    background:
+      radial-gradient(circle at 80% 20%, color-mix(in oklab, var(--t) 30%, transparent), transparent 55%),
+      linear-gradient(135deg, var(--t-soft), color-mix(in oklab, var(--t) 22%, var(--t-soft)));
   }
-  .filter-chip[aria-pressed='true'] { @apply border-brand bg-brand text-on-brand; }
+  .card-cover > span { filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.15)); }
+  .card-body { @apply px-4 py-3; }
+  .card-tag { @apply text-xs font-bold text-ink-2; }
+  .card-tag > span, .topic-ink { color: var(--t); }
+  .card-title { @apply mt-1 text-[17px] font-extrabold leading-[1.55]; }
+  .card-big .card-cover { @apply aspect-[16/6] text-7xl sm:aspect-[16/5] sm:text-8xl; }
+  .card-big .card-title { @apply text-[24px] leading-[1.4] sm:text-[32px]; }
+  .card-big .card-body { @apply px-5 sm:px-6; }
+
+  .topic-head { @apply flex items-start gap-4; }
+  .section-title { @apply border-l-4 border-brand pl-3 text-xl font-extrabold tracking-tight; }
+  .side-box { @apply rounded-[var(--radius-card)] border border-line bg-surface p-5 shadow-[var(--shadow-soft)]; }
+  .side-title { @apply text-lg font-extrabold tracking-[0.2em]; }
 }
 
-/* ── News headline row (NewsRow.astro) ───────────────────────────── */
+/* ── Story row (StoryRow.astro); the pages list hundreds, so markup stays small ── */
 @layer components {
-  .news-row > a { @apply block px-4 py-3 transition-colors hover:bg-surface-2; }
-  .news-row b { @apply block font-bold leading-[1.6]; }
-  .news-row small { @apply mt-0.5 block text-xs font-bold text-ink-2; }
-  .news-row i { @apply mr-1.5 rounded-full bg-brand-soft px-2 py-0.5 not-italic text-brand; }
+  .story { @apply px-4 py-3; }
+  .story-title { @apply font-bold leading-[1.6] hover:text-brand hover:underline; }
+  .story-meta { @apply mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold text-ink-2; }
+  .story-topic { @apply rounded-full px-2 py-0.5 hover:underline; color: var(--t); background: var(--t-soft); }
+  .story-hot { @apply rounded-full bg-accent-soft px-2 py-0.5 text-accent; }
+  .story-more { @apply mt-1 text-xs font-bold text-ink-2; }
+  .story-more a { @apply text-brand underline underline-offset-2; }
+  .story-terms { @apply mt-1.5 flex flex-wrap gap-1.5; }
+  .term-btn {
+    @apply inline-flex min-h-8 items-center rounded-full border border-line bg-surface-2 px-2.5 text-xs font-bold text-ink transition-colors hover:border-brand hover:text-brand;
+  }
+}
+
+/* ── 名詞小卡 (native popover: opens without JavaScript, closes on outside tap or Esc) ── */
+@layer components {
+  .term-card {
+    @apply w-[min(22rem,calc(100vw-2rem))] rounded-[var(--radius-card)] border border-line bg-surface p-5 text-ink shadow-[var(--shadow-lift)];
+  }
+  /* Tailwind's reset zeroes the margin the browser uses to centre popovers. */
+  .term-card:popover-open { position: fixed; inset: 0; margin: auto; height: fit-content; }
+  .term-card::backdrop { background: rgb(0 0 0 / 0.25); }
 }
