@@ -16,6 +16,10 @@ export const typeLabel: Record<UpdateType, { text: string; emoji: string; cls: s
 
 export const updates: Update[] = [
   {
+    date: '2026-12-13', type: 'site', title: 'AI 新聞分類調整',
+    detail: '新聞聚焦在六個主題：法規與政策、資安與風險、AI 代理、生成式影音、AI 裝置（新增）、模型與產品；晶片算力、產業財經、學術研究、社會議題和無法分類的新聞不再收錄。'
+  },
+  {
     date: '2026-12-13', type: 'new', title: '第一批新技術文章上線',
     detail: 'AI 代理、MCP、RAG、推理模型、微調與 LoRA，每篇都附互動小實驗，文末列出最近的相關新聞。',
     articles: ['ai-agent', 'mcp', 'rag', 'reasoning-models', 'fine-tuning-lora']
