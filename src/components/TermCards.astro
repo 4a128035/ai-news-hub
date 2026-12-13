@@ -2,13 +2,14 @@
 // The 名詞小卡 popovers for every term used on the page, rendered once each.
 // Native popover: the buttons in StoryRow open them without any script.
 import type { Term } from '../data/glossary'
+import Icon from './Icon.astro'
 interface Props { terms: Term[] }
 const unique = [...new Map(Astro.props.terms.map(t => [t.id, t])).values()]
 ---
 
 {unique.map(t => (
   <div id={`term-${t.id}`} popover class="term-card" role="dialog" aria-labelledby={`term-${t.id}-title`}>
-    <p class="text-xs font-extrabold text-brand"><span aria-hidden="true">📖</span> 名詞小卡</p>
+    <p class="text-xs font-extrabold text-brand"><Icon name="book" class="-mt-0.5 mr-1 align-middle" />名詞小卡</p>
     <p id={`term-${t.id}-title`} class="mt-1 text-lg font-extrabold">{t.term}</p>
     <p class="mt-2 text-[15px] leading-[1.8]">{t.plain}</p>
     <button type="button" popovertarget={`term-${t.id}`} popovertargetaction="hide" class="mt-4 inline-flex min-h-11 items-center rounded-[var(--radius-btn)] bg-brand px-5 text-sm font-extrabold text-on-brand">知道了</button>

@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-13', type: 'site', title: '新聞卡片的火焰與書本圖示換新',
+    detail: '新聞上「幾家媒體報導」的火焰標記，以及名詞「是什麼？」按鈕和名詞小卡上的書本，都從表情符號換成未來科技風的線條圖示。'
+  },
+  {
     date: '2026-12-13', type: 'site', title: '「關於」與「更新紀錄」換上新圖示',
     detail: '這兩頁的表情符號也換成和主題相同的未來科技風線條圖示，整個網站的圖示風格統一。'
   },

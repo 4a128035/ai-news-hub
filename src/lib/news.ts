@@ -12,7 +12,7 @@ export interface NewsItem extends RawItem { topic: NewsTopic; day: string }
 export interface Story {
   main: NewsItem
   others: NewsItem[]
-  /** How many different media reported it; 2 or more is shown as 「🔥 N 家媒體報導」. */
+  /** How many different media reported it; 2 or more is shown as 「N 家媒體報導」 with a flame icon. */
   sourceCount: number
   terms: Term[]
 }

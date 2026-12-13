@@ -12,7 +12,7 @@ const day = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', month: '
     <span class="card-cover h-14 rounded-xl text-2xl" aria-hidden="true"><Icon name={main.topic.id} /></span>
     <span>
       <span class="block text-[15px] font-bold leading-[1.55] group-hover:underline">{main.title}<span class="sr-only">（在新分頁開啟）</span></span>
-      <span class="mt-1 block text-xs font-bold text-ink-2">{day}・<span class="text-accent">🔥 {sourceCount} 家媒體</span></span>
+      <span class="mt-1 block text-xs font-bold text-ink-2">{day}・<span class="text-accent"><Icon name="fire" class="-mt-0.5 mr-0.5 align-middle" />{sourceCount} 家媒體</span></span>
     </span>
   </a>
 </li>

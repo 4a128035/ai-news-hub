@@ -1,6 +1,6 @@
 ---
 // A story as a card, iThome style: a cover in the topic's colour with its icon (media photos are
-// copyrighted, so none are used), a 「主題｜來源」 line, the headline, date, 🔥 badge and 名詞小卡 buttons.
+// copyrighted, so none are used), a 「主題｜來源」 line, the headline, date, flame badge and 名詞小卡 buttons.
 // `big` is the 大頭條 at the top of the page.
 import type { Story } from '../lib/news'
 import { url } from '../lib/url'
@@ -22,14 +22,14 @@ const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12:
   <div class="card-body pt-2">
     <p class="story-meta">
       <span>{when}</span>
-      {sourceCount > 1 && <span class="story-hot"><span aria-hidden="true">🔥</span> {sourceCount} 家媒體報導</span>}
+      {sourceCount > 1 && <span class="story-hot"><Icon name="fire" class="-mt-0.5 mr-0.5 align-middle" />{sourceCount} 家媒體報導</span>}
       <a class="hover:underline" href={url(`topic/${main.topic.id}/`)}>更多{main.topic.name} →</a>
     </p>
     {others.length > 0 && (
       <p class="story-more">其他報導：{others.map((o, i) => <>{i > 0 && '、'}<a href={o.link} target="_blank" rel="noopener noreferrer">{o.source}<span class="sr-only">：{o.title}（在新分頁開啟）</span></a></>)}</p>
     )}
     {terms.length > 0 && (
-      <p class="story-terms">{terms.map(t => <button type="button" class="term-btn" popovertarget={`term-${t.id}`}><span aria-hidden="true">📖</span> {t.term.split('（')[0]}是什麼？</button>)}</p>
+      <p class="story-terms">{terms.map(t => <button type="button" class="term-btn" popovertarget={`term-${t.id}`}><Icon name="book" class="mr-1" />{t.term.split('（')[0]}是什麼？</button>)}</p>
     )}
   </div>
 </article>

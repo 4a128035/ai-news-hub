@@ -44,7 +44,7 @@ const showTopic = !topic
   ) : (
     <header>
       <h1 class="sr-only">今天的 AI 新聞</h1>
-      <p class="text-sm text-ink-2">每天早上自動整理 {sourceNames} 的 AI 新聞・更新於 {updated}。看到不懂的名詞，按 <span class="whitespace-nowrap font-bold text-ink">📖 是什麼？</span> 看白話解說。</p>
+      <p class="text-sm text-ink-2">每天早上自動整理 {sourceNames} 的 AI 新聞・更新於 {updated}。看到不懂的名詞，按 <span class="whitespace-nowrap font-bold text-ink"><Icon name="book" class="-mt-0.5 mr-1 align-middle" />是什麼？</span> 看白話解說。</p>
     </header>
   )}
 
@@ -147,7 +147,7 @@ const showTopic = !topic
         <p>每天早上 6 點自動抓取，保留 {keepDays} 天。最後更新：{updated}。</p>
         {failed.length > 0 && <p>這次沒抓到：{failed.join('、')}，下次更新會再試。</p>}
         <p>來源：{sourceNames}。本站只列出標題與連結，內容版權屬於各媒體。</p>
-        <p>分類由關鍵字自動判斷，偶爾會分錯；<span class="whitespace-nowrap">🔥 標記</span>代表多家媒體都報導了同一件事。</p>
+        <p>分類由關鍵字自動判斷，偶爾會分錯；<span class="whitespace-nowrap"><Icon name="fire" class="-mt-0.5 mr-0.5 align-middle text-accent" />標記</span>代表多家媒體都報導了同一件事。</p>
       </section>
     </aside>
   </div>

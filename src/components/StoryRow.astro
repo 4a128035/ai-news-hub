@@ -1,6 +1,6 @@
 ---
 // One story: the first headline (opens the original in a new tab), its topic, time and source,
-// a 🔥 badge when several media reported it, links to their reports, and 名詞小卡 buttons.
+// a flame badge when several media reported it, links to their reports, and 名詞小卡 buttons.
 import type { Story } from '../lib/news'
 import { url } from '../lib/url'
 import Icon from './Icon.astro'
@@ -15,12 +15,12 @@ const when = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hour12:
   <p class="story-meta">
     {showTopic && <a class={`story-topic t-${main.topic.id}`} href={url(`topic/${main.topic.id}/`)}><Icon name={main.topic.id} class="-mt-0.5 align-middle" /> {main.topic.name}</a>}
     <span>{when}・{main.source}</span>
-    {sourceCount > 1 && <span class="story-hot"><span aria-hidden="true">🔥</span> {sourceCount} 家媒體報導</span>}
+    {sourceCount > 1 && <span class="story-hot"><Icon name="fire" class="-mt-0.5 mr-0.5 align-middle" />{sourceCount} 家媒體報導</span>}
   </p>
   {others.length > 0 && (
     <p class="story-more">其他報導：{others.map((o, i) => <>{i > 0 && '、'}<a href={o.link} target="_blank" rel="noopener noreferrer">{o.source}<span class="sr-only">：{o.title}（在新分頁開啟）</span></a></>)}</p>
   )}
   {terms.length > 0 && (
-    <p class="story-terms">{terms.map(t => <button type="button" class="term-btn" popovertarget={`term-${t.id}`}><span aria-hidden="true">📖</span> {t.term.split('（')[0]}是什麼？</button>)}</p>
+    <p class="story-terms">{terms.map(t => <button type="button" class="term-btn" popovertarget={`term-${t.id}`}><Icon name="book" class="mr-1" />{t.term.split('（')[0]}是什麼？</button>)}</p>
   )}
 </li>
