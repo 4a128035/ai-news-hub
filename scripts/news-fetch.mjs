@@ -27,13 +27,15 @@ const text = raw => raw
   .replace(/\s+/g, ' ')
   .trim()
 
-/** The article's paragraphs: inside <article> when there is one, without scripts, menus and sidebars. */
+const paragraphs = (html, tags = 'p|h2|h3|li') =>
+  [...html.matchAll(new RegExp(`<(${tags})[\\s>][\\s\\S]*?<\\/\\1>`, 'gi'))].map(m => text(m[0])).filter(p => p.length >= 8).join('\n')
+
+/** The article's paragraphs, without scripts, menus and sidebars: from the <article> with the most text, or, when
+ *  <article> only wraps small cards (電腦王阿達 uses it for related posts), from every <p> on the page. */
 function extract(html) {
-  let body = html.replace(/<(script|style|noscript|svg|nav|aside|footer|form|figure)[\s>][\s\S]*?<\/\1>/gi, '')
-  const articles = body.match(/<article[\s>][\s\S]*?<\/article>/gi)
-  if (articles) body = articles.sort((a, b) => b.length - a.length)[0]
-  const paras = [...body.matchAll(/<(p|h2|h3|li)[\s>][\s\S]*?<\/\1>/gi)].map(m => text(m[0])).filter(p => p.length >= 8)
-  return paras.join('\n').slice(0, MAX_CHARS)
+  const body = html.replace(/<(script|style|noscript|svg|nav|aside|footer|form|figure)[\s>][\s\S]*?<\/\1>/gi, '')
+  const best = (body.match(/<article[\s>][\s\S]*?<\/article>/gi) ?? []).map(a => paragraphs(a)).sort((a, b) => b.length - a.length)[0] ?? ''
+  return (best.length >= 300 ? best : paragraphs(body, 'p')).slice(0, MAX_CHARS)
 }
 
 /** Only https pages of a source that allows reading its pages (see readPage in news-sources.mjs). */

@@ -12,5 +12,7 @@ export const USER_AGENT = 'Mozilla/5.0 (compatible; ai-news-hub news fetcher; pe
 export const sources = [
   { id: 'technews', name: 'TechNews 科技新報', url: 'https://technews.tw/category/ai/feed/', hosts: ['technews.tw'], readPage: false },
   { id: 'ithome', name: 'iThome', url: 'https://www.ithome.com.tw/rss', hosts: ['ithome.com.tw'], readPage: true },
-  { id: 'inside', name: 'INSIDE', url: 'https://www.inside.com.tw/feed/rss', hosts: ['inside.com.tw'], readPage: false }
+  { id: 'inside', name: 'INSIDE', url: 'https://www.inside.com.tw/feed/rss', hosts: ['inside.com.tw'], readPage: false },
+  { id: 'techbang', name: 'T客邦', url: 'https://www.techbang.com/posts.rss', hosts: ['techbang.com'], readPage: true },
+  { id: 'kocpc', name: '電腦王阿達', url: 'https://www.kocpc.com.tw/feed', hosts: ['kocpc.com.tw'], readPage: true }
 ]

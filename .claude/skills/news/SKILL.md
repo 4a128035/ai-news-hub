@@ -26,7 +26,7 @@ node scripts/news-fetch.mjs
 
 - 工作區有未 commit 的修改：先停下來問使用者怎麼處理，不要自己丟掉。
 - `news-fetch.mjs` 會把每則的內容存到 `.news-work/articles/N.txt`，並列出每一則（編號、媒體、標題）。
-  - iThome：下載文章網頁的原文。
+  - iThome、T客邦、電腦王阿達：下載文章網頁的原文。
   - TechNews、INSIDE：這兩家的 robots.txt 拒絕 AI 爬蟲，所以**不下載網頁**，只用媒體自己在 RSS 提供的內容，清單上標 `[RSS]`。RSS 內容可能很短（TechNews 每則只有開頭約 50 字），判斷時要考慮資訊可能不完整。
   - 兩種都拿不到的標 `[原文失敗]`。
   - **不要**為了讀到完整內容而另外去抓 TechNews、INSIDE 的網頁（包括用 WebFetch）。
@@ -36,7 +36,7 @@ node scripts/news-fetch.mjs
 
 看 `news-fetch.mjs` 印出的清單，把**一看就確定**不收的標成淘汰（見第 4 步「不收」）。拿不準的一律留到下一步讀原文。
 
-同一件事有好幾家媒體報導時，只挑一則內容最完整的送去讀（通常是 iThome 的原文），其他幾則之後直接沿用它的判斷。
+同一件事有好幾家媒體報導時，只挑一則內容最完整的送去讀（優先選有網頁原文的 iThome、T客邦、電腦王阿達），其他幾則之後直接沿用它的判斷。
 
 ## 3. Haiku 讀原文
 

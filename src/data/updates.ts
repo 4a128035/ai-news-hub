@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-13', type: 'site', title: '新增兩個新聞來源：T客邦、電腦王阿達',
+    detail: '新聞來源從三家增加到五家，新加入的 T客邦 和 電腦王阿達 都沒有拒絕 AI 讀取，消費性 AI 產品、AI 代理和 AI 裝置（手機、眼鏡等）的新聞會更多。'
+  },
+  {
     date: '2026-12-13', type: 'site', title: '尊重媒體對 AI 的使用意願',
     detail: 'TechNews 科技新報和 INSIDE 的網站設定表明不希望被 AI 讀取，所以這兩家的新聞不再下載文章網頁，只用媒體自己在 RSS 提供的內容來分類和寫摘要；收集新聞的程式也會如實表明自己的身分。「關於」頁新增聯絡方式：媒體不希望被收錄的話，可以到 GitHub 留言，會立即移除。'
   },
