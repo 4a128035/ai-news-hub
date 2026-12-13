@@ -5,7 +5,7 @@ import Icon from '../components/Icon.astro'
 import { sources } from '../lib/news'
 
 const parts = [
-  { icon: 'other', title: '每日新聞', text: '每天從幾家中文科技媒體的 RSS 收集 AI 相關標題，晚上由 AI 讀過每則新聞的原文，判斷要不要收錄、分到六個主題（法規、資安、AI 代理、生成式影音、AI 裝置、模型與產品）之一，並寫一到兩句白話摘要，確認後上架，保留 14 天。網站只放標題、自行撰寫的摘要和原文連結，不轉載內文；想看完整內容請點進原文。' },
+  { icon: 'other', title: '每日新聞', text: '每天從幾家中文科技媒體的 RSS 收集 AI 相關標題，晚上由 AI 讀過每則新聞的內容（媒體在 RSS 提供的內容；網站不拒絕 AI 讀取的媒體，才會讀文章網頁），判斷要不要收錄、分到六個主題（法規、資安、AI 代理、生成式影音、AI 裝置、模型與產品）之一，並寫一到兩句白話摘要，確認後上架，保留 14 天。網站只放標題、自行撰寫的摘要和原文連結，不轉載內文；想看完整內容請點進原文。' },
   { icon: 'book', title: '名詞小卡', text: '新聞標題裡的專有名詞（例如 LLM、AI 代理、深偽），按一下「是什麼？」就跳出一句白話解說，不是資訊背景也看得懂。' }
 ]
 
@@ -13,7 +13,7 @@ const stack = [
   { name: 'Astro', role: '把新聞資料組成靜態網頁，幾乎不需要 JavaScript' },
   { name: 'Tailwind CSS', role: '把設計規範（色彩、字級、間距）變成可重複使用的樣式' },
   { name: 'GitHub Actions', role: '每天早上和傍晚收集新聞標題；推送後自動做安全檢查、建置、部署到 GitHub Pages' },
-  { name: 'Claude Code skill', role: '每天晚上讀新聞原文：Haiku 負責閱讀、Sonnet 負責分類和寫白話摘要' }
+  { name: 'Claude Code skill', role: '每天晚上讀新聞內容：Haiku 負責閱讀、Sonnet 負責分類和寫白話摘要' }
 ]
 ---
 
@@ -33,6 +33,7 @@ const stack = [
         ))}
       </ul>
       <p class="mt-6 max-w-2xl text-ink-2">新聞來源：{sources.map(s => s.name).join('、')}。分類和摘要由 AI 產生，仍可能有誤，請以原文為準；股價漲跌和八卦新聞不收錄。</p>
+      <p class="mt-3 max-w-2xl text-ink-2">媒體如果不希望自己的新聞被本站收錄，請到 <a href="https://github.com/4a128035/ai-news-hub/issues" class="font-bold text-ink underline">GitHub 留言</a>告知，收到後會立即移除，並停止收錄。</p>
     </section>
 
     <section aria-labelledby="stack-title">

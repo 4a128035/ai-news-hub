@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-13', type: 'site', title: '尊重媒體對 AI 的使用意願',
+    detail: 'TechNews 科技新報和 INSIDE 的網站設定表明不希望被 AI 讀取，所以這兩家的新聞不再下載文章網頁，只用媒體自己在 RSS 提供的內容來分類和寫摘要；收集新聞的程式也會如實表明自己的身分。「關於」頁新增聯絡方式：媒體不希望被收錄的話，可以到 GitHub 留言，會立即移除。'
+  },
+  {
     date: '2026-12-13', type: 'site', title: '改版前未經挑選的舊新聞全部下架',
     detail: '原本預計讓改版前的舊新聞在 14 天內慢慢下架，現在改成一次全部移除。網站上只留下 AI 讀過原文、挑選並寫好白話摘要的新聞，所以這幾天新聞會比較少，之後每天晚上會陸續增加。'
   },

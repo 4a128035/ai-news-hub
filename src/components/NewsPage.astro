@@ -44,7 +44,7 @@ const showTopic = !topic
   ) : (
     <header>
       <h1 class="sr-only">今天的 AI 新聞</h1>
-      <p class="text-sm text-ink-2">每天晚上由 AI 讀過 {sourceNames} 的 AI 新聞原文後，分類並寫成白話摘要・更新於 {updated}。看到不懂的名詞，按 <span class="whitespace-nowrap font-bold text-ink"><Icon name="book" class="-mt-0.5 mr-1 align-middle" />是什麼？</span> 看白話解說。</p>
+      <p class="text-sm text-ink-2">每天晚上由 AI 讀過 {sourceNames} 的 AI 新聞內容後，分類並寫成白話摘要・更新於 {updated}。看到不懂的名詞，按 <span class="whitespace-nowrap font-bold text-ink"><Icon name="book" class="-mt-0.5 mr-1 align-middle" />是什麼？</span> 看白話解說。</p>
     </header>
   )}
 
@@ -147,7 +147,7 @@ const showTopic = !topic
         <p>每天晚上整理上架，保留 {keepDays} 天。最後更新：{updated}。</p>
         {failed.length > 0 && <p>這次沒抓到：{failed.join('、')}，下次更新會再試。</p>}
         <p>來源：{sourceNames}。本站只列出標題、自行撰寫的白話摘要與原文連結，新聞內容版權屬於各媒體。</p>
-        <p>分類和摘要由 AI 讀過原文後產生，仍可能有誤，請以原文為準；<span class="whitespace-nowrap"><Icon name="fire" class="-mt-0.5 mr-0.5 align-middle text-accent" />標記</span>代表多家媒體都報導了同一件事。</p>
+        <p>分類和摘要由 AI 讀過新聞內容後產生，仍可能有誤，請以原文為準；<span class="whitespace-nowrap"><Icon name="fire" class="-mt-0.5 mr-0.5 align-middle text-accent" />標記</span>代表多家媒體都報導了同一件事。</p>
       </section>
     </aside>
   </div>
