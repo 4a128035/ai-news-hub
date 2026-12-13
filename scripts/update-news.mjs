@@ -1,10 +1,14 @@
 // Daily AI news update: fetch a whitelist of RSS feeds, merge with the saved archive, keep the last 30 days,
 // and write src/data/news-archive.json (committed by the scheduled workflow, then read by the AI 新聞 page).
 // Feeds only carry their latest few dozen items, so the archive is what makes news last a month.
-// Only titles, dates and https links on each source's own domain are kept (no article text).
+// Only titles, dates, https links on each source's own domain, the media's own short tags, and `hints` are kept.
+// `hints` are the classification rule words (src/data/news-topics.ts) that appear in the RSS summary: the
+// summary helps put a headline in the right topic, but it is the media's text, so it is never stored.
+// Imports a .ts file, so it needs Node 22.18+ (type stripping); the workflow runs Node 24.
 // A failed feed is skipped and the existing archive is kept, so a bad day never empties the page.
 // Usage: node scripts/update-news.mjs
 import { readFile, writeFile } from 'node:fs/promises'
+import { hintsIn } from '../src/data/news-topics.ts'
 
 const ARCHIVE = new URL('../src/data/news-archive.json', import.meta.url)
 const KEEP_DAYS = 30
@@ -63,7 +67,14 @@ async function fetchSource(src, since) {
     const date = parseDate(tag(block, 'pubDate') || tag(block, 'dc:date'))
     if (!title || !link || !date || date.getTime() < since || date.getTime() > Date.now() + 86400_000) continue
     if (!src.aiOnly && !(AI_UPPER.test(title) || AI_WORDS.test(title))) continue
-    items.push({ title, link, date: date.toISOString(), source: src.name, lang: src.lang })
+    const summary = tag(block, 'description').slice(0, 600)
+    const tags = [...new Set([...block.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map(m => clean(m[1])))]
+      .filter(t => t && t.length <= 20).slice(0, 8)
+    const item = { title, link, date: date.toISOString(), source: src.name, lang: src.lang }
+    if (tags.length) item.tags = tags
+    const hints = hintsIn(summary)
+    if (hints.length) item.hints = hints
+    items.push(item)
   }
   return items
 }

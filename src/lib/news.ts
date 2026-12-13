@@ -5,7 +5,7 @@ import archive from '../data/news-archive.json'
 import { isShown, topicOf, topics, type NewsTopic } from '../data/news-topics'
 import { termsIn, type Term } from '../data/glossary'
 
-interface RawItem { title: string; link: string; date: string; source: string; lang: string }
+interface RawItem { title: string; link: string; date: string; source: string; lang: string; tags?: string[]; hints?: string[] }
 export interface NewsItem extends RawItem { topic: NewsTopic; day: string }
 
 /** One event: the first headline about it plus the same event as reported elsewhere. */
@@ -24,8 +24,8 @@ export const tz = 'Asia/Taipei'
 export const taipeiDay = (d: string) => new Intl.DateTimeFormat('en-CA', { timeZone: tz }).format(new Date(d))
 
 export const news: NewsItem[] = data.items
-  .filter(i => i.lang === 'zh' && isShown(i.title))
-  .map(i => ({ ...i, topic: topicOf(i.title), day: taipeiDay(i.date) }))
+  .filter(i => i.lang === 'zh' && isShown(i))
+  .map(i => ({ ...i, topic: topicOf(i), day: taipeiDay(i.date) }))
   .sort((a, b) => b.date.localeCompare(a.date))
 
 export const { failed, updatedAt, keepDays, sources } = data
