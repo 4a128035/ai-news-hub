@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T14:03:43.639Z",
+ "updatedAt": "2026-12-13T14:13:23.909Z",
  "keepDays": 14,
  "failed": [],
  "sources": [
@@ -37,6 +37,44 @@
    "topic": "model",
    "summary": "OpenAI 推出新模型 GPT-6.3 Astra，能自己連續工作超過一天，也看得懂影音；付費用戶的使用額度加倍。",
    "story": "openai-gpt-6-3-astra"
+  },
+  {
+   "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
+   "link": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
+   "date": "2026-12-13T07:30:48.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh",
+   "tags": [
+    "AI 人工智慧",
+    "環境科學",
+    "科技政策",
+    "資訊安全",
+    "AI 污染",
+    "OpenAI",
+    "公共妨害",
+    "心理污染"
+   ],
+   "topic": "law",
+   "summary": "美國多州以「危害公眾」為由控告 AI 公司，佛州已告 OpenAI，指聊天機器人可能加重妄想、傷害心理健康。",
+   "story": "ai-public-nuisance-lawsuits"
+  },
+  {
+   "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+   "link": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+   "date": "2026-12-13T00:30:24.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "財經",
+    "Bel-0",
+    "Belfort Labs",
+    "加密聊天機器人"
+   ],
+   "topic": "model",
+   "summary": "比利時新創 Belfort Labs 推出全程加密的聊天機器人試用版，但速度慢約 70 倍，公司目前仍能解讀對話。",
+   "story": "belfort-labs-bel-0-encrypted-chatbot"
   },
   {
    "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
@@ -78,6 +116,24 @@
    "topic": "risk",
    "summary": "日立和日本 AI 新創 Sakana AI 合作，用 AI 找出鐵路、工廠系統的漏洞並擬好修補方案，最後由專家決定是否套用。",
    "story": "hitachi-sakana-ai-ot-security"
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.3 Astra！首度原生理解影音，AI 代理可獨立工作逾 24 小時",
+   "link": "https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio",
+   "date": "2026-12-12T07:06:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh",
+   "tags": [
+    "人工智慧",
+    "Codex",
+    "GPT-6.3 Astra",
+    "影音理解",
+    "持續模式",
+    "AI自主性"
+   ],
+   "topic": "model",
+   "summary": "OpenAI 推出新模型 GPT-6.3 Astra，首度能直接看懂影片和聲音，還能自己連續工作超過 24 小時。",
+   "story": "openai-gpt-6-3-astra"
   },
   {
    "title": "黃仁勳向眾議院道歉，提改善「租賃式」出口方案 ，Nvidia 保有所有權",
