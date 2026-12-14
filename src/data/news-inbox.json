@@ -1,7 +1,706 @@
 {
- "updatedAt": "2026-12-13T14:31:28.101Z",
+ "updatedAt": "2026-12-14T09:45:13.575Z",
  "failed": [],
- "items": [],
+ "items": [
+  {
+   "title": "AI 模型難以預測，Anthropic 執行長坦言連專家也未必懂",
+   "link": "https://technews.tw/2026/12/14/ai-models-unpredictable-anthropic-ceo-experts/",
+   "date": "2026-12-14T09:10:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "名人談",
+    "國際觀察",
+    "AI 模型",
+    "AI 風險",
+    "Anthropic",
+    "Dario Amodei"
+   ]
+  },
+  {
+   "title": "AI 末日預言引焦慮，韋氏辭典 2026 年度代表字：能動性",
+   "link": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
+   "date": "2026-12-14T09:00:41.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技生活",
+    "網路趣聞",
+    "agency",
+    "AI",
+    "能動性",
+    "韋氏辭典"
+   ]
+  },
+  {
+   "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+   "link": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
+   "date": "2026-12-14T08:30:41.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "中國觀察",
+    "科技政策",
+    "AI 晶片",
+    "AI 算力",
+    "Blackwell 晶片",
+    "中國 AI 公司"
+   ]
+  },
+  {
+   "title": "AI 晶片融資激增＋抵押品折舊快 FT：景氣反轉不妙",
+   "link": "https://technews.tw/2026/12/14/rapid-ai-chip-depreciation-could-leave-borrowers-struggling-to-repay-debt/",
+   "date": "2026-12-14T08:10:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "晶片",
+    "雲端",
+    "AI 晶片",
+    "AI 融資",
+    "Neocloud",
+    "晶片抵押融資",
+    "晶片融資"
+   ]
+  },
+  {
+   "title": "MSI Prestige N16 Flip AI+ 開箱實測：RTX Spark N1X 晶片 + 128GB 統一記憶體，解放地端百億大模型戰力",
+   "link": "https://www.techbang.com/posts/135679-msi-prestige-n16-flip-ai-plus-rtx-spark-n1x-review",
+   "date": "2026-12-14T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "三星傳砸 3,000 億韓元投資 Rebellions，這家韓國 AI 晶片新創與和碩、技嘉都有關",
+   "link": "https://www.inside.com.tw/article/43168-samsung-rebellions-ai-chip-investment",
+   "date": "2026-12-14T07:58:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "半導體",
+    "新創",
+    "人工智慧",
+    "投資",
+    "晶圓代工",
+    "三星電子",
+    "AI 晶片",
+    "Rebellions"
+   ]
+  },
+  {
+   "title": "Anthropic 遭控遊說華府操控 AI 監管！薩克斯：恐藉合規門檻打壓開源模型",
+   "link": "https://www.inside.com.tw/article/43165-anthropic-david-sacks-ai-regulation-compute-threshold-open-source",
+   "date": "2026-12-14T07:35:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "科技政策與法律",
+    "人工智慧",
+    "Anthropic",
+    "AI",
+    "開源模型",
+    "人工智慧監管",
+    "政治遊說"
+   ]
+  },
+  {
+   "title": "把 Gemini 戴在臉上！Gentle Monster 攜手 Google、三星推出 AI 智慧眼鏡，41 克鏡框能拍照、翻譯還能語音導航",
+   "link": "https://www.techbang.com/posts/135647-gentle-monster-samsung-gemini-smart-glasses-launch",
+   "date": "2026-12-14T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Claude 自主寫程式分析 NASA 公開影像！不到五小時找出潛在矮行星",
+   "link": "https://www.techbang.com/posts/135587-claude-ai-discovers-dwarf-planet-nasa-images",
+   "date": "2026-12-14T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 股賣壓加重 美股基金單週慘失血 209 億美元",
+   "link": "https://finance.technews.tw/2026/12/14/us-equity-funds-suffer-20-9-billion-weekly-outflow/",
+   "date": "2026-12-14T06:40:25.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際金融",
+    "財經",
+    "AI 概念股",
+    "Fed",
+    "全球股票基金",
+    "升息",
+    "美股"
+   ]
+  },
+  {
+   "title": "16GB USB 隨身碟就能啟動 AI 模型！不用 Windows、Linux，RTX 3090 每秒跑出 105 Tokens",
+   "link": "https://www.kocpc.com.tw/archives/707114",
+   "date": "2026-12-14T06:21:36.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 趨勢與相關新聞",
+    "ai",
+    "CUDA",
+    "llm.asm",
+    "NVIDIA",
+    "Qwen",
+    "RTX 3090",
+    "人工智慧"
+   ]
+  },
+  {
+   "title": "哈佛「全球最難數學課」修課人數創新高，學生在 AI 顛覆數學界潮下求學",
+   "link": "https://technews.tw/2026/12/14/the-worlds-hardest-math-class-has-a-brutal-new-problem-and-ai-cant-solve-it/",
+   "date": "2026-12-14T06:20:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技教育",
+    "AI",
+    "Anthropic",
+    "Math 55",
+    "OpenAI",
+    "哈佛大學",
+    "數學"
+   ]
+  },
+  {
+   "title": "Meta 旗下五大服務傳當機！Facebook、IG、Threads 無法正常使用，Muse AI 也沒回應",
+   "link": "https://www.kocpc.com.tw/archives/707125",
+   "date": "2026-12-14T06:10:41.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "最新科技新聞",
+    "Facebook",
+    "Instagram",
+    "META",
+    "Muse",
+    "Threads",
+    "whatsapp"
+   ]
+  },
+  {
+   "title": "AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
+   "link": "https://finance.technews.tw/2026/12/14/bofa-sees-real-earnings-supporting-ai-stocks/",
+   "date": "2026-12-14T06:10:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "財經",
+    "AI 投資",
+    "AI 泡沫",
+    "標普 500 指數",
+    "美股"
+   ]
+  },
+  {
+   "title": "想退坑 Meta AI 助理 Muse？刪 App 沒用，得進設定「重置」才算真的清掉",
+   "link": "https://www.techbang.com/posts/135653-how-to-properly-reset-meta-ai-muse",
+   "date": "2026-12-14T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "GitHub 流量暴漲 14 倍！微軟：現在連 AI 都會自己寫程式了，還直呼它是「最難搞的客戶」",
+   "link": "https://www.techbang.com/posts/135061-github-load-surges-as-ai-agents-become-new-customers",
+   "date": "2026-12-14T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Anthropic 執行長 Amodei 談決策習慣：面臨重大決定時會找愛馬對話、釐清思緒",
+   "link": "https://ccc.technews.tw/2026/12/14/anthropic-ceo-amodei-consults-horse-major-decisions/",
+   "date": "2026-12-14T05:20:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "名人談",
+    "網路趣聞",
+    "AI 公司",
+    "AI 模型",
+    "Anthropic",
+    "Dario Amodei"
+   ]
+  },
+  {
+   "title": "不希望 AI 觸碰哪三個領域？Anthropic 調查揭 49 萬名用戶真實需求",
+   "link": "https://technews.tw/2026/12/14/what-half-a-million-people-want-from-ai/",
+   "date": "2026-12-14T05:04:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "Anthropic",
+    "Claude Code"
+   ]
+  },
+  {
+   "title": "AI 掃描人腦還原影片、聲音與對白！Meta 發表 Brain Perception Decoder",
+   "link": "https://www.inside.com.tw/article/43153-meta-brain-perception-decoder-fmri-video-audio-dialogue-reconstruction-four-volunteers",
+   "date": "2026-12-14T05:04:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "科學",
+    "腦機介面",
+    "Meta",
+    "fMRI"
+   ]
+  },
+  {
+   "title": "Google 傳暫停與 AI 資料標註新創 Mercor 合作，消息人士稱與中國業務無關",
+   "link": "https://technews.tw/2026/12/14/android-app-rules-2027-mandatory-foldable-support/",
+   "date": "2026-12-14T05:00:33.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "新創",
+    "AI 資料標註",
+    "Mercor",
+    "Micro1",
+    "科技戰",
+    "美中衝突"
+   ]
+  },
+  {
+   "title": "Gemini 新增七項第三方應用總數破 70 款，預告支援 Apple Health 搶攻健康管理",
+   "link": "https://technews.tw/2026/12/14/gemini-adds-7-third-party-apps-apple-health-support/",
+   "date": "2026-12-14T04:50:24.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "app",
+    "Gemini",
+    "Google",
+    "AI 助理",
+    "Apple 健康",
+    "健康數據",
+    "應用程式"
+   ]
+  },
+  {
+   "title": "建築師只有 2 成時間在設計：AI 讓畫圖變快，卡住整個產業的卻是「人」？｜卡內基美隆大學運算設計研究所教授 Jimmy【塞掐 Side Chat】E436",
+   "link": "https://www.inside.com.tw/feature/side-chat/43151-cmu-architecture-ai-design-education-side-chat",
+   "date": "2026-12-14T04:45:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "AI Agent",
+    "3D 列印",
+    "建築設計",
+    "卡內基美隆大學",
+    "Claude Code",
+    "運算設計",
+    "建築師"
+   ]
+  },
+  {
+   "title": "百度 GitHub 錯誤回報急刪反露餡，疑似動用逾 6,000 顆禁售輝達 B300 晶片訓練 AI",
+   "link": "https://technews.tw/2026/12/14/baidu-banned-nvidia-b300-chips-ai-training/",
+   "date": "2026-12-14T04:40:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "Nvidia",
+    "中國觀察",
+    "晶片",
+    "AI 模型",
+    "晶片管制",
+    "晶片走私"
+   ]
+  },
+  {
+   "title": "可串接信箱與行事曆，亞馬遜 AI 助理 AWS Quick 只花十週就吸引萬名員工使用",
+   "link": "https://technews.tw/2026/12/14/how-amazons-quick-ai-tool-took-off-so-quickly-inside-the-company/",
+   "date": "2026-12-14T04:30:26.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Amazon",
+    "職場",
+    "AI 代理",
+    "AI 助理",
+    "AWS Quick",
+    "亞馬遜",
+    "工作脈絡"
+   ]
+  },
+  {
+   "title": "AI 教父預言落空！美國放射科醫師年薪攀至 57 萬美元還是缺人",
+   "link": "https://technews.tw/2026/12/14/a-decade-after-the-godfather-of-ai-said-radiologists-were-obsolete-their-salaries-are-up-to-571k-and-demand-is-growing-fast/",
+   "date": "2026-12-14T04:20:58.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "醫療科技",
+    "AI 失業",
+    "Geoffrey Hinton",
+    "放射科醫師"
+   ]
+  },
+  {
+   "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
+   "link": "https://www.ithome.com.tw/news/181277",
+   "date": "2026-12-14T04:12:05.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 駭客代理沉迷復古遊戲陷阱，攻擊成功率降 21%",
+   "link": "https://infosecu.technews.tw/2026/12/14/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond/",
+   "date": "2026-12-14T04:00:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技趣聞",
+    "資訊安全",
+    "遊戲軟體",
+    "AI 攻擊",
+    "AI 玩遊戲",
+    "Tracebit",
+    "乒乓"
+   ]
+  },
+  {
+   "title": "Acer TravelMate P6 14 AI 開箱實測：不到 1 公斤碳纖維機身、搭載全新 Intel Core Ultra 系列 3 處理器的旗艦商務 AI 筆電",
+   "link": "https://www.techbang.com/posts/135652-acer-travelmate-p6-14-ai-review",
+   "date": "2026-12-14T04:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "Google 為新款 Googlebook 祭出近 500 美元限時優惠，免費送一年 AI Pro 與多款創作影音訂閱",
+   "link": "https://technews.tw/2026/12/14/4-limited-time-benefits-buying-brand-new-google-book/",
+   "date": "2026-12-14T03:30:32.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Android",
+    "Gemini",
+    "Google",
+    "筆記型電腦",
+    "AI 訂閱",
+    "Googlebook",
+    "串流"
+   ]
+  },
+  {
+   "title": "歐盟《人工智慧法案》AI 脫衣禁令正式生效！違規最高重罰新台幣 12 億元或全球年營收 7%",
+   "link": "https://www.techbang.com/posts/135530-eu-ai-act-ai-undressing-ban-fines",
+   "date": "2026-12-14T03:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "OpenAI 公布 AI 生成 abc 猜想證明，Lean 驗證過關仍待數學界審查",
+   "link": "https://technews.tw/2026/12/14/openai-claims-an-ai-proof-of-the-abc-conjecture-what-is-verified/",
+   "date": "2026-12-14T03:20:29.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "科技教育",
+    "abc 猜想",
+    "戴德金 ζ 函數",
+    "擴展黎曼猜想",
+    "數學界",
+    "黎曼猜想"
+   ]
+  },
+  {
+   "title": "那指 100 換股 Anthropic 入列、CoreWeave 出局",
+   "link": "https://finance.technews.tw/2026/12/14/nasdaq-100-rebalance-adds-anthropic-and-drops-coreweave/",
+   "date": "2026-12-14T03:10:17.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "Claude",
+    "證券",
+    "財經",
+    "雲端",
+    "Anthropic",
+    "CoreWeave",
+    "那斯達克 100 指數"
+   ]
+  },
+  {
+   "title": "Google Search Live 導入視覺回饋功能，由 Gemini 4 Live 強力驅動",
+   "link": "https://www.kocpc.com.tw/archives/707055",
+   "date": "2026-12-14T03:02:20.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 趨勢與相關新聞",
+    "ai",
+    "Google",
+    "Search Live",
+    "視覺回饋"
+   ]
+  },
+  {
+   "title": "Google AI 開發工具 Antigravity 傳異常耗損 SSD，單一用戶累計寫入高達 210TB",
+   "link": "https://technews.tw/2026/12/14/developers-report-google-ai-antigravity-writes-massively-ssd/",
+   "date": "2026-12-14T03:00:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "儲存設備",
+    "AI 代理",
+    "AI 程式",
+    "Google Antigravity",
+    "OpenAI Codex",
+    "SSD"
+   ]
+  },
+  {
+   "title": "真的有收買華府政客！Dario Amodei《60 分鐘》81 分鐘完整版 5 大爭議：承認砸錢打監管戰、暗酸白宮顧問、連重大決策都問 Claude",
+   "link": "https://www.kocpc.com.tw/archives/707053",
+   "date": "2026-12-14T02:43:20.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 趨勢與相關新聞",
+    "最新科技新聞",
+    "Anthropic",
+    "Claude",
+    "Dario Amodei"
+   ]
+  },
+  {
+   "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
+   "link": "https://www.ithome.com.tw/news/181270",
+   "date": "2026-12-14T02:12:42.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Google更新SynthID Detector支援C2PA內容憑證，圖片驗證Verify AI API全面上線",
+   "link": "https://www.ithome.com.tw/news/181271",
+   "date": "2026-12-14T02:12:10.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "美聯準會官員卡西卡里：未見 AI 產業完全泡沫化跡象",
+   "link": "https://finance.technews.tw/2026/12/14/fed-kashkari-no-signs-ai-bubble/",
+   "date": "2026-12-14T02:00:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際貿易",
+    "國際金融",
+    "財經",
+    "AI 技術",
+    "AI 投資",
+    "AI 泡沫化",
+    "Neel Kashkari"
+   ]
+  },
+  {
+   "title": "數學奇才陶哲軒：人類不再是智識宇宙中心，AI 正掀起認知界的哥白尼革命",
+   "link": "https://technews.tw/2026/12/14/terence-tao-ai-revolution/",
+   "date": "2026-12-14T01:40:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "科技生活",
+    "AI 數學",
+    "AI 模型",
+    "AI 革命",
+    "人類",
+    "哥白尼革命"
+   ]
+  },
+  {
+   "title": "AI 與 ASIC 浪潮推升測試需求，高盛力挺精測將迎接強勁成長",
+   "link": "https://finance.technews.tw/2026/12/14/ai-is-exhibiting-neuro-language-communication-that-is-difficult-for-humans-to-understand/",
+   "date": "2026-12-14T01:30:56.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "封裝測試",
+    "證券",
+    "財經",
+    "零組件",
+    "京元電",
+    "探針卡"
+   ]
+  },
+  {
+   "title": "AI 技術發展助長網攻風險，川普下令聯邦機關盤點資安漏洞",
+   "link": "https://infosecu.technews.tw/2026/12/14/ai-tech-fuels-cyber-attack-risks-trump-orders-federal-agencies-audit-vulnerabilities/",
+   "date": "2026-12-14T01:30:27.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技政策",
+    "資訊安全",
+    "AI 網攻",
+    "川普",
+    "政府機關",
+    "美國"
+   ]
+  },
+  {
+   "title": "美加強管制輝達晶片，專家籲台灣 AI 供應鏈正視地緣政治風險",
+   "link": "https://technews.tw/2026/12/14/us-tightens-nvidia-chip-controls-taiwan-ai-supply-chain-geopolitical-risks/",
+   "date": "2026-12-14T01:30:08.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "伺服器",
+    "國際觀察",
+    "零組件",
+    "台灣供應鏈",
+    "國安",
+    "地緣政治"
+   ]
+  },
+  {
+   "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+   "link": "https://www.ithome.com.tw/news/181266",
+   "date": "2026-12-14T01:12:14.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "OpenAI 上月營收幾乎全線落後目標，寄望新模型救火",
+   "link": "https://finance.technews.tw/2026/12/14/openai-revenue-misses-targets-hopes-new-model/",
+   "date": "2026-12-14T01:10:50.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "財經",
+    "CoreWeave",
+    "GPT-6.3 Astra",
+    "年化營收",
+    "甲骨文",
+    "股價"
+   ]
+  },
+  {
+   "title": "新創 World Mechanics 獲 a16z 領投 3,000 萬美元，專攻機器人 AI 可解釋性",
+   "link": "https://finance.technews.tw/2026/12/14/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "date": "2026-12-14T00:35:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "機器人",
+    "財經",
+    "World Mechanics",
+    "可解釋性",
+    "實體 AI"
+   ]
+  },
+  {
+   "title": "IBM併購AuthMind，強化HashiCorp Vault對AI代理的身分安全防護",
+   "link": "https://www.ithome.com.tw/news/181239",
+   "date": "2026-12-14T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI自主防禦恐造成重大營運中斷，Forescout預測2027年網路戰將轉向干擾民眾日常生活",
+   "link": "https://www.ithome.com.tw/news/181204",
+   "date": "2026-12-14T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "資工不再是鐵飯碗？AI 改寫升學版圖，美國大學生改選資安、醫療與實體技職",
+   "link": "https://technews.tw/2026/12/14/ai-implementation-talent-truth/",
+   "date": "2026-12-13T23:45:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "科技教育",
+    "AI 代理",
+    "初階職位",
+    "勞動市場",
+    "升學選擇",
+    "科技業"
+   ]
+  },
+  {
+   "title": "雲端大廠從買家變賣家！亞馬遜明年底開賣自研 AI 晶片 Trainium，如何突圍輝達、Google 兩座大山？",
+   "link": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/",
+   "date": "2026-12-13T23:30:28.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Amazon",
+    "半導體",
+    "晶片",
+    "AI 晶片",
+    "AWS Trainium",
+    "Google TPU",
+    "亞馬遜"
+   ]
+  },
+  {
+   "title": "【擴散篇】從4個Agent應用到全府8萬人，臺北市政府如何實現AI無門檻、人人都能用？",
+   "link": "https://www.ithome.com.tw/news/179779",
+   "date": "2026-12-13T19:12:44.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "【治理篇】從「用工序換算力」到資安與行政制度，臺北市政府如何治理AI Agent？",
+   "link": "https://www.ithome.com.tw/news/179732",
+   "date": "2026-12-13T19:12:31.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "【起源篇】從公務員缺工到CiviClaw的誕生，臺北市政府為何發展AI Agent？",
+   "link": "https://www.ithome.com.tw/news/179690",
+   "date": "2026-12-13T19:12:17.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "臺北市政府AI轉型之路",
+   "link": "https://www.ithome.com.tw/article/181249",
+   "date": "2026-12-13T19:12:06.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "美國17州失業保險系統遭AI輔助網攻，部分州政府薪資與承包款項支付系統亦因服務商資安事件而停擺",
+   "link": "https://www.ithome.com.tw/news/181280",
+   "date": "2026-12-13T17:12:01.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+   "link": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
+   "date": "2026-12-13T14:45:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "財經",
+    "AI Token",
+    "AI 成本",
+    "AI 支出",
+    "AI 模型",
+    "代理式流程"
+   ]
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
