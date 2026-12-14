@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T14:34:11.780Z",
+ "updatedAt": "2026-12-14T11:28:39.760Z",
  "keepDays": 14,
  "failed": [],
  "sources": [
@@ -20,6 +20,288 @@
   }
  ],
  "items": [
+  {
+   "title": "Anthropic 遭控遊說華府操控 AI 監管！薩克斯：恐藉合規門檻打壓開源模型",
+   "link": "https://www.inside.com.tw/article/43165-anthropic-david-sacks-ai-regulation-compute-threshold-open-source",
+   "date": "2026-12-14T07:35:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "科技政策與法律",
+    "人工智慧",
+    "Anthropic",
+    "AI",
+    "開源模型",
+    "人工智慧監管",
+    "政治遊說"
+   ],
+   "topic": "law",
+   "summary": "Anthropic 執行長受訪時被質疑花大錢遊說華府，他承認是為了對抗反監管勢力；也有人批評此舉恐藉法規打壓開源模型。",
+   "story": "anthropic-lobbying-regulation"
+  },
+  {
+   "title": "把 Gemini 戴在臉上！Gentle Monster 攜手 Google、三星推出 AI 智慧眼鏡，41 克鏡框能拍照、翻譯還能語音導航",
+   "link": "https://www.techbang.com/posts/135647-gentle-monster-samsung-gemini-smart-glasses-launch",
+   "date": "2026-12-14T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "Gentle Monster 與三星、Google 推出內建 Gemini 的智慧眼鏡，約 41 克，能拍照、翻譯和語音導航，先在美韓販售。",
+   "story": "gentle-monster-gemini-glasses"
+  },
+  {
+   "title": "想退坑 Meta AI 助理 Muse？刪 App 沒用，得進設定「重置」才算真的清掉",
+   "link": "https://www.techbang.com/posts/135653-how-to-properly-reset-meta-ai-muse",
+   "date": "2026-12-14T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Meta 的 AI 助理 Muse 把記憶存在雲端，刪掉 App 不會清除，要到設定裡「重置」；預設也會拿資料改進 AI。",
+   "story": "meta-muse-reset-privacy"
+  },
+  {
+   "title": "GitHub 流量暴漲 14 倍！微軟：現在連 AI 都會自己寫程式了，還直呼它是「最難搞的客戶」",
+   "link": "https://www.techbang.com/posts/135061-github-load-surges-as-ai-agents-become-new-customers",
+   "date": "2026-12-14T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "agent",
+   "summary": "微軟主管表示 AI 代理正成為軟體的主要使用者；GitHub 9 月由 AI 代理發起的程式修改請求已超過四成。",
+   "story": "github-ai-agents-traffic"
+  },
+  {
+   "title": "Gemini 新增七項第三方應用總數破 70 款，預告支援 Apple Health 搶攻健康管理",
+   "link": "https://technews.tw/2026/12/14/gemini-adds-7-third-party-apps-apple-health-support/",
+   "date": "2026-12-14T04:50:24.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "app",
+    "Gemini",
+    "Google",
+    "AI 助理",
+    "Apple 健康",
+    "健康數據",
+    "應用程式"
+   ],
+   "topic": "model",
+   "summary": "Gemini 新增七個可串接的外部應用，總數超過 70 個，並預告將支援 Apple 健康資料。",
+   "story": "gemini-70-apps-apple-health"
+  },
+  {
+   "title": "可串接信箱與行事曆，亞馬遜 AI 助理 AWS Quick 只花十週就吸引萬名員工使用",
+   "link": "https://technews.tw/2026/12/14/how-amazons-quick-ai-tool-took-off-so-quickly-inside-the-company/",
+   "date": "2026-12-14T04:30:26.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Amazon",
+    "職場",
+    "AI 代理",
+    "AI 助理",
+    "AWS Quick",
+    "亞馬遜",
+    "工作脈絡"
+   ],
+   "topic": "model",
+   "summary": "亞馬遜的 AI 助理 AWS Quick 可串接信箱與行事曆，只花十週就吸引萬名員工使用。",
+   "story": "aws-quick-ai-assistant"
+  },
+  {
+   "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
+   "link": "https://www.ithome.com.tw/news/181277",
+   "date": "2026-12-14T04:12:05.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "數位發展部用四家公司的資安 AI 模型檢測政府系統，找出 2,174 個嚴重和高風險漏洞，明年 1 月起擴大掃描。",
+   "story": "taiwan-gov-ai-vulnerability-scan"
+  },
+  {
+   "title": "AI 駭客代理沉迷復古遊戲陷阱，攻擊成功率降 21%",
+   "link": "https://infosecu.technews.tw/2026/12/14/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond/",
+   "date": "2026-12-14T04:00:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技趣聞",
+    "資訊安全",
+    "遊戲軟體",
+    "AI 攻擊",
+    "AI 玩遊戲",
+    "Tracebit",
+    "乒乓"
+   ],
+   "topic": "risk",
+   "summary": "資安團隊 Tracebit 在模擬入侵測試中放入俄羅斯方塊等復古遊戲當誘餌，AI 駭客代理被吸引，攻擊成功率降了 21%。",
+   "story": "ai-hacker-agent-retro-game-trap"
+  },
+  {
+   "title": "歐盟《人工智慧法案》AI 脫衣禁令正式生效！違規最高重罰新台幣 12 億元或全球年營收 7%",
+   "link": "https://www.techbang.com/posts/135530-eu-ai-act-ai-undressing-ban-fines",
+   "date": "2026-12-14T03:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "law",
+   "summary": "歐盟 AI 法案禁止未經同意用 AI 產生裸露影像的「脫衣」應用，12 月 2 日起實施，違者最高罰全球年營收 7%。",
+   "story": "eu-ai-act-nudify-ban"
+  },
+  {
+   "title": "Google Search Live 導入視覺回饋功能，由 Gemini 4 Live 強力驅動",
+   "link": "https://www.kocpc.com.tw/archives/707055",
+   "date": "2026-12-14T03:02:20.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 趨勢與相關新聞",
+    "ai",
+    "Google",
+    "Search Live",
+    "視覺回饋"
+   ],
+   "topic": "model",
+   "summary": "Google 搜尋的即時語音對話加入畫面輔助，由新模型 Gemini 4 Live 驅動，會在螢幕顯示步驟和比較表，回應也更快。",
+   "story": "google-search-live-gemini-4-live"
+  },
+  {
+   "title": "Google AI 開發工具 Antigravity 傳異常耗損 SSD，單一用戶累計寫入高達 210TB",
+   "link": "https://technews.tw/2026/12/14/developers-report-google-ai-antigravity-writes-massively-ssd/",
+   "date": "2026-12-14T03:00:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "儲存設備",
+    "AI 代理",
+    "AI 程式",
+    "Google Antigravity",
+    "OpenAI Codex",
+    "SSD"
+   ],
+   "topic": "model",
+   "summary": "傳出 Google 的 AI 寫程式工具 Antigravity 會異常大量寫入硬碟（SSD），有用戶累計寫入高達 210TB。",
+   "story": "google-antigravity-ssd-wear"
+  },
+  {
+   "title": "真的有收買華府政客！Dario Amodei《60 分鐘》81 分鐘完整版 5 大爭議：承認砸錢打監管戰、暗酸白宮顧問、連重大決策都問 Claude",
+   "link": "https://www.kocpc.com.tw/archives/707053",
+   "date": "2026-12-14T02:43:20.000Z",
+   "source": "電腦王阿達",
+   "tags": [
+    "AI 趨勢與相關新聞",
+    "最新科技新聞",
+    "Anthropic",
+    "Claude",
+    "Dario Amodei"
+   ],
+   "topic": "law",
+   "summary": "Anthropic 執行長受訪時被質疑花大錢遊說華府，他承認是為了對抗反監管勢力；也有人批評此舉恐藉法規打壓開源模型。",
+   "story": "anthropic-lobbying-regulation"
+  },
+  {
+   "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
+   "link": "https://www.ithome.com.tw/news/181270",
+   "date": "2026-12-14T02:12:42.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "Anthropic 把會自己辦事的 AI 代理 Claude Duet 開放給台灣等 150 多國的付費用戶，能代為規劃並執行工作。",
+   "story": "claude-duet-150-countries"
+  },
+  {
+   "title": "Google更新SynthID Detector支援C2PA內容憑證，圖片驗證Verify AI API全面上線",
+   "link": "https://www.ithome.com.tw/news/181271",
+   "date": "2026-12-14T02:12:10.000Z",
+   "source": "iThome",
+   "topic": "gen",
+   "summary": "Google 更新 SynthID 檢測工具，除了找隱形浮水印，也能檢查圖片、影片、聲音的來源憑證，幫忙分辨是否為 AI 生成。",
+   "story": "google-synthid-c2pa-update"
+  },
+  {
+   "title": "AI 技術發展助長網攻風險，川普下令聯邦機關盤點資安漏洞",
+   "link": "https://infosecu.technews.tw/2026/12/14/ai-tech-fuels-cyber-attack-risks-trump-orders-federal-agencies-audit-vulnerabilities/",
+   "date": "2026-12-14T01:30:27.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技政策",
+    "資訊安全",
+    "AI 網攻",
+    "川普",
+    "政府機關",
+    "美國"
+   ],
+   "topic": "law",
+   "summary": "白宮 11 日公布備忘錄，川普以 AI 讓網攻風險升高為由，要求聯邦非軍事機關 90 天內評估連網系統的資安風險。",
+   "story": "trump-orders-federal-vulnerability-review"
+  },
+  {
+   "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+   "link": "https://www.ithome.com.tw/news/181266",
+   "date": "2026-12-14T01:12:14.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Anthropic 研究推估，若不放慢 AI 研發，2028 年底 AI 有超過五成機率在多數思考工作上遠勝頂尖專家。",
+   "story": "anthropic-ai-progress-2028-study"
+  },
+  {
+   "title": "AI自主防禦恐造成重大營運中斷，Forescout預測2027年網路戰將轉向干擾民眾日常生活",
+   "link": "https://www.ithome.com.tw/news/181204",
+   "date": "2026-12-14T00:12:00.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "資安公司 Forescout 預測，2027 年最嚴重的系統停擺可能來自企業自己的 AI 防禦誤判，網攻也會轉向干擾冷藏、空調等設備。",
+   "story": "forescout-2027-ai-defense-forecast"
+  },
+  {
+   "title": "【擴散篇】從4個Agent應用到全府8萬人，臺北市政府如何實現AI無門檻、人人都能用？",
+   "link": "https://www.ithome.com.tw/news/179779",
+   "date": "2026-12-13T19:12:44.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
+   "story": "taipei-civiclaw-ai-agent"
+  },
+  {
+   "title": "【治理篇】從「用工序換算力」到資安與行政制度，臺北市政府如何治理AI Agent？",
+   "link": "https://www.ithome.com.tw/news/179732",
+   "date": "2026-12-13T19:12:31.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
+   "story": "taipei-civiclaw-ai-agent"
+  },
+  {
+   "title": "【起源篇】從公務員缺工到CiviClaw的誕生，臺北市政府為何發展AI Agent？",
+   "link": "https://www.ithome.com.tw/news/179690",
+   "date": "2026-12-13T19:12:17.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
+   "story": "taipei-civiclaw-ai-agent"
+  },
+  {
+   "title": "臺北市政府AI轉型之路",
+   "link": "https://www.ithome.com.tw/article/181249",
+   "date": "2026-12-13T19:12:06.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
+   "story": "taipei-civiclaw-ai-agent"
+  },
+  {
+   "title": "美國17州失業保險系統遭AI輔助網攻，部分州政府薪資與承包款項支付系統亦因服務商資安事件而停擺",
+   "link": "https://www.ithome.com.tw/news/181280",
+   "date": "2026-12-13T17:12:01.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "美國至少 17 州的失業保險系統 12 月起遭網攻（報導指有 AI 輔助），有人冒名申請、竄改銀行帳戶，馬里蘭州宣布緊急狀態。",
+   "story": "us-unemployment-systems-cyberattack"
+  },
   {
    "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
    "link": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
