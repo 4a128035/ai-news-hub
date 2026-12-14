@@ -9,6 +9,10 @@ export const USER_AGENT = 'Mozilla/5.0 (compatible; ai-news-hub news fetcher; pe
 // readPage: whether the /news skill may download the article page for the AI to read. Only for sites whose
 // robots.txt does not turn AI crawlers away; TechNews and INSIDE block ClaudeBot, GPTBot and the like, so for
 // them only the text they publish in their own RSS feed is used. Check robots.txt again before adding a source.
+/** A feed URL that gets past CDN caches: TechNews' CloudFront once served a copy almost a day old.
+ *  Changes once an hour, so repeated runs still share one cached copy. */
+export const freshUrl = url => `${url}${url.includes('?') ? '&' : '?'}fresh=${new Date().toISOString().slice(0, 13).replace(/\D/g, '')}`
+
 export const sources = [
   { id: 'technews', name: 'TechNews 科技新報', url: 'https://technews.tw/category/ai/feed/', hosts: ['technews.tw'], readPage: false },
   { id: 'ithome', name: 'iThome', url: 'https://www.ithome.com.tw/rss', hosts: ['ithome.com.tw'], readPage: true },

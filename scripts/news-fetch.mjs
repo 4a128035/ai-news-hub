@@ -8,7 +8,7 @@
 //   .news-work/recent.json    stories published in the last 3 days, so a new report can join an existing story
 // Usage: node scripts/news-fetch.mjs
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises'
-import { sources, USER_AGENT } from './news-sources.mjs'
+import { sources, USER_AGENT, freshUrl } from './news-sources.mjs'
 
 const root = new URL('../', import.meta.url)
 const WORK = new URL('.news-work/', root)
@@ -65,7 +65,7 @@ async function fromFeed(link) {
     const map = new Map()
     for (const src of sources) {
       try {
-        const res = await fetch(src.url, { signal: AbortSignal.timeout(15000), headers: { 'User-Agent': USER_AGENT } })
+        const res = await fetch(freshUrl(src.url), { signal: AbortSignal.timeout(15000), headers: { 'User-Agent': USER_AGENT } })
         if (!res.ok) continue
         for (const block of (await res.text()).match(/<item[\s>][\s\S]*?<\/item>/g) ?? []) {
           const get = name => (block.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`, 'i'))?.[1] ?? '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')

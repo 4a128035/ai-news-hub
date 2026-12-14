@@ -7,7 +7,7 @@
 // the RSS summary is the media's text, and this repo is public.
 // Usage: node scripts/update-news.mjs
 import { readFile, writeFile } from 'node:fs/promises'
-import { sources, KEEP_DAYS, USER_AGENT } from './news-sources.mjs'
+import { sources, KEEP_DAYS, USER_AGENT, freshUrl } from './news-sources.mjs'
 
 const INBOX = new URL('../src/data/news-inbox.json', import.meta.url)
 const ARCHIVE = new URL('../src/data/news-archive.json', import.meta.url)
@@ -48,7 +48,7 @@ function safeLink(raw, hosts) {
 }
 
 async function fetchSource(src, since) {
-  const res = await fetch(src.url, {
+  const res = await fetch(freshUrl(src.url), {
     signal: AbortSignal.timeout(15000),
     headers: { 'User-Agent': USER_AGENT, Accept: 'application/rss+xml, application/xml, text/xml' }
   })
