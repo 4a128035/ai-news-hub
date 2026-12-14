@@ -9,6 +9,8 @@ interface RawItem {
   title: string; link: string; date: string; source: string; tags?: string[]
   /** Topic id, one- or two-sentence plain summary, and an id shared by reports of one event. */
   topic: string; summary: string; story: string
+  /** When the skill published it, and whether it is one of that evening's 今天必看 (both missing on early items). */
+  added?: string; pick?: true
 }
 export interface NewsItem extends Omit<RawItem, 'topic'> { topic: NewsTopic; day: string }
 
@@ -19,6 +21,8 @@ export interface Story {
   /** How many different media reported it; 2 or more is shown as 「N 家媒體報導」 with a flame icon. */
   sourceCount: number
   terms: Term[]
+  /** Marked 今天必看 by the skill. */
+  pick: boolean
 }
 
 const data = archive as { items: RawItem[]; failed: string[]; updatedAt: string; keepDays: number; sources: { name: string }[] }
@@ -46,7 +50,7 @@ function buildStories(items: NewsItem[]): Story[] {
       const [main, ...rest] = sorted
       // One extra link per other medium; a repost by the same medium adds nothing.
       const others = rest.filter((o, k) => o.source !== main.source && rest.findIndex(x => x.source === o.source) === k)
-      return { main, others, sourceCount: 1 + others.length, terms: termsIn(`${main.title} ${main.summary}`) }
+      return { main, others, sourceCount: 1 + others.length, terms: termsIn(`${main.title} ${main.summary}`), pick: g.some(i => i.pick) }
     })
     .sort((a, b) => b.main.date.localeCompare(a.main.date))
 }
@@ -68,6 +72,15 @@ export function featured(list: Story[]): Story | undefined {
   return [...list]
     .filter(s => Date.parse(s.main.date) > since)
     .sort((a, b) => b.sourceCount - a.sourceCount || b.main.date.localeCompare(a.main.date))[0] ?? list[0]
+}
+
+/** 今天必看: the stories the last /news run marked as must-read; the 大頭條 alone when it marked none. */
+export function mustRead(list: Story[]): Story[] {
+  const latest = news.reduce((m, i) => (i.added && i.added > m ? i.added : m), '')
+  const picked = list.filter(s => s.pick && [s.main, ...s.others].some(i => i.added === latest))
+  if (picked.length) return picked
+  const lead = featured(list)
+  return lead ? [lead] : []
 }
 
 /** 熱門新聞: stories several media reported in the last 7 days, newest first. */

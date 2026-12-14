@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-14', type: 'site', title: '首頁改成「今天必看」，每天最多 8 件新聞',
+    detail: '新聞太多看不完，所以每天只挑最重要的 8 件上架，優先選會影響一般人生活、權益和安全的新聞。首頁最上面先列出當天最值得知道的 1～3 件「今天必看」，其他新聞依日期收起來，想看再按一下展開。'
+  },
+  {
     date: '2026-12-13', type: 'site', title: '新增兩個新聞來源：T客邦、電腦王阿達',
     detail: '新聞來源從三家增加到五家，新加入的 T客邦 和 電腦王阿達 都沒有拒絕 AI 讀取，消費性 AI 產品、AI 代理和 AI 裝置（手機、眼鏡等）的新聞會更多。'
   },

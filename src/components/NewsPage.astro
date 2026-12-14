@@ -1,6 +1,8 @@
 ---
-// The news page body, shared by the home page (all topics) and each topic page. Laid out after iThome:
-// one big 大頭條, a grid of the newest stories as cards, then every story by day; the sidebar holds
+// The news page body, shared by the home page (all topics) and each topic page. Readers have a few minutes:
+// the home page opens with 今天必看 (the few stories the last /news run marked) and folds every other story
+// away by day. Topic pages, laid out after iThome: one big 大頭條, a grid of the newest stories as cards, then
+// every story by day. The sidebar holds
 // 今日重點, 熱門新聞 (reported by several media), and a plain-language guide to the topics.
 import StoryCard from './StoryCard.astro'
 import StoryRow from './StoryRow.astro'
@@ -8,7 +10,7 @@ import HotItem from './HotItem.astro'
 import TermCards from './TermCards.astro'
 import Icon from './Icon.astro'
 import { topics, type NewsTopic } from '../data/news-topics'
-import { storiesOf, stories, featured, hot, byDay, isRecent, dayLabel, failed, updatedAt, keepDays, sources, tz } from '../lib/news'
+import { storiesOf, stories, featured, mustRead, hot, byDay, isRecent, dayLabel, failed, updatedAt, keepDays, sources, tz } from '../lib/news'
 import { url } from '../lib/url'
 
 interface Props { topic?: NewsTopic }
@@ -17,10 +19,13 @@ const { topic } = Astro.props
 const CARDS = 6
 const OPEN_DAYS = 7 // later days sit in one <details> so the page stays short
 const list = storiesOf(topic?.id)
-const lead = featured(list)
-const cards = list.filter(s => s !== lead).slice(0, CARDS)
+const must = topic ? [] : mustRead(list)
+const lead = topic ? featured(list) : must[0]
+const cards = topic ? list.filter(s => s !== lead).slice(0, CARDS) : must.slice(1)
+/** On the home page the 今天必看 stories are not repeated in the lists below. */
+const rest = list.filter(s => !must.includes(s))
 const hotList = hot(list)
-const days = byDay(list)
+const days = byDay(rest)
 const recentDays = days.slice(0, OPEN_DAYS)
 const olderDays = days.slice(OPEN_DAYS)
 const olderCount = olderDays.reduce((n, d) => n + d.list.length, 0)
@@ -54,13 +59,27 @@ const showTopic = !topic
 
   <div class="mt-5 grid gap-10 lg:grid-cols-[1fr_20rem]">
     <div class="min-w-0 space-y-10">
-      {lead && (
+      {!topic && lead && (
+        <section aria-labelledby="must-title">
+          <h2 id="must-title" class="section-title">今天必看<span class="ml-2 text-sm font-bold text-ink-2">{must.length} 則</span></h2>
+          <div class="mt-3 space-y-4">
+            <StoryCard story={lead} big />
+            {cards.length > 0 && (
+              <div class="grid gap-4 sm:grid-cols-2">
+                {cards.map(s => <StoryCard story={s} />)}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
+      {topic && lead && (
         <section aria-label="頭條">
           <StoryCard story={lead} big />
         </section>
       )}
 
-      {cards.length > 0 && (
+      {topic && cards.length > 0 && (
         <section aria-labelledby="latest-title">
           <h2 id="latest-title" class="section-title">最新新聞</h2>
           <div class="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
@@ -69,7 +88,23 @@ const showTopic = !topic
         </section>
       )}
 
-      {list.length > 0 && (
+      {!topic && rest.length > 0 && (
+        <section aria-labelledby="more-title">
+          <h2 id="more-title" class="section-title">其他新聞<span class="ml-2 text-sm font-bold text-ink-2">近 {keepDays} 天 {rest.length} 則・按日期展開</span></h2>
+          <div class="mt-3 space-y-3">
+            {days.map(({ day, list }) => (
+              <details class="rounded-[var(--radius-card)] border border-line bg-surface">
+                <summary class="flex min-h-12 cursor-pointer items-center px-4 font-extrabold">{dayLabel(day)}<span class="ml-2 text-sm font-bold text-ink-2">・{list.length} 則</span></summary>
+                <ul class="divide-y divide-line border-t border-line">
+                  {list.map(s => <StoryRow story={s} showTopic={showTopic} />)}
+                </ul>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {topic && list.length > 0 && (
         <section aria-labelledby="all-title">
           <h2 id="all-title" class="section-title">每日新聞<span class="ml-2 text-sm font-bold text-ink-2">近 {keepDays} 天 {list.length} 則</span></h2>
 
