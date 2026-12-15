@@ -1,9 +1,292 @@
 {
- "updatedAt": "2026-12-15T05:47:15.783Z",
+ "updatedAt": "2026-12-15T15:51:06.554Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "GPT-6 效能大突破！OpenAI 推出 Skydive 電腦操作功能 讓 AI 幫你點滑鼠、修圖速度快 10 倍",
+   "link": "https://www.techbang.com/posts/135717-openai-skydive-real-time-video-streaming",
+   "date": "2026-12-15T10:05:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Apple Watch 兩大 AI 功能延後推出！當手錶開始聆聽周遭，誰來保障旁人的隱私？",
+   "link": "https://www.inside.com.tw/article/43183-apple-watch-siri-recap-live-rewind-delay-privacy",
+   "date": "2026-12-15T10:01:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Apple",
+    "資安",
+    "siri",
+    "人工智慧",
+    "Apple Watch",
+    "隱私",
+    "爭議",
+    "Siri AI"
+   ]
+  },
+  {
+   "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
+   "link": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
+   "date": "2026-12-15T09:50:12.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "AI 巨頭",
+    "AI 風險",
+    "Andy Burnham",
+    "G20",
+    "Sam Altman",
+    "Tim Cook"
+   ]
+  },
+  {
+   "title": "產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」",
+   "link": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
+   "date": "2026-12-15T09:40:20.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "材料、設備",
+    "SEMI",
+    "半導體材料",
+    "半導體設備"
+   ]
+  },
+  {
+   "title": "Claude 打造專屬小工具，支援 iPhone、iPad 及 Android 手機主畫面",
+   "link": "https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/",
+   "date": "2026-12-15T09:34:32.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Android",
+    "Claude",
+    "iOS"
+   ]
+  },
+  {
+   "title": "研調：AI 驅動全球半導體連六季創高，2026 年總營收衝 1.9 兆美元",
+   "link": "https://finance.technews.tw/2026/12/15/global-semiconductor-market-1-9-trillion-2026/",
+   "date": "2026-12-15T09:00:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "國際貿易",
+    "財經",
+    "AI 需求",
+    "dram",
+    "NAND",
+    "nor"
+   ]
+  },
+  {
+   "title": "看嘴型就知道你在說什麼！南韓KAIST發表新型AI唇讀技術，無聲影片精準解讀不再「瞎猜」",
+   "link": "https://www.techbang.com/posts/135243-ai-lip-reading-diffusion-model-breakthrough",
+   "date": "2026-12-15T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "紐約市立法禁止 AI 個人化定價 新法明年底生效",
+   "link": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
+   "date": "2026-12-15T08:10:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技生活",
+    "財經",
+    "個人化定價",
+    "零售業"
+   ]
+  },
+  {
+   "title": "OpenAI 攜手中國廣告代理商，複製 Meta 與 Google 獲利模式衝刺 IPO 前營收",
+   "link": "https://finance.technews.tw/2026/12/15/openai-partners-chinese-advertisers/",
+   "date": "2026-12-15T07:40:11.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "中國觀察",
+    "公司治理",
+    "國際貿易",
+    "數位廣告",
+    "IPO"
+   ]
+  },
+  {
+   "title": "AI 加速資安攻防，Fortinet 點台製造業三大風險",
+   "link": "https://infosecu.technews.tw/2026/12/15/fortinet-ai-security/",
+   "date": "2026-12-15T07:34:09.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "財經",
+    "資訊安全",
+    "91APP",
+    "AI 代理",
+    "Fortinet",
+    "供應鏈防禦能力",
+    "永豐銀行"
+   ]
+  },
+  {
+   "title": "引領公教體系擁抱 AI 浪潮！宏庭科技取得 Google Cloud 公部門與教育專業認證",
+   "link": "https://www.inside.com.tw/article/43181-Microfusion%20Technology",
+   "date": "2026-12-15T07:32:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "品牌",
+    "數位轉型",
+    "公部門",
+    "雲端技術",
+    "數位韌性",
+    "生成式AI"
+   ]
+  },
+  {
+   "title": "黃仁勳醜聞與調查雙重夾擊，輝達恐分心防守、對手趁勢搶攻 AI 晶片市場",
+   "link": "https://finance.technews.tw/2026/12/15/nvidia-executives-scandals-competitors-ai-chip-market/",
+   "date": "2026-12-15T07:10:15.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "半導體",
+    "國際觀察",
+    "國際貿易",
+    "晶片",
+    "財經",
+    "AI 推論"
+   ]
+  },
+  {
+   "title": "Gemini agent 也來了！打造跨裝置持續對話與背景任務處理、還可以打電話，首波開放 4 國免費使用",
+   "link": "https://www.techbang.com/posts/135715-gemini-agent-cross-device-calling-background-tasks",
+   "date": "2026-12-15T07:01:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Cloudflare 執行長預言 AI 資安動盪將持續兩年，同步簽下 86 億美元算力大單",
+   "link": "https://infosecu.technews.tw/2026/12/15/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first/",
+   "date": "2026-12-15T06:40:35.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "網路",
+    "資訊安全",
+    "AI 網攻",
+    "AI 資安",
+    "CloudFlare"
+   ]
+  },
+  {
+   "title": "Oracle 稱 AI 基建資金已備足至 2030 年，將靠客戶與供應商延後 1,100 億美元支出",
+   "link": "https://www.inside.com.tw/article/43178-oracle-ai-data-center-fully-funded-fy2030",
+   "date": "2026-12-15T06:33:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "投資",
+    "人工智慧",
+    "財報",
+    "甲骨文",
+    "資本支出",
+    "雲端基礎設施",
+    "AI 資料中心"
+   ]
+  },
+  {
+   "title": "Sakana AI 推出程式開發代理「Sakana Code」，整合核心模型 Fugu 擴大代理型 AI 布局",
+   "link": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
+   "date": "2026-12-15T06:30:05.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "AI 代理",
+    "AI 程式開發",
+    "Sakana AI",
+    "日本"
+   ]
+  },
+  {
+   "title": "5 款 AI 簡報工具實測：Gamma、Gemini Ｎotebook、Gemini Canvas、ChatGPT 與 Canva 誰最懂你？",
+   "link": "https://www.techbang.com/posts/133883-top-5-ai-presentation-tools-comparison",
+   "date": "2026-12-15T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "教學"
+   ]
+  },
+  {
+   "title": "ChatGPT 能用說的操控 Mac 了！OpenAI 推出 Skydive，速度達現有電腦操作功能 10 倍以上",
+   "link": "https://www.inside.com.tw/article/43177-openai-skydive-chatgpt-voice-control-mac",
+   "date": "2026-12-15T06:16:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "OpenAI",
+    "人工智慧",
+    "電腦操作",
+    "GPT-6.1 Terra",
+    "人機介面",
+    "Skydive"
+   ]
+  },
+  {
+   "title": "OpenAI 正式發表 GPT-6.3 Astra！首次原生理解音訊與影片，單次任務可獨立運作逾 24 小時",
+   "link": "https://www.techbang.com/posts/135665-openai-gpt-6-3-astra-native-audio-video-tasks",
+   "date": "2026-12-15T06:15:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "輝達晶片流向中國惹議，盧特尼克參院聽證會將面臨五大拷問",
+   "link": "https://finance.technews.tw/2026/12/15/nvidia-china-chips-controversy-lutnick-senate-hearing-five-questions/",
+   "date": "2026-12-15T06:00:10.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "科技政策",
+    "金融政策",
+    "MegaSpeed",
+    "國安",
+    "實體清單",
+    "晶片禁令"
+   ]
+  },
+  {
+   "title": "AI 工具 ARTEX 流竄逾千變體，駭客靠「自然語言」低門檻發動規模化網攻",
+   "link": "https://infosecu.technews.tw/2026/12/15/ai-penetration-tool-artex-variants-exceed-1000/",
+   "date": "2026-12-15T05:50:40.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "資訊安全",
+    "AI 代理",
+    "AI 工具",
+    "ARTEX",
+    "大型語言模型",
+    "網路攻擊",
+    "自然語言"
+   ]
+  },
   {
    "title": "美中 AI 戰火延燒至訓練資料，獨角獸 Surge AI 逐步縮減對中業務",
    "link": "https://finance.technews.tw/2026/12/15/surge-ai-exits-chinese-market/",
@@ -58,6 +341,22 @@
     "次貸危機",
     "硬著陸",
     "科技股"
+   ]
+  },
+  {
+   "title": "AI 狂熱降溫進入「冷靜期」？專家解析台股有實質獲利不易重演腰斬",
+   "link": "https://finance.technews.tw/2026/12/15/risk-first/",
+   "date": "2026-12-15T05:16:26.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "國際觀察",
+    "國際金融",
+    "證券",
+    "財經",
+    "AI 泡沫破裂",
+    "復華投信"
    ]
   },
   {
@@ -128,9 +427,7 @@
     "Apple",
     "人工智慧",
     "siri",
-    "Apple Intelligence",
-    "個人情境",
-    "跨 App"
+    "Apple Intelligence"
    ]
   },
   {
@@ -152,7 +449,7 @@
    "source": "iThome"
   },
   {
-   "title": "微軟修復Azure儲存服務大規模故障，主機代理程式異常造成逾11小時中斷",
+   "title": "Azure儲存服務恢復運作，故障原因是代理程式異常造成11小時中斷",
    "link": "https://www.ithome.com.tw/news/181315",
    "date": "2026-12-15T04:12:06.000Z",
    "source": "iThome"
@@ -539,6 +836,18 @@
    ]
   },
   {
+   "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
+   "link": "https://www.ithome.com.tw/news/181346",
+   "date": "2026-12-14T23:12:50.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資",
+   "link": "https://www.ithome.com.tw/news/181351",
+   "date": "2026-12-14T23:12:47.000Z",
+   "source": "iThome"
+  },
+  {
    "title": "Anthropic 共同創辦人夫婦擬捐股，近 2 千萬名美國兒童每人一股",
    "link": "https://finance.technews.tw/2026/12/15/anthropic-co-founders-plan-to-give-one-share-each-to-nearly-20-million-children/",
    "date": "2026-12-14T23:10:03.000Z",
@@ -549,6 +858,18 @@
     "Anthropic",
     "Trump Accounts"
    ]
+  },
+  {
+   "title": "勞動部發布職場AI應用指引，錄取、考核及解僱等重要人事決策仍宜由人員判斷",
+   "link": "https://www.ithome.com.tw/news/181348",
+   "date": "2026-12-14T22:12:56.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Vite漏洞遭駭客迅速武器化，攻擊者鎖定AI憑證與雲端金鑰，並植入後門",
+   "link": "https://www.ithome.com.tw/news/181331",
+   "date": "2026-12-14T18:12:27.000Z",
+   "source": "iThome"
   },
   {
    "title": "微軟警告 AI Agent 開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信",
