@@ -1,9 +1,76 @@
 {
- "updatedAt": "2026-12-16T09:39:15.369Z",
+ "updatedAt": "2026-12-16T19:11:43.766Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+   "link": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+   "date": "2026-12-16T10:00:12.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "半導體",
+    "國際觀察",
+    "晶片",
+    "AI 晶片",
+    "南加州",
+    "犯罪集團"
+   ]
+  },
+  {
+   "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
+   "link": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
+   "date": "2026-12-16T09:21:50.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "光通訊",
+    "半導體",
+    "數位通訊",
+    "材料、設備",
+    "網通設備",
+    "財經",
+    "零組件"
+   ]
+  },
+  {
+   "title": "黃仁勳將以特邀嘉賓身分出席 CES 2027，闡述輝達業務與技術布局",
+   "link": "https://technews.tw/2026/12/16/nvidia-ceo-jensen-to-attend-ces-2027-as-featured-guest-to-address-business-technology-ventures-moving-forward/",
+   "date": "2026-12-16T03:10:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "國際觀察",
+    "國際貿易",
+    "CES 2027",
+    "G20",
+    "川普",
+    "科技戰"
+   ]
+  },
+  {
+   "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
+   "link": "https://www.ithome.com.tw/news/181404",
+   "date": "2026-12-16T00:12:44.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+   "link": "https://www.ithome.com.tw/news/181402",
+   "date": "2026-12-15T22:12:36.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "數發部揭露我國智慧政府五年計畫，AI應用將從客服延伸至申辦引導、主動服務",
+   "link": "https://www.ithome.com.tw/news/181400",
+   "date": "2026-12-15T21:12:05.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
