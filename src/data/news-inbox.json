@@ -1,9 +1,237 @@
 {
- "updatedAt": "2026-12-16T03:58:42.766Z",
+ "updatedAt": "2026-12-16T09:39:15.369Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
+   "link": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
+   "date": "2026-12-16T09:24:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Google全面下放Gemini Live代理功能！免費用戶也能背景多工處理，還整合鏡頭即時建表",
+   "link": "https://www.techbang.com/posts/135811-google-gemini-live-free-multitasking-camera",
+   "date": "2026-12-16T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "美報告揭露：共軍逾 300 度求購輝達晶片，從核武情蒐到「機器人士兵」成國安新隱憂",
+   "link": "https://technews.tw/2026/12/16/chinese-military-seeks-nvidia-chips/",
+   "date": "2026-12-16T08:00:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "中國觀察",
+    "國際觀察",
+    "晶片",
+    "軍事科技",
+    "實體 AI",
+    "晶片管制"
+   ]
+  },
+  {
+   "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
+   "link": "https://technews.tw/2026/12/16/rapidus-nvidia-digital-twins/",
+   "date": "2026-12-16T07:28:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IC 設計",
+    "晶片",
+    "Dream",
+    "Omniverse",
+    "Rapidus",
+    "數位孿生",
+    "輝達"
+   ]
+  },
+  {
+   "title": "假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱",
+   "link": "https://infosecu.technews.tw/2026/12/16/tech-giants-expose-russian-ai-recruitment-traps/",
+   "date": "2026-12-16T07:10:50.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "社群",
+    "資訊安全",
+    "軍事科技",
+    "Anthropic",
+    "Facebook",
+    "Meta",
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
+   "link": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
+   "date": "2026-12-16T06:10:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "AI 代理",
+    "Anthropic",
+    "官僚體系",
+    "瞎忙"
+   ]
+  },
+  {
+   "title": "你的 AI 代理背叛了你，新型病毒鎖定 AI 開發工具",
+   "link": "https://infosecu.technews.tw/2026/12/16/ai-hulud/",
+   "date": "2026-12-16T06:10:04.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "資訊安全",
+    "AI 代理",
+    "AI-Hulud",
+    "供應鏈攻擊",
+    "蠕蟲病毒"
+   ]
+  },
+  {
+   "title": "AI 資料中心用電擬課聯邦稅，美國新法案估 10 年徵收 4,410 億美元",
+   "link": "https://www.inside.com.tw/article/43188-us-ai-data-center-electricity-tax-bill-warren",
+   "date": "2026-12-16T05:42:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "科技政策與法律",
+    "人工智慧",
+    "晶片",
+    "消費稅",
+    "民主黨",
+    "AI 資料中心",
+    "課稅法案",
+    "用電稅"
+   ]
+  },
+  {
+   "title": "使用 iPhone 鏡像輸出功能，ChatGPT Skydive 也能操控 iPhone",
+   "link": "https://technews.tw/2026/12/16/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
+   "date": "2026-12-16T05:40:01.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "iOS",
+    "iPhone",
+    "Skydive",
+    "蘋果",
+    "鏡像輸出"
+   ]
+  },
+  {
+   "title": "《2026 年度台灣網路報告》：上網率達 93%、5G 首超 4G，逾五成民眾每天用 AI",
+   "link": "https://www.techbang.com/posts/135722-2026-taiwan-internet-report",
+   "date": "2026-12-16T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "三星 Galaxy AI 打消收費念頭？測試版洩漏端倪",
+   "link": "https://technews.tw/2026/12/16/%e4%b8%89%e6%98%9f-galaxy-ai%e7%96%91%e4%bc%bc%e5%87%ba%e7%8f%be%e5%8f%96%e6%b6%88%e6%94%b6%e8%b2%bbsamsung-galaxy-ai-reportedly-remains-free-for-now/",
+   "date": "2026-12-16T05:10:56.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Android 手機",
+    "Samsung",
+    "國際貿易",
+    "Galaxy AI",
+    "Galaxy S26",
+    "三星電子",
+    "付費訂閱"
+   ]
+  },
+  {
+   "title": "歐洲 AI 資料中心需求仍旺 ABB砸 2 億美元擴產",
+   "link": "https://finance.technews.tw/2026/12/16/abb-invests-200-million-to-expand-production/",
+   "date": "2026-12-16T05:00:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "財經",
+    "零組件",
+    "ABB",
+    "AI 資料中心",
+    "歐洲"
+   ]
+  },
+  {
+   "title": "以後下載AI模型要實名登記了？美擬推新法納管Hugging Face違規最高罰162萬",
+   "link": "https://www.techbang.com/posts/135708-us-bill-real-name-id-open-source-ai-downloads",
+   "date": "2026-12-16T05:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "企業資料不外流！APMIC發布2026台灣AI趨勢報告，地端部署竟然佔了超過六成",
+   "link": "https://www.techbang.com/posts/135719-apmic-2026-taiwan-autonomous-ai-trend-report",
+   "date": "2026-12-16T04:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "新創 Troveo 砸 2,500 萬美元收購「未公開影片」把廢片變黃金，開闢 AI 訓練資料新市場",
+   "link": "https://technews.tw/2026/12/16/troveo-acquires-unpublished-footage-25m-youtubers-ai-training/",
+   "date": "2026-12-16T04:20:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "新創",
+    "AI 影片",
+    "AI 訓練",
+    "Troveo",
+    "Youtube",
+    "付費授權"
+   ]
+  },
+  {
+   "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
+   "link": "https://www.ithome.com.tw/news/181374",
+   "date": "2026-12-16T04:12:55.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "包含NASA在內的多個政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
+   "link": "https://www.ithome.com.tw/news/181373",
+   "date": "2026-12-16T04:12:43.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "紐約時報與 Google 簽署多年期 AI 內容授權協議，合作 AI 摘要",
+   "link": "https://technews.tw/2026/12/16/new-york-times-enters-ai-content-partnership-with-google/",
+   "date": "2026-12-16T04:00:21.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Big Data",
+    "Google",
+    "數位內容",
+    "AI 摘要",
+    "AI 訓練",
+    "Google 搜尋",
+    "新聞媒體業"
+   ]
+  },
   {
    "title": "OpenAI 提議設立聯邦 AI 監管機構，頂尖模型須通過安全檢查點才能突破能力上限",
    "link": "https://www.inside.com.tw/article/43186-openai-federal-ai-agency-international-body-proposal",
@@ -332,6 +560,48 @@
     "YFQ-44A",
     "美國空軍"
    ]
+  },
+  {
+   "title": "南韓推出免費全民AI服務，導入AI代理人協助民眾辦理政府業務",
+   "link": "https://www.ithome.com.tw/news/181394",
+   "date": "2026-12-15T21:12:34.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Google推出多模態決策模型Gemini Decision 2，強化任務分流與工具選擇",
+   "link": "https://www.ithome.com.tw/news/181393",
+   "date": "2026-12-15T21:12:29.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "瑞士ERP大廠及州政府IT服務商接連遭AI輔助網攻",
+   "link": "https://www.ithome.com.tw/news/181377",
+   "date": "2026-12-15T20:12:09.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失，未來將全面導入AI滲透測試",
+   "link": "https://www.ithome.com.tw/news/181390",
+   "date": "2026-12-15T20:12:03.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "微軟為Office檔案加入Copilot AI生成識別標記",
+   "link": "https://www.ithome.com.tw/news/181386",
+   "date": "2026-12-15T18:12:58.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "因應企業AI代理規模化需求，Nutanix明年策略瞄準CIO三大挑戰",
+   "link": "https://www.ithome.com.tw/news/181388",
+   "date": "2026-12-15T18:12:20.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "GitHub推出Noodles協作工作空間，讓開發者與AI代理人共享開發脈絡",
+   "link": "https://www.ithome.com.tw/news/181370",
+   "date": "2026-12-15T18:12:07.000Z",
+   "source": "iThome"
   },
   {
    "title": "GPT-6 效能大突破！OpenAI 推出 Skydive 電腦操作功能 讓 AI 幫你點滑鼠、修圖速度快 10 倍",
