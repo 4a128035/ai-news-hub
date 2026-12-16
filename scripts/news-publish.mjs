@@ -18,9 +18,11 @@ const checkOnly = process.argv.includes('--check')
 
 /** Summaries are meant to be about 60 characters; a little over is allowed, much over is a mistake. */
 const MAX_SUMMARY = 70
-/** Readers have a few minutes a day: at most this many new events per run (reports of one event count once;
- *  a follow-up to an event already on the site does not count), and at most MAX_PICKS of them are 今天必看. */
-const MAX_NEW_STORIES = 8
+/** Readers have a few minutes a day: at most this many new events per day (reports of one event count once;
+ *  a follow-up to an event already on the site does not count), and at most MAX_PICKS of them are 今天必看.
+ *  After skipped evenings the limit adds up, one day's worth per day since the last run, at most MAX_DAYS. */
+const PER_DAY = 8
+const MAX_DAYS = 3
 const MAX_PICKS = 3
 const read = async url => JSON.parse(await readFile(url, 'utf8'))
 
@@ -49,11 +51,14 @@ for (const d of decisions) {
   if (!/^[a-z0-9][a-z0-9-]{2,59}$/.test(d.story ?? '')) errors.push(`${at}：story 要是 3～60 個小寫英數字和連字號`)
   if (d.pick !== undefined && d.pick !== true) errors.push(`${at}：pick 只能是 true 或不寫`)
 }
+const lastRun = archive.items.reduce((m, i) => (i.added && i.added > m ? i.added : m), '')
+const days = lastRun ? Math.min(MAX_DAYS, Math.max(1, Math.round((Date.now() - Date.parse(lastRun)) / 86400_000))) : 1
+const MAX_NEW_STORIES = PER_DAY * days
 const keptDecisions = decisions.filter(d => d.keep === true)
 const onSite = new Set(archive.items.map(i => i.story))
 const newStories = new Set(keptDecisions.map(d => d.story).filter(s => !onSite.has(s)))
 const picks = new Set(keptDecisions.filter(d => d.pick).map(d => d.story))
-if (newStories.size > MAX_NEW_STORIES) errors.push(`新事件有 ${newStories.size} 件，超過每天 ${MAX_NEW_STORIES} 件`)
+if (newStories.size > MAX_NEW_STORIES) errors.push(`新事件有 ${newStories.size} 件，超過上限 ${MAX_NEW_STORIES} 件（${days} 天份）`)
 if (picks.size > MAX_PICKS) errors.push(`今天必看有 ${picks.size} 件，超過 ${MAX_PICKS} 件`)
 if (newStories.size > 0 && picks.size === 0) errors.push('沒有標任何「今天必看」（pick: true）')
 if (errors.length) {
@@ -80,7 +85,7 @@ const count = new Map()
 for (const k of kept) count.set(k.topic, (count.get(k.topic) ?? 0) + 1)
 console.log(`${checkOnly ? '【只檢查，未寫入】' : ''}上架 ${kept.length} 則，淘汰 ${decided.length - kept.length} 則，仍待整理 ${inboxItems.length} 則，移除超過 ${KEEP_DAYS} 天的舊新聞 ${removedOld} 則`)
 for (const [id, name] of visible) if (count.get(id)) console.log(`  ${name}：${count.get(id)} 則`)
-console.log(`  新事件 ${newStories.size} 件（上限 ${MAX_NEW_STORIES}），今天必看：${[...picks].join('、') || '無'}`)
+console.log(`  新事件 ${newStories.size} 件（上限 ${MAX_NEW_STORIES}，${days} 天份），今天必看：${[...picks].join('、') || '無'}`)
 if (checkOnly) process.exit(0)
 
 await writeFile(ARCHIVE, JSON.stringify({
