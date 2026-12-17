@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T11:26:30.488Z",
+ "updatedAt": "2026-12-17T10:52:03.974Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,128 @@
   }
  ],
  "items": [
+  {
+   "title": "生成式 AI 非人人買單，Adobe 開放 Photoshop、Lightroom 關閉",
+   "link": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/",
+   "date": "2026-12-17T01:44:35.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技生活",
+    "軟體、系統",
+    "Adobe",
+    "AI 標籤",
+    "生成式 AI"
+   ],
+   "topic": "gen",
+   "summary": "生成式 AI 修圖功能引發專業攝影師反彈，Adobe 讓使用者可在 Photoshop、Lightroom 中關閉這些功能。",
+   "story": "adobe-genai-off-switch",
+   "added": "2026-12-17T10:52:03.974Z",
+   "pick": true
+  },
+  {
+   "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
+   "link": "https://www.ithome.com.tw/news/181406",
+   "date": "2026-12-17T01:12:52.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "Google 推出專找資安漏洞的 AI 模型 Gemini Titanium，初期只開放給審查過的夥伴。",
+   "story": "google-gemini-titanium-security",
+   "added": "2026-12-17T10:52:03.974Z",
+   "pick": true
+  },
+  {
+   "title": "Google修復AI開發工具Antigravity「SSD殺手」漏洞！終結3.5小時狂寫287GB的異常損耗問題",
+   "link": "https://www.techbang.com/posts/135806-google-antigravity-ssd-killer-bug-fix",
+   "date": "2026-12-17T01:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Google 的 AI 開發工具 Antigravity 被發現狂寫硬碟，3.5 小時寫入 287GB。Google 已推出修復版。",
+   "story": "google-antigravity-ssd-bug",
+   "added": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "title": "埃及推兒童 AI 憲章，列出四類風險並區分法例與指引",
+   "link": "https://technews.tw/2026/12/17/egypt-introduces-ai-charter-for-children/",
+   "date": "2026-12-17T00:20:19.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "社群",
+    "科技政策",
+    "AI 監管",
+    "兒少網路保護",
+    "埃及",
+    "數位安全"
+   ],
+   "topic": "law",
+   "summary": "埃及推出保護兒童的負責任 AI 國家憲章，列出四類風險，並區分哪些有法律約束、哪些只是指引。",
+   "story": "egypt-child-ai-charter",
+   "added": "2026-12-17T10:52:03.974Z",
+   "pick": true
+  },
+  {
+   "title": "AI 代理接管生活一個月，省下瑣事時間卻讓人陷入「過度保護」與螢幕依賴的兩難",
+   "link": "https://technews.tw/2026/12/17/ai-agent-life-experiment/",
+   "date": "2026-12-16T23:40:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技生活",
+    "AI 代理",
+    "代辦事項",
+    "生活管理",
+    "螢幕時間"
+   ],
+   "topic": "agent",
+   "summary": "有人讓 AI 代理接手生活瑣事一個月，省下不少時間，卻也出現被過度保護與更依賴螢幕的兩難。",
+   "story": "ai-agent-month-life-experiment",
+   "added": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "title": "智慧眼鏡才是 Gemini 最佳載體！Google 打造最佳免手持操作體驗",
+   "link": "https://technews.tw/2026/12/17/smart-glasses-best-vehicle-gemini-google-hands-free-experience/",
+   "date": "2026-12-16T23:20:34.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "xR/AR/VR/MR",
+    "穿戴式裝置",
+    "Gentle Monster",
+    "Google Android XR",
+    "Intelligent Eyewear"
+   ],
+   "topic": "device",
+   "summary": "報導指 Google 認為智慧眼鏡是 Gemini 最適合的載體，主打不用動手的操作體驗。",
+   "story": "gemini-smart-glasses",
+   "added": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "title": "福特新世代系統搭載自研 AI 模型，L2+ 功能下放平價車型",
+   "link": "https://technews.tw/2026/12/17/ford-new-generation-system-inhouse-ai-l2-plus-affordable-models/",
+   "date": "2026-12-16T23:00:01.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "技術分析",
+    "會員專區",
+    "汽車科技",
+    "自駕車",
+    "AI 模型",
+    "Ford",
+    "Latitude AI"
+   ],
+   "topic": "device",
+   "summary": "福特的新世代車用系統搭載自家研發的 AI 模型，部分 L2+ 輔助駕駛功能將下放到較平價的車型。",
+   "story": "ford-in-house-ai-l2plus",
+   "added": "2026-12-17T10:52:03.974Z"
+  },
   {
    "title": "Google全面下放Gemini Live代理功能！免費用戶也能背景多工處理，還整合鏡頭即時建表",
    "link": "https://www.techbang.com/posts/135811-google-gemini-live-free-multitasking-camera",
@@ -172,6 +294,16 @@
    "summary": "白宮以 AI 讓駭客更容易找漏洞為由，要求聯邦機關 30 天內盤點對外系統、90 天內完成風險評估。",
    "story": "us-nspm-19-ai-cyber",
    "added": "2026-12-16T11:26:30.488Z"
+  },
+  {
+   "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+   "link": "https://www.ithome.com.tw/news/181402",
+   "date": "2026-12-15T22:12:36.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "歐洲研議替 AI 代理人（能代你辦事的 AI）建立共通的身分驗證機制，讓政府線上服務能分辨並接納它們。細節與時程尚未公布。",
+   "story": "eu-ai-agent-identity",
+   "added": "2026-12-17T10:52:03.974Z"
   },
   {
    "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失，未來將全面導入AI滲透測試",

@@ -3,307 +3,7 @@
  "failed": [
   "電腦王阿達"
  ],
- "items": [
-  {
-   "title": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
-   "link": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/",
-   "date": "2026-12-17T01:50:37.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際金融",
-    "財經",
-    "金融政策",
-    "AI 融資",
-    "網路安全",
-    "聯準會",
-    "資料中心"
-   ]
-  },
-  {
-   "title": "生成式 AI 非人人買單，Adobe 開放 Photoshop、Lightroom 關閉",
-   "link": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/",
-   "date": "2026-12-17T01:44:35.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技生活",
-    "軟體、系統",
-    "Adobe",
-    "AI 標籤",
-    "生成式 AI"
-   ]
-  },
-  {
-   "title": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
-   "link": "https://technews.tw/2026/12/17/trump-xi-ai-guardrails-chip-cooperation-sales/",
-   "date": "2026-12-17T01:40:23.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "中國觀察",
-    "國際觀察",
-    "AI 晶片",
-    "AI 監管",
-    "中東局勢",
-    "川普",
-    "習近平"
-   ]
-  },
-  {
-   "title": "路透：SpaceX 攜博通研發 AI 晶片，擬委託台積電代工",
-   "link": "https://technews.tw/2026/12/17/spacex-developing-in-house-ai-chip-with-broadcom/",
-   "date": "2026-12-17T01:30:33.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "半導體",
-    "晶片",
-    "AI 晶片",
-    "SpaceX",
-    "博通",
-    "台積電",
-    "資料中心"
-   ]
-  },
-  {
-   "title": "AI 資料中心建到家門口！歐洲多國爆抗議潮、芬蘭逾 10 萬人連署要求收緊監管",
-   "link": "https://www.techbang.com/posts/135525-europe-protests-ai-data-centers-finland-regulation",
-   "date": "2026-12-17T01:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
-   "link": "https://www.ithome.com.tw/news/181406",
-   "date": "2026-12-17T01:12:52.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Google修復AI開發工具Antigravity「SSD殺手」漏洞！終結3.5小時狂寫287GB的異常損耗問題",
-   "link": "https://www.techbang.com/posts/135806-google-antigravity-ssd-killer-bug-fix",
-   "date": "2026-12-17T01:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "5G SA 商用服務年增 63%！愛立信報告揭示 AI 上行流量需求與 6G 網路感知趨勢",
-   "link": "https://www.techbang.com/posts/135788-ericsson-5g-sa-growth-ai-uplink-6g-trends",
-   "date": "2026-12-17T00:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "融資循環成形？Anthropic 傳籌資買 GPU、輝達擔保",
-   "link": "https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/",
-   "date": "2026-12-17T00:25:00.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "Nvidia",
-    "財經",
-    "Anthropic",
-    "輝達"
-   ]
-  },
-  {
-   "title": "埃及推兒童 AI 憲章，列出四類風險並區分法例與指引",
-   "link": "https://technews.tw/2026/12/17/egypt-introduces-ai-charter-for-children/",
-   "date": "2026-12-17T00:20:19.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "社群",
-    "科技政策",
-    "AI 監管",
-    "兒少網路保護",
-    "埃及",
-    "數位安全"
-   ]
-  },
-  {
-   "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
-   "link": "https://www.ithome.com.tw/news/181329",
-   "date": "2026-12-17T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
-   "link": "https://www.ithome.com.tw/news/181262",
-   "date": "2026-12-17T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "不只替 AI 晶片降溫更挑戰鑽石造晶片，新創 Kara 完成 820 萬美元種子輪募資",
-   "link": "https://technews.tw/2026/12/17/kara-raises-8-million-lab-grown-diamonds-cool-ai-chips/",
-   "date": "2026-12-17T00:10:45.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "半導體",
-    "新創",
-    "晶片",
-    "材料",
-    "AI 晶片",
-    "募資",
-    "晶片散熱"
-   ]
-  },
-  {
-   "title": "黃仁勳確定出席CES 2027發表主題演講！鎖定開源AI與物理AI技術，成為重掌輝達後第二場大型公開露面",
-   "link": "https://www.techbang.com/posts/135801-jensen-huang-ces-2027-keynote-ai",
-   "date": "2026-12-17T00:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "AI 代理接管生活一個月，省下瑣事時間卻讓人陷入「過度保護」與螢幕依賴的兩難",
-   "link": "https://technews.tw/2026/12/17/ai-agent-life-experiment/",
-   "date": "2026-12-16T23:40:00.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技生活",
-    "AI 代理",
-    "代辦事項",
-    "生活管理",
-    "螢幕時間"
-   ]
-  },
-  {
-   "title": "導入AI只會聊天沒路用？台灣帆軟推「營運記憶」新概念，要把十年數據變身即時決策力",
-   "link": "https://www.techbang.com/posts/135784-fanruan-bi-assets-to-ai-operational-memory",
-   "date": "2026-12-16T23:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "智慧眼鏡才是 Gemini 最佳載體！Google 打造最佳免手持操作體驗",
-   "link": "https://technews.tw/2026/12/17/smart-glasses-best-vehicle-gemini-google-hands-free-experience/",
-   "date": "2026-12-16T23:20:34.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "xR/AR/VR/MR",
-    "穿戴式裝置",
-    "Gentle Monster",
-    "Google Android XR",
-    "Intelligent Eyewear"
-   ]
-  },
-  {
-   "title": "新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法",
-   "link": "https://technews.tw/2026/12/17/sabi-launches-brainllm-an-ai-model-that-decodes-eeg/",
-   "date": "2026-12-16T23:20:26.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "生物科技",
-    "科技生活",
-    "BrainLLM",
-    "Neuralink",
-    "Sabi",
-    "Temple",
-    "大腦晶片"
-   ]
-  },
-  {
-   "title": "福特新世代系統搭載自研 AI 模型，L2+ 功能下放平價車型",
-   "link": "https://technews.tw/2026/12/17/ford-new-generation-system-inhouse-ai-l2-plus-affordable-models/",
-   "date": "2026-12-16T23:00:01.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "技術分析",
-    "會員專區",
-    "汽車科技",
-    "自駕車",
-    "AI 模型",
-    "Ford",
-    "Latitude AI"
-   ]
-  },
-  {
-   "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
-   "link": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
-   "date": "2026-12-16T10:00:12.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "半導體",
-    "國際觀察",
-    "晶片",
-    "AI 晶片",
-    "南加州",
-    "犯罪集團"
-   ]
-  },
-  {
-   "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
-   "link": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
-   "date": "2026-12-16T09:21:50.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "光通訊",
-    "半導體",
-    "數位通訊",
-    "材料、設備",
-    "網通設備",
-    "財經",
-    "零組件"
-   ]
-  },
-  {
-   "title": "黃仁勳將以特邀嘉賓身分出席 CES 2027，闡述輝達業務與技術布局",
-   "link": "https://technews.tw/2026/12/16/nvidia-ceo-jensen-to-attend-ces-2027-as-featured-guest-to-address-business-technology-ventures-moving-forward/",
-   "date": "2026-12-16T03:10:42.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "國際觀察",
-    "國際貿易",
-    "CES 2027",
-    "G20",
-    "川普",
-    "科技戰"
-   ]
-  },
-  {
-   "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
-   "link": "https://www.ithome.com.tw/news/181404",
-   "date": "2026-12-16T00:12:44.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
-   "link": "https://www.ithome.com.tw/news/181402",
-   "date": "2026-12-15T22:12:36.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "數發部揭露我國智慧政府五年計畫，AI應用將從客服延伸至申辦引導、主動服務",
-   "link": "https://www.ithome.com.tw/news/181400",
-   "date": "2026-12-15T21:12:05.000Z",
-   "source": "iThome"
-  }
- ],
+ "items": [],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
@@ -2840,6 +2540,106 @@
   {
    "link": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
    "at": "2026-12-16T11:26:30.488Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181406",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181402",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/egypt-introduces-ai-charter-for-children/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135806-google-antigravity-ssd-killer-bug-fix",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/smart-glasses-best-vehicle-gemini-google-hands-free-experience/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/ford-new-generation-system-inhouse-ai-l2-plus-affordable-models/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/ai-agent-life-experiment/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181400",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181404",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/16/nvidia-ceo-jensen-to-attend-ces-2027-as-featured-guest-to-address-business-technology-ventures-moving-forward/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/sabi-launches-brainllm-an-ai-model-that-decodes-eeg/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135784-fanruan-bi-assets-to-ai-operational-memory",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135801-jensen-huang-ces-2027-keynote-ai",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/kara-raises-8-million-lab-grown-diamonds-cool-ai-chips/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181329",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181262",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135788-ericsson-5g-sa-growth-ai-uplink-6g-trends",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135525-europe-protests-ai-data-centers-finland-regulation",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/spacex-developing-in-house-ai-chip-with-broadcom/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/17/trump-xi-ai-guardrails-chip-cooperation-sales/",
+   "at": "2026-12-17T10:52:03.974Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/",
+   "at": "2026-12-17T10:52:03.974Z"
   }
  ]
 }
