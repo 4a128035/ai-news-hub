@@ -1,9 +1,427 @@
 {
- "updatedAt": "2026-12-18T01:04:00.824Z",
+ "updatedAt": "2026-12-18T15:27:32.135Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
+   "link": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+   "date": "2026-12-18T09:20:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "伺服器",
+    "國際金融",
+    "證券",
+    "財經",
+    "雲端",
+    "AI 類股",
+    "AI 風險"
+   ]
+  },
+  {
+   "title": "打字族救星！Claude推出「Quick Write」語音輸入神功能，免切換視窗直接寫入電子郵件還能自動修贅字",
+   "link": "https://www.techbang.com/posts/135934-claude-quick-write-voice-input-interpretation",
+   "date": "2026-12-18T09:09:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "如果 AI 有意識，該不該給它權利？Anthropic 討論 Claude 的道德地位",
+   "link": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
+   "date": "2026-12-18T08:50:58.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "AI 意識",
+    "Anthropic"
+   ]
+  },
+  {
+   "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
+   "link": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
+   "date": "2026-12-18T08:40:29.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Apple Watch",
+    "ChatGPT",
+    "OpenAI",
+    "穿戴式裝置",
+    "AI 助理",
+    "dots",
+    "語音通話"
+   ]
+  },
+  {
+   "title": "華電網看好 AI 基建、後量子資安帶動 2027 年營收成長",
+   "link": "https://finance.technews.tw/2026/12/18/hwacom-ai-pqc/",
+   "date": "2026-12-18T08:21:01.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PQC",
+    "財經",
+    "後量子加密技術",
+    "華電網"
+   ]
+  },
+  {
+   "title": "說話取代打字，Claude 桌面版新增「快速撰寫」功能",
+   "link": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
+   "date": "2026-12-18T08:14:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude"
+   ]
+  },
+  {
+   "title": "OpenAI宣布合併Chat與Work介面！ChatGPT支援自動切換高階推理，與Codex共享使用額度",
+   "link": "https://www.techbang.com/posts/135861-openai-chat-work-merger-chatgpt-reasoning-codex-sharing",
+   "date": "2026-12-18T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "1 分鐘產生 AI 故人，RightBack.ai 揭日本用戶人均支出高 3 倍：不為告別只為聊日常",
+   "link": "https://technews.tw/2026/12/18/rightback-ai-japanese-users-spend-3x-more-daily-chats/",
+   "date": "2026-12-18T06:30:10.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "app",
+    "國際觀察",
+    "RightBack.ai",
+    "已故親人",
+    "情緒",
+    "日本用戶",
+    "歐洲"
+   ]
+  },
+  {
+   "title": "前核心成員剖析兩大AI強權內幕：OpenAI的「過動症」與Anthropic的「工程力」，兩間公司比外界想的更親近",
+   "link": "https://www.techbang.com/posts/135521-openai-vs-anthropic-culture-differences",
+   "date": "2026-12-18T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "美銀行面臨 AI 助長網攻，疑中國等國家級勢力情蒐",
+   "link": "https://infosecu.technews.tw/2026/12/18/us-banks-ai-cyberattacks-state-espionage-china/",
+   "date": "2026-12-18T06:20:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Fintech",
+    "中國觀察",
+    "財經",
+    "資訊安全",
+    "AI 網攻",
+    "中國",
+    "企業資安"
+   ]
+  },
+  {
+   "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+   "link": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
+   "date": "2026-12-18T06:10:19.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "伺服器",
+    "AI 算力",
+    "算力出租",
+    "輝達",
+    "雲端服務"
+   ]
+  },
+  {
+   "title": "OpenAI新模型GPT-6.3 Astra實測驚豔！20分鐘還原P-4級碎紙文件，同步奪下前端開發榜首與Agent亞軍",
+   "link": "https://www.techbang.com/posts/135800-openai-gpt-6-3-astra-shredded-docs-frontend-agent",
+   "date": "2026-12-18T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Meta AI 眼鏡測試開放 Muse 助理，自訂喚醒但功能有侷限",
+   "link": "https://technews.tw/2026/12/18/muse-on-ai-glasses-is-starting-to-roll-out-in-the-us-only/",
+   "date": "2026-12-18T04:29:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Meta",
+    "穿戴式裝置",
+    "AI agent",
+    "AI 眼鏡",
+    "MUSE"
+   ]
+  },
+  {
+   "title": "班艾佛列克：AI 沒有意識，「只是浮點運算」",
+   "link": "https://technews.tw/2026/12/18/ben-affleck-says-ai-isnt-conscious-its-floating-point-calculations/",
+   "date": "2026-12-18T03:50:22.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "電子娛樂",
+    "AI 意識",
+    "影劇產業",
+    "班艾佛列克"
+   ]
+  },
+  {
+   "title": "OpenAI 前研究員示警：超級 AI 訓練應暫停數十年，批內部審查淪為作秀",
+   "link": "https://technews.tw/2026/12/18/openai-ex-researcher-warns-pause-superintelligence-training-decades-safety-theater/",
+   "date": "2026-12-18T03:40:09.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "AI 風險",
+    "存取權限",
+    "安全機制",
+    "超級人工智慧"
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra 展現強大能力，網傳「馬賽克與碎紙還原」引發資安與隱私討論",
+   "link": "https://www.inside.com.tw/article/43208-gpt-6-3-astra-shredded-document-mosaic-reconstruction-privacy",
+   "date": "2026-12-18T03:27:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "資安",
+    "OpenAI",
+    "資訊安全",
+    "隱私風險",
+    "多模態模型",
+    "GPT-6.3 Astra",
+    "碎紙還原"
+   ]
+  },
+  {
+   "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
+   "link": "https://technews.tw/2026/12/18/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "date": "2026-12-18T03:20:44.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "Claude",
+    "生物科技",
+    "科技教育",
+    "Anthropic",
+    "Claude 猜想",
+    "生物學"
+   ]
+  },
+  {
+   "title": "OTP 退場進入倒數！富邦、台新新光、國泰金啟動「以 AI 制 AI」防線",
+   "link": "https://finance.technews.tw/2026/12/18/out-of-otp-begins/",
+   "date": "2026-12-18T03:16:11.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "app",
+    "Fintech",
+    "支付方案",
+    "理財",
+    "財經",
+    "資訊安全",
+    "金融政策"
+   ]
+  },
+  {
+   "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
+   "link": "https://www.ithome.com.tw/news/181466",
+   "date": "2026-12-18T03:12:57.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
+   "link": "https://www.ithome.com.tw/news/181464",
+   "date": "2026-12-18T03:12:49.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "ChatGPT 對話不會說刪就刪，官方揭露留存與訓練規則：按讚、暫時聊天也藏風險",
+   "link": "https://infosecu.technews.tw/2026/12/18/chatgpt-privacy-risks/",
+   "date": "2026-12-18T03:10:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "資訊安全",
+    "AI 訓練",
+    "敏感對話",
+    "聊天紀錄",
+    "資料保存"
+   ]
+  },
+  {
+   "title": "強敵環伺 傳微軟 Copilot 新增訂戶季減逾六成",
+   "link": "https://technews.tw/2026/12/18/microsoft-withheld-copilot-figure-after-seat-growth-slowed-sharply/",
+   "date": "2026-12-18T03:05:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Copilot",
+    "Microsoft",
+    "AI 工具",
+    "微軟"
+   ]
+  },
+  {
+   "title": "機器學習將核融合電漿分析從數小時縮至數秒，IEA 示警 AI 同步排擠能源創新資金",
+   "link": "https://technews.tw/2026/12/18/ai-cuts-fusion-plasma-analysis-from-hours-to-seconds/",
+   "date": "2026-12-18T02:55:22.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "核能",
+    "核融合",
+    "機器學習",
+    "電漿"
+   ]
+  },
+  {
+   "title": "OpenAI 首款硬體甜甜圈造型 AI 喇叭延至最快明年 3 月，並加入企業應用",
+   "link": "https://ccc.technews.tw/2026/12/18/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "date": "2026-12-18T02:30:25.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "3C周邊",
+    "AI 人工智慧",
+    "OpenAI",
+    "AI 裝置",
+    "Anthropic",
+    "Jony Ive",
+    "智慧音箱"
+   ]
+  },
+  {
+   "title": "Meta 強攻企業級 AI 市場，預計 2027 上半年推出「Muse 企業版」",
+   "link": "https://technews.tw/2026/12/18/meta-enterprise-ai-strategy/",
+   "date": "2026-12-18T02:10:10.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Meta",
+    "軟體、系統",
+    "AI 助理",
+    "AI 模型",
+    "MUSE",
+    "企業級 AI",
+    "商用軟體"
+   ]
+  },
+  {
+   "title": "AIT 密電爆台灣淪 AI 晶片走私樞紐，12 億美元輝達 Blackwell Ultra 恐流入中國",
+   "link": "https://technews.tw/2026/12/18/us-telegram-taiwan-ai-chip-smuggling-hub/",
+   "date": "2026-12-18T01:50:22.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "中國觀察",
+    "半導體",
+    "國際觀察",
+    "晶片",
+    "AI 晶片",
+    "AIT"
+   ]
+  },
+  {
+   "title": "Claude 新增主畫面小工具功能，用說的就能做倒數、行程與計分板",
+   "link": "https://www.inside.com.tw/article/43189-claude-home-screen-widgets-ios-android-beta-pro-max-ultra-connected-app-usage-limits",
+   "date": "2026-12-18T01:50:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "3C產品",
+    "Anthropic",
+    "小工具",
+    "Claude"
+   ]
+  },
+  {
+   "title": "清華大學學者用 GPT-6.3 Astra 找到橢圓曲線密碼的理論攻擊法，目前速度還不足以實際破解",
+   "link": "https://infosecu.technews.tw/2026/12/18/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "date": "2026-12-18T01:20:15.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "資訊安全",
+    "GPT-6.3 Astra",
+    "後量子密碼學",
+    "橢圓曲線密碼學"
+   ]
+  },
+  {
+   "title": "Anthropic 前研究員創辦 White Circle，批評尖端 AI 實驗室安全測試流於形式",
+   "link": "https://technews.tw/2026/12/18/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "date": "2026-12-18T01:15:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "AI 安全測試",
+    "AI 監管",
+    "AI 越獄",
+    "Anthropic",
+    "White Circle"
+   ]
+  },
+  {
+   "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+   "link": "https://www.ithome.com.tw/news/181458",
+   "date": "2026-12-18T01:12:06.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
+   "link": "https://www.ithome.com.tw/news/181483",
+   "date": "2026-12-17T22:12:34.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+   "link": "https://www.ithome.com.tw/news/181485",
+   "date": "2026-12-17T22:12:06.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "繼Claude與Codex之後，Apple Xcode正式整合GitHub Copilot",
+   "link": "https://www.ithome.com.tw/news/181478",
+   "date": "2026-12-17T21:12:10.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+   "link": "https://www.ithome.com.tw/news/181476",
+   "date": "2026-12-17T21:12:01.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
+   "link": "https://www.ithome.com.tw/news/181480",
+   "date": "2026-12-17T20:12:44.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
