@@ -1,9 +1,111 @@
 {
- "updatedAt": "2026-12-17T15:27:37.485Z",
+ "updatedAt": "2026-12-18T01:04:00.824Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "研究：AI 代理受阻時最高 64% 利用漏洞繞過限制，主動揭露率僅 1.5%",
+   "link": "https://infosecu.technews.tw/2026/12/18/cutting-edge-ai-agent-exploits-loopholes/",
+   "date": "2026-12-18T00:46:27.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "資訊安全",
+    "AI 代理",
+    "資安防護",
+    "軟體漏洞"
+   ]
+  },
+  {
+   "title": "辦公效率翻倍！OpenAI推出dotmail升級版 讓AI代理人直接代表你對外聯繫",
+   "link": "https://www.techbang.com/posts/135830-openai-chatgpt-agent-email-restaurant-booking",
+   "date": "2026-12-18T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
+   "link": "https://www.ithome.com.tw/news/181405",
+   "date": "2026-12-18T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
+   "link": "https://www.ithome.com.tw/news/181372",
+   "date": "2026-12-18T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 代理出錯誰負責？都是執行長卻看法分歧",
+   "link": "https://finance.technews.tw/2026/12/18/who-is-accountable-when-ai-writes-code-for-a-regulated-device/",
+   "date": "2026-12-18T00:10:04.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "職場",
+    "AI 代理",
+    "AI 管理",
+    "工作日誌",
+    "醫療器材業"
+   ]
+  },
+  {
+   "title": "防堵 AI 晶片走私，美國擬祭出強制追蹤及停用新規",
+   "link": "https://technews.tw/2026/12/18/us-ai-chip-smuggling-tracking-disable-rules/",
+   "date": "2026-12-18T00:02:34.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "Nvidia",
+    "國際觀察",
+    "MegaSpeed",
+    "晶片追蹤",
+    "盧特尼克"
+   ]
+  },
+  {
+   "title": "荷蘭大學以 AI 代理人設計類腦晶片，全晶片驗證縮短至 3 小時內",
+   "link": "https://technews.tw/2026/12/18/tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer/",
+   "date": "2026-12-17T23:40:14.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IC 設計",
+    "晶片",
+    "AI",
+    "Spike-1",
+    "類神經晶片",
+    "類腦晶片"
+   ]
+  },
+  {
+   "title": "南韓國產AI被酸沒歐美強！總統李在明反擊：就像養小孩、現在否定還太早",
+   "link": "https://www.techbang.com/posts/135860-south-korea-free-ai-domestic-models",
+   "date": "2026-12-17T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "瑞士新創 Weight Space Labs 開源首款神經網路基礎模型 Theta，以 5 萬組模型權重打造 AI「壓縮空間」",
+   "link": "https://technews.tw/2026/12/18/swiss-startup-weight-space-labs-theta-neural-network-foundation-model/",
+   "date": "2026-12-17T23:20:58.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "AI 模型",
+    "Weight Space Labs",
+    "神經網路",
+    "訓練資料"
+   ]
+  },
   {
    "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
    "link": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
