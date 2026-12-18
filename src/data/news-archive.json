@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T10:52:03.974Z",
+ "updatedAt": "2026-12-18T12:04:53.059Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,202 @@
   }
  ],
  "items": [
+  {
+   "title": "辦公效率翻倍！OpenAI推出dotmail升級版 讓AI代理人直接代表你對外聯繫",
+   "link": "https://www.techbang.com/posts/135830-openai-chatgpt-agent-email-restaurant-booking",
+   "date": "2026-12-18T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "agent",
+   "summary": "OpenAI 的 dot 代理能主動代你寄信、群發詢價並接手往來，信件會副本給你。先開放 Pro 與 Business。",
+   "story": "openai-dotmail-agent",
+   "added": "2026-12-18T12:04:53.059Z",
+   "pick": true
+  },
+  {
+   "title": "千萬別亂下載！富士發聲明點名這幾款熱銷機型，裝了AI非官方韌體恐永久損壞",
+   "link": "https://www.techbang.com/posts/135769-fujifilm-warns-ai-firmware-bricks-cameras",
+   "date": "2026-12-17T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "富士軟片提醒別裝網路流傳、用 AI 寫的非官方相機韌體，可能當機、毀損記憶卡或變磚，且官方不提供救援。",
+   "story": "fujifilm-ai-unofficial-firmware",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "假冒Anthropic員工發辭職信痛斥公司虛偽！官方火速闢謠：查無此人",
+   "link": "https://www.techbang.com/posts/135847-anthropic-debunks-fake-employee-resignation-letter",
+   "date": "2026-12-17T08:15:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "網路瘋傳一封自稱 Anthropic 員工的辭職信痛批公司，Anthropic 查證後表示查無此人，是假訊息。",
+   "story": "fake-anthropic-resignation-letter",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "韓國四大商業銀行全淪陷！友利、渣打相繼證實遭 AI 駭客入侵，逾 1.4 萬筆個資外洩",
+   "link": "https://infosecu.technews.tw/2026/12/17/personal-info-leaked-from-2-more-banks-in-hacks/",
+   "date": "2026-12-17T08:10:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "網路",
+    "資訊安全",
+    "個資外洩",
+    "銀行",
+    "韓國",
+    "駭客"
+   ],
+   "topic": "risk",
+   "summary": "報導指韓國四大商業銀行遭 AI 駭客入侵，友利、渣打已證實，逾 1.4 萬筆個資外洩。",
+   "story": "korea-banks-ai-hack",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "Google 推出 Gemini Titanium 資安模型！48 小時助研究員找出逾百個零時差漏洞",
+   "link": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
+   "date": "2026-12-17T06:09:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Google",
+    "資安",
+    "Gemini",
+    "AI",
+    "Gemini Titanium",
+    "紅隊演練",
+    "zero-day"
+   ],
+   "topic": "model",
+   "summary": "Google 推出專找資安漏洞的 AI 模型 Gemini Titanium，初期只開放給審查過的夥伴。",
+   "story": "google-gemini-titanium-security",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "微軟確認 Copilot 重返 Win11 工作列搜尋！年底前推送可選開關，不強制取代本地搜尋",
+   "link": "https://www.techbang.com/posts/135348-microsoft-copilot-returns-win11-taskbar-search",
+   "date": "2026-12-17T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "微軟確認 Copilot 會回到 Windows 11 工作列搜尋，改為使用者自願開啟，預設仍以本地搜尋為主。",
+   "story": "windows-11-copilot-taskbar-search",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
+   "link": "https://www.ithome.com.tw/news/181421",
+   "date": "2026-12-17T04:12:41.000Z",
+   "source": "iThome",
+   "topic": "law",
+   "summary": "美國四州檢察長起訴 Google、OpenAI 等 9 家中美 AI 業者，要求設獨立安全監督。",
+   "story": "us-four-states-sue-ai-firms",
+   "added": "2026-12-18T12:04:53.059Z",
+   "pick": true
+  },
+  {
+   "title": "Google發布首款全雙工模型Gemini Live Duplex 1可同步看、聽、講",
+   "link": "https://www.ithome.com.tw/news/181422",
+   "date": "2026-12-17T04:12:38.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "Google 推出能同時看、聽、說的語音模型 Gemini Live Duplex 1，另有支援 70 多種語言的版本。",
+   "story": "google-gemini-live-duplex",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "Google 推出全雙工模型 Gemini Live Duplex 1，能邊看邊聽邊說",
+   "link": "https://technews.tw/2026/12/17/google-launches-upgraded-gemini-live-1-just-14-days-after-its-last-audio-model/",
+   "date": "2026-12-17T03:55:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "Gemini 4 Live",
+    "Gemini Live Duplex 1"
+   ],
+   "topic": "model",
+   "summary": "Google 推出能同時看、聽、說的語音模型 Gemini Live Duplex 1，另有支援 70 多種語言的版本。",
+   "story": "google-gemini-live-duplex",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "Adobe推出一鍵停用生成式AI功能，率先支援Photoshop及Lightroom",
+   "link": "https://www.ithome.com.tw/news/181415",
+   "date": "2026-12-17T03:12:13.000Z",
+   "source": "iThome",
+   "topic": "gen",
+   "summary": "專業攝影師反彈後，Adobe 讓使用者可在 Photoshop、Lightroom 中關閉生成式 AI 功能。",
+   "story": "adobe-genai-off-switch",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
+  {
+   "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
+   "link": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/",
+   "date": "2026-12-17T02:40:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "科技教育",
+    "AI 工具",
+    "AI 搜尋",
+    "FTC",
+    "兒童隱私"
+   ],
+   "topic": "law",
+   "summary": "Google 與美國 FTC 達成 10 億美元和解，之後將讓學校與家長可以關閉搜尋引擎的 AI 功能。",
+   "story": "google-ftc-settlement-ai-off",
+   "added": "2026-12-18T12:04:53.059Z",
+   "pick": true
+  },
+  {
+   "title": "美四州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
+   "link": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/",
+   "date": "2026-12-17T02:10:29.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "Meta",
+    "OpenAI",
+    "國際觀察",
+    "科技政策",
+    "AI 公司",
+    "Alphabet"
+   ],
+   "topic": "law",
+   "summary": "美國四州檢察長起訴 Google、OpenAI 等 9 家中美 AI 業者，要求設獨立安全監督。",
+   "story": "us-four-states-sue-ai-firms",
+   "added": "2026-12-18T12:04:53.059Z",
+   "pick": true
+  },
+  {
+   "title": "Google 發表資安專用模型 Gemini Titanium，供關鍵基礎設施與政府夥伴採用",
+   "link": "https://infosecu.technews.tw/2026/12/17/gemini-titanium/",
+   "date": "2026-12-17T01:57:51.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "資訊安全"
+   ],
+   "topic": "model",
+   "summary": "Google 推出專找資安漏洞的 AI 模型 Gemini Titanium，初期只開放給審查過的夥伴。",
+   "story": "google-gemini-titanium-security",
+   "added": "2026-12-18T12:04:53.059Z"
+  },
   {
    "title": "生成式 AI 非人人買單，Adobe 開放 Photoshop、Lightroom 關閉",
    "link": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/",
