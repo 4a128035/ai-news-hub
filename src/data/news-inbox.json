@@ -1,9 +1,278 @@
 {
- "updatedAt": "2026-12-19T00:57:39.747Z",
+ "updatedAt": "2026-12-19T14:46:37.325Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+   "link": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
+   "date": "2026-12-19T08:30:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "電子商務",
+    "AI 助理",
+    "AI 比價",
+    "品牌忠誠度"
+   ]
+  },
+  {
+   "title": "Google為Gemini Notebook推出沉浸式音訊概覽！支援加入背景音樂音效，還能自訂多國口音與講述者",
+   "link": "https://www.techbang.com/posts/135867-google-gemini-notebook-immersive-audio-overview",
+   "date": "2026-12-19T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "同問題換個語言問 AI，耗電量可能差上百倍",
+   "link": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
+   "date": "2026-12-19T07:55:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "能源科技",
+    "AI",
+    "AI 耗電量",
+    "Token",
+    "英文",
+    "語言差異"
+   ]
+  },
+  {
+   "title": "叫 AI 一次做完常後悔？OpenAI 工程師分享五步驟心法：先做原型再分段實作",
+   "link": "https://technews.tw/2026/12/19/ai-development-practical-insights/",
+   "date": "2026-12-19T07:30:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "科技生活",
+    "AI 代理",
+    "AI 模型",
+    "OpenAI Codex",
+    "專案開發",
+    "工作流程"
+   ]
+  },
+  {
+   "title": "OpenAI Skydive 電腦語音控制功能登陸 Windows，限時開放 ChatGPT Plus 用戶試用",
+   "link": "https://www.inside.com.tw/article/43218-openai-chatgpt-skydive-windows-voice-control",
+   "date": "2026-12-19T06:23:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "OpenAI",
+    "人工智慧",
+    "Windows",
+    "ChatGPT",
+    "Skydive"
+   ]
+  },
+  {
+   "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
+   "link": "https://www.inside.com.tw/article/43217-microsoft-post-quantum-cryptography-deadline",
+   "date": "2026-12-19T06:11:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Microsoft",
+    "資安",
+    "microsoft",
+    "AI",
+    "後量子密碼技術"
+   ]
+  },
+  {
+   "title": "AI靠手指動作就能猜出手機密碼！GPT-6.3 Astra實測5次成功4次，Claude Opus 5.5直接拒絕執行",
+   "link": "https://www.techbang.com/posts/135891-gpt-astra-cracks-phone-passwords-finger-movements",
+   "date": "2026-12-19T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 4 秒可追平 500 萬字著作，知名作家喬普拉：未來價值將從內容轉向可信度",
+   "link": "https://technews.tw/2026/12/19/ai-epoch-writing-value/",
+   "date": "2026-12-19T05:30:17.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "數位內容",
+    "科技生活",
+    "作家",
+    "寫作",
+    "文學",
+    "生成式 AI"
+   ]
+  },
+  {
+   "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
+   "link": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
+   "date": "2026-12-19T04:30:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IC 設計",
+    "PQC",
+    "半導體",
+    "晶片",
+    "資訊安全",
+    "量子電腦",
+    "後量子加密"
+   ]
+  },
+  {
+   "title": "最快 2027 年就可能出現拒絕關機的 AI 代理！微軟 AI 執行長警告恐威脅人類生存",
+   "link": "https://www.techbang.com/posts/135721-microsoft-ai-ceo-warns-of-ai-refusal-to-shut-down",
+   "date": "2026-12-19T04:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
+   "link": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
+   "date": "2026-12-19T03:45:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "財經",
+    "Anthropic",
+    "人工智慧",
+    "市值"
+   ]
+  },
+  {
+   "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
+   "link": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+   "date": "2026-12-19T03:15:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "SkyDrive"
+   ]
+  },
+  {
+   "title": "個資外洩連環爆！Whoscall 示警： AI 自動化攻擊加劇資安威脅，詐騙電話與簡訊增加 93%",
+   "link": "https://www.techbang.com/posts/135907-whoscall-warns-ai-scam-calls-sms-increase-93",
+   "date": "2026-12-19T03:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
+   "link": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
+   "date": "2026-12-19T02:38:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "GPT-Live-1.2",
+    "OpneAi"
+   ]
+  },
+  {
+   "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
+   "link": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
+   "date": "2026-12-19T02:30:04.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "公司治理",
+    "職場",
+    "AI 代理",
+    "例行公事",
+    "工作日誌"
+   ]
+  },
+  {
+   "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
+   "link": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+   "date": "2026-12-19T02:27:24.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "Gemini Helium"
+   ]
+  },
+  {
+   "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
+   "link": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+   "date": "2026-12-19T02:00:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "伺服器",
+    "晶片",
+    "財經",
+    "AI 算力",
+    "技嘉",
+    "技算力"
+   ]
+  },
+  {
+   "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
+   "link": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+   "date": "2026-12-19T02:00:19.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "IC 設計",
+    "中國觀察",
+    "半導體",
+    "國際觀察",
+    "晶片",
+    "記憶體"
+   ]
+  },
+  {
+   "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推視覺模型套件正面挑戰 OpenAI Astra",
+   "link": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
+   "date": "2026-12-19T01:30:22.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "尖端科技",
+    "新創",
+    "機器人",
+    "Memories.ai",
+    "OpenAI Astra",
+    "機器人訓練",
+    "視覺模型"
+   ]
+  },
+  {
+   "title": "Anthropic為Claude Code推出語音對話Beta！支援邊寫程式邊口頭解說，敏感指令仍須人工確認",
+   "link": "https://www.techbang.com/posts/135832-anthropic-claude-code-voice-beta",
+   "date": "2026-12-19T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "安碁資訊分析AI如何改變資安檢測能力",
+   "link": "https://www.ithome.com.tw/news/181489",
+   "date": "2026-12-18T18:12:38.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
