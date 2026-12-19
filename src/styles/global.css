@@ -155,6 +155,15 @@
   }
   .topbar-link { @apply inline-flex min-h-11 items-center rounded-[var(--radius-btn)] px-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/10 hover:text-white; }
   .topbar-link[aria-current='page'] { @apply bg-white/15 text-white; }
+  /* 新聞 | 課程 switch: two clear pills, the course one is magenta-violet so the two sections look apart */
+  .section-switch { @apply flex flex-none gap-1 rounded-full bg-white/10 p-1; }
+  .section-pill { @apply inline-flex min-h-9 items-center gap-1.5 rounded-full px-4 text-[15px] font-extrabold text-white/75 transition-colors hover:text-white; }
+  .section-pill[aria-current='page'] { color: #03131a; background: linear-gradient(135deg, #67e8f9, #22d3ee); box-shadow: 0 0 14px rgb(34 211 238 / 0.55); }
+  .section-pill.is-course[aria-current='page'] { color: #fff; background: linear-gradient(135deg, #8b5cf6, #db2777); box-shadow: 0 0 14px rgb(167 139 250 / 0.6); }
+  .section-pill.is-course:not([aria-current='page']) { color: #f9a8d4; }
+  .topbar.is-course { border-image: linear-gradient(90deg, #8b5cf6, #db2777 50%, #f472b6) 1; background: rgb(18 8 32 / 0.88); }
+  .topbar.is-course .topic-tab[aria-current='page'] { border-color: #c4b5fd; box-shadow: inset 0 -10px 12px -10px rgb(167 139 250 / 0.7); }
+  .topbar.is-course .topic-tab:hover > svg, .topbar.is-course .topic-tab[aria-current='page'] > svg { color: #c4b5fd; filter: drop-shadow(0 0 4px #a78bfa); }
   .topic-tabs { @apply flex overflow-x-auto; scrollbar-width: none; }
   .topic-tab {
     @apply inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-3 text-[15px] font-bold text-white/75 transition-colors hover:text-white;

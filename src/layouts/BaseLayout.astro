@@ -6,6 +6,7 @@ import '@fontsource-variable/noto-sans-tc'
 import '../styles/global.css'
 import { url } from '../lib/url'
 import { topics } from '../data/news-topics'
+import { courses } from '../data/courses'
 import themeInit from '../scripts/theme-init.js?raw'
 
 interface Props {
@@ -24,11 +25,18 @@ const topicLinks = [
   ...topics.map(t => ({ label: t.name, icon: t.id, href: url(`topic/${t.id}/`) }))
 ]
 const siteLinks = [
-  { label: '課程', href: url('course/') },
   { label: '更新紀錄', href: url('updates/') },
   { label: '關於', href: url('about/') }
 ]
 const path = Astro.url.pathname
+// The site has two sections that should feel separate: 新聞 (the default) and 課程.
+// The second row of the top bar belongs to the current section.
+const inCourse = path.startsWith(url('course/'))
+const courseLinks = [
+  { label: '全部課程', icon: 'course', href: url('course/') },
+  ...courses.map(c => ({ label: c.title, icon: 'agent', href: url(`course/${c.id}/`) }))
+]
+const tabs = inCourse ? courseLinks : topicLinks
 ---
 
 <!doctype html>
@@ -54,24 +62,30 @@ const path = Astro.url.pathname
 
     <!-- One dark glass bar, iThome style: site name, the news topics, then 更新紀錄／關於 and the theme switch.
          Below 1280px the topics drop to their own row and scroll sideways. -->
-    <header class="topbar sticky top-0 z-30 shadow-[var(--shadow-soft)]">
+    <header class:list={['topbar sticky top-0 z-30 shadow-[var(--shadow-soft)]', { 'is-course': inCourse }]}>
       <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-2 px-4 sm:px-6 xl:flex-nowrap">
         <a href={url('')} class="flex h-14 flex-none items-center gap-2.5" aria-label={`${siteName}：回首頁`}>
           <Logo class="h-9 w-9 flex-none rounded-[10px] ring-1 ring-cyan-300/50 shadow-[0_0_12px_rgb(34_211_238/0.45)]" />
           <span class="text-lg font-extrabold tracking-tight">{siteName}</span>
         </a>
 
-        <nav aria-label="新聞主題" class="order-last -mx-4 w-[calc(100%+2rem)] border-t border-white/15 px-2 sm:-mx-6 sm:w-[calc(100%+3rem)] sm:px-4 xl:order-none xl:mx-0 xl:ml-4 xl:w-auto xl:min-w-0 xl:flex-1 xl:border-0 xl:px-0">
-          <ul class="topic-tabs">
-            {topicLinks.map(item => (
-              <li>
-                <a href={item.href} aria-current={path === item.href ? 'page' : undefined} class="topic-tab">
-                  {item.icon && <Icon name={item.icon} class="text-[1.1em]" />}{item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <div class="order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-2 border-t border-white/15 px-2 sm:-mx-6 sm:w-[calc(100%+3rem)] sm:px-4 xl:order-none xl:mx-0 xl:ml-4 xl:w-auto xl:min-w-0 xl:flex-1 xl:border-0 xl:px-0">
+          <div class="section-switch" role="group" aria-label="網站區塊">
+            <a href={url('')} aria-current={inCourse ? undefined : 'page'} class="section-pill">新聞</a>
+            <a href={url('course/')} aria-current={inCourse ? 'page' : undefined} class="section-pill is-course"><Icon name="course" class="text-[1.15em]" />課程</a>
+          </div>
+          <nav aria-label={inCourse ? '課程系列' : '新聞主題'} class="min-w-0 flex-1">
+            <ul class="topic-tabs">
+              {tabs.map(item => (
+                <li>
+                  <a href={item.href} aria-current={path === item.href ? 'page' : undefined} class="topic-tab">
+                    {item.icon && <Icon name={item.icon} class="text-[1.1em]" />}{item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
 
         <nav aria-label="網站" class="ml-auto flex-none">
           <ul class="flex items-center">
