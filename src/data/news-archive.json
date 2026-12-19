@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:04:53.059Z",
+ "updatedAt": "2026-12-19T10:55:54.378Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -23,6 +23,171 @@
  ],
  "items": [
   {
+   "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+   "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
+   "date": "2026-12-18T16:00:59.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "app",
+    "生物科技",
+    "醫療科技",
+    "AI 醫療",
+    "手機應用程式",
+    "皮膚科",
+    "黑色素瘤"
+   ],
+   "topic": "model",
+   "summary": "美國西北大學團隊測試 10 款市售 AI 皮膚癌檢測 App，沒有一款能同時通過準確度門檻。",
+   "story": "ai-skin-cancer-apps-test",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "打字族救星！Claude推出「Quick Write」語音輸入神功能，免切換視窗直接寫入電子郵件還能自動修贅字",
+   "link": "https://www.techbang.com/posts/135934-claude-quick-write-voice-input-interpretation",
+   "date": "2026-12-18T09:09:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "Anthropic 的 Claude 新增語音功能：桌面版 Quick Write 能口述寫信，語音模式擴到 50 種語言。",
+   "story": "claude-voice-quick-write",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
+   "link": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
+   "date": "2026-12-18T08:40:29.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Apple Watch",
+    "ChatGPT",
+    "OpenAI",
+    "穿戴式裝置",
+    "AI 助理",
+    "dots",
+    "語音通話"
+   ],
+   "topic": "device",
+   "summary": "OpenAI 推出首款 Apple Watch 版 ChatGPT App，可在手腕上直接用語音呼叫。",
+   "story": "chatgpt-apple-watch-app",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "說話取代打字，Claude 桌面版新增「快速撰寫」功能",
+   "link": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
+   "date": "2026-12-18T08:14:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude"
+   ],
+   "topic": "model",
+   "summary": "Anthropic 的 Claude 新增語音功能：桌面版 Quick Write 能口述寫信，語音模式擴到 50 種語言。",
+   "story": "claude-voice-quick-write",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "OpenAI宣布合併Chat與Work介面！ChatGPT支援自動切換高階推理，與Codex共享使用額度",
+   "link": "https://www.techbang.com/posts/135861-openai-chat-work-merger-chatgpt-reasoning-codex-sharing",
+   "date": "2026-12-18T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "OpenAI 把 ChatGPT 的 Chat 與 Work 合併成單一介面，會依任務自動調整推理強度。",
+   "story": "chatgpt-chat-work-merge",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "OpenAI新模型GPT-6.3 Astra實測驚豔！20分鐘還原P-4級碎紙文件，同步奪下前端開發榜首與Agent亞軍",
+   "link": "https://www.techbang.com/posts/135800-openai-gpt-6-3-astra-shredded-docs-frontend-agent",
+   "date": "2026-12-18T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "網傳測試：把碎紙機切碎的文件拍一張照給 OpenAI 的 GPT-6.3 Astra，約 20 分鐘就能還原，銷毀文件的標準可能不夠用。",
+   "story": "gpt-63-astra-shredder-test",
+   "added": "2026-12-19T10:55:54.378Z",
+   "pick": true
+  },
+  {
+   "title": "GPT-6.3 Astra 展現強大能力，網傳「馬賽克與碎紙還原」引發資安與隱私討論",
+   "link": "https://www.inside.com.tw/article/43208-gpt-6-3-astra-shredded-document-mosaic-reconstruction-privacy",
+   "date": "2026-12-18T03:27:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "資安",
+    "OpenAI",
+    "資訊安全",
+    "隱私風險",
+    "多模態模型",
+    "GPT-6.3 Astra",
+    "碎紙還原"
+   ],
+   "topic": "risk",
+   "summary": "網傳測試：把碎紙機切碎的文件拍一張照給 OpenAI 的 GPT-6.3 Astra，約 20 分鐘就能還原，銷毀文件的標準可能不夠用。",
+   "story": "gpt-63-astra-shredder-test",
+   "added": "2026-12-19T10:55:54.378Z",
+   "pick": true
+  },
+  {
+   "title": "OTP 退場進入倒數！富邦、台新新光、國泰金啟動「以 AI 制 AI」防線",
+   "link": "https://finance.technews.tw/2026/12/18/out-of-otp-begins/",
+   "date": "2026-12-18T03:16:11.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "app",
+    "Fintech",
+    "支付方案",
+    "理財",
+    "財經",
+    "資訊安全",
+    "金融政策"
+   ],
+   "topic": "risk",
+   "summary": "台灣金融業準備淘汰 OTP 動態密碼，富邦、台新新光、國泰金啟動「以 AI 制 AI」防詐防線。",
+   "story": "tw-banks-otp-ai-defense",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
+   "link": "https://www.ithome.com.tw/news/181466",
+   "date": "2026-12-18T03:12:57.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "Anthropic 的 Claude 新增語音功能：桌面版 Quick Write 能口述寫信，語音模式擴到 50 種語言。",
+   "story": "claude-voice-quick-write",
+   "added": "2026-12-19T10:55:54.378Z"
+  },
+  {
+   "title": "ChatGPT 對話不會說刪就刪，官方揭露留存與訓練規則：按讚、暫時聊天也藏風險",
+   "link": "https://infosecu.technews.tw/2026/12/18/chatgpt-privacy-risks/",
+   "date": "2026-12-18T03:10:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "資訊安全",
+    "AI 訓練",
+    "敏感對話",
+    "聊天紀錄",
+    "資料保存"
+   ],
+   "topic": "risk",
+   "summary": "OpenAI 公開說明 ChatGPT 對話的保存與訓練規則，提醒按讚與暫時聊天也可能有隱私風險。",
+   "story": "chatgpt-retention-rules",
+   "added": "2026-12-19T10:55:54.378Z",
+   "pick": true
+  },
+  {
    "title": "辦公效率翻倍！OpenAI推出dotmail升級版 讓AI代理人直接代表你對外聯繫",
    "link": "https://www.techbang.com/posts/135830-openai-chatgpt-agent-email-restaurant-booking",
    "date": "2026-12-18T00:30:00.000Z",
@@ -34,6 +199,17 @@
    "summary": "OpenAI 的 dot 代理能主動代你寄信、群發詢價並接手往來，信件會副本給你。先開放 Pro 與 Business。",
    "story": "openai-dotmail-agent",
    "added": "2026-12-18T12:04:53.059Z",
+   "pick": true
+  },
+  {
+   "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+   "link": "https://www.ithome.com.tw/news/181476",
+   "date": "2026-12-17T21:12:01.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "資安週報指出，駭客疑用 AI 代理框架 ARTEX 攻擊多國政府；臺灣政府則用 AI 找出逾 2,100 個高風險漏洞。",
+   "story": "ai-agent-ie-attacks-weekly",
+   "added": "2026-12-19T10:55:54.378Z",
    "pick": true
   },
   {
