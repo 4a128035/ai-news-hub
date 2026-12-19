@@ -1,0 +1,140 @@
+/* Course lessons. Everything is scoped under .lesson so it cannot leak into the news pages.
+   Colours reuse the site tokens; only violet (used by 比喻 boxes and step labels) is added here. */
+.lesson {
+  --violet: #6d28d9; --violet-soft: #ede9fe;
+  --radius: .75rem; --shadow: var(--shadow-soft);
+  --glow-l: var(--glow);
+}
+.dark .lesson { --violet: #c4b5fd; --violet-soft: #2e2150; }
+
+.lesson strong { color: var(--ink); font-weight: 700; }
+.lesson a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+.lesson p { margin: .7rem 0; }
+.lesson ul, .lesson ol { margin: .7rem 0; padding-left: 1.4rem; }
+.lesson ul { list-style: disc; }
+.lesson ol { list-style: decimal; }
+.lesson section { margin: 2.75rem 0; }
+.lesson h2 { position: relative; margin: 0 0 1rem; padding-left: .9rem; font-size: 1.45rem; line-height: 1.4; font-weight: 900; }
+.lesson h2::before { content: ""; position: absolute; left: 0; top: .25em; bottom: .25em; width: 4px; border-radius: 4px; background: linear-gradient(#22d3ee, #8b5cf6); }
+.lesson h2 .num { color: var(--brand); margin-right: .35rem; }
+.lesson h3 { font-size: 1.12rem; margin: 1.6rem 0 .5rem; font-weight: 800; }
+
+/* hero */
+.lesson .hero { margin: 1.5rem 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--surface); }
+.lesson .hero-cover { --neon: #22d3ee; position: relative; padding: 2.5rem 1.75rem 2.25rem; color: #fff;
+  background: linear-gradient(color-mix(in oklab, var(--neon) 16%, transparent) 1px, transparent 1px) center/18px 18px, linear-gradient(90deg, color-mix(in oklab, var(--neon) 16%, transparent) 1px, transparent 1px) center/18px 18px, radial-gradient(ellipse at 85% 120%, color-mix(in oklab, #8b5cf6 55%, transparent), transparent 60%), linear-gradient(160deg, #0b1020, #101a33 55%, color-mix(in oklab, var(--neon) 18%, #0b1020)); }
+.lesson .hero-cover::before { content: ""; position: absolute; inset: 12px; pointer-events: none; --c: #22d3eebf;
+  background: linear-gradient(var(--c), var(--c)) top left/18px 2px no-repeat, linear-gradient(var(--c), var(--c)) top left/2px 18px no-repeat, linear-gradient(var(--c), var(--c)) top right/18px 2px no-repeat, linear-gradient(var(--c), var(--c)) top right/2px 18px no-repeat, linear-gradient(var(--c), var(--c)) bottom left/18px 2px no-repeat, linear-gradient(var(--c), var(--c)) bottom left/2px 18px no-repeat, linear-gradient(var(--c), var(--c)) bottom right/18px 2px no-repeat, linear-gradient(var(--c), var(--c)) bottom right/2px 18px no-repeat; }
+.lesson .badge { display: inline-flex; align-items: center; font-size: .8rem; font-weight: 700; padding: .2rem .7rem; border-radius: 999px; background: #22d3ee26; color: #67e8f9; border: 1px solid #22d3ee59; letter-spacing: .04em; }
+.lesson .hero h1 { margin: .9rem 0 .6rem; font-size: clamp(1.6rem, 4.6vw, 2.3rem); line-height: 1.35; font-weight: 900; text-shadow: 0 0 24px #22d3ee40; }
+.lesson .hero h1 .hl { background: linear-gradient(90deg, #67e8f9, #a78bfa 60%, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lesson .hero .sub { margin: 0; color: #cbd5e1; font-size: 1.02rem; }
+.lesson .hero-meta { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; padding: .8rem 1.75rem; font-size: .85rem; color: var(--ink-2); border-top: 1px solid var(--line); }
+.lesson .progress { display: flex; gap: .3rem; align-items: center; }
+.lesson .progress i { width: 1.6rem; height: .35rem; border-radius: 99px; background: var(--line); }
+.lesson .progress i.on { background: linear-gradient(90deg, #22d3ee, #8b5cf6); }
+
+/* cards */
+.lesson .lesson-learn { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.15rem 1.3rem; }
+.lesson .lesson-learn h2 { all: unset; display: block; margin: 0 0 .4rem; font-size: 1rem; font-weight: 800; color: var(--brand); }
+.lesson .lesson-learn ul { margin: 0; }
+.lesson .grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); }
+.lesson .mini { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; box-shadow: var(--shadow); transition: .2s; }
+.lesson .mini:hover { translate: 0 -2px; box-shadow: 0 0 0 1px color-mix(in oklab, var(--brand) 25%, transparent), 0 12px 32px -12px var(--glow); }
+.lesson .mini .ico { font-size: 1.6rem; line-height: 1; }
+.lesson .mini .k { display: block; margin-top: .5rem; font-weight: 800; }
+.lesson .mini .v { display: block; font-size: .85rem; color: var(--brand); font-weight: 700; }
+.lesson .mini p { margin: .35rem 0 0; font-size: .92rem; color: var(--ink-2); line-height: 1.7; }
+.lesson .mini.dim { opacity: .55; }
+
+/* notes */
+.lesson .note { border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1.2rem 0; border: 1px solid; }
+.lesson .note .t { display: block; font-weight: 800; margin-bottom: .2rem; }
+.lesson .note p { margin: .3rem 0; }
+.lesson .note.analogy { background: var(--violet-soft); border-color: color-mix(in oklab, var(--violet) 30%, transparent); }
+.lesson .note.analogy .t { color: var(--violet); }
+.lesson .note.life { background: var(--ok-soft); border-color: color-mix(in oklab, var(--ok) 30%, transparent); }
+.lesson .note.life .t { color: var(--ok); }
+.lesson .note.warn { background: var(--warn-soft); border-color: color-mix(in oklab, var(--warn) 30%, transparent); }
+.lesson .note.warn .t { color: var(--warn); }
+.lesson .note.key { background: var(--brand-soft); border-color: color-mix(in oklab, var(--brand) 35%, transparent); }
+.lesson .note.key .t { color: var(--brand); }
+
+/* glossary tooltip (behaviour in scripts/lesson-terms.ts) */
+.lesson .term { position: relative; border-bottom: 2px dotted var(--brand); cursor: help; font-weight: 700; color: var(--ink); outline: none; }
+.lesson .term .tip { display: none; position: absolute; left: 50%; bottom: calc(100% + 8px); translate: -50% 4px; width: 16rem; max-width: 80vw; padding: .65rem .8rem; border-radius: .6rem; background: #0c1322; color: #e6edf7; border: 1px solid #22d3ee59; box-shadow: 0 10px 30px -8px #000a; font-size: .85rem; font-weight: 400; line-height: 1.65; z-index: 20; pointer-events: none; }
+.lesson .term .tip b { color: #67e8f9; }
+.lesson .term:hover .tip, .lesson .term:focus .tip { display: block; translate: -50% 0; }
+
+/* chat */
+.lesson .chat { display: flex; flex-direction: column; gap: .6rem; margin: 1rem 0; }
+.lesson .bubble { max-width: 85%; padding: .6rem .95rem; border-radius: 1rem; font-size: .95rem; line-height: 1.7; }
+.lesson .bubble.me { align-self: flex-end; background: var(--brand); color: #fff; border-bottom-right-radius: .25rem; }
+.dark .lesson .bubble.me { color: #03131a; }
+.lesson .bubble.ai { align-self: flex-start; background: var(--surface); border: 1px solid var(--line); border-bottom-left-radius: .25rem; }
+
+/* steps */
+.lesson .steps { list-style: none; margin: 1.2rem 0; padding: 0; counter-reset: s; }
+.lesson .steps li { position: relative; padding: 0 0 1.1rem 3.2rem; counter-increment: s; }
+.lesson .steps li::before { content: counter(s); position: absolute; left: 0; top: .1rem; width: 2.1rem; height: 2.1rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--surface); border: 2px solid var(--brand); color: var(--brand); box-shadow: 0 0 12px var(--glow); }
+.lesson .steps li::after { content: ""; position: absolute; left: 1.03rem; top: 2.3rem; bottom: .1rem; width: 2px; background: var(--line); }
+.lesson .steps li:last-child::after { display: none; }
+.lesson .steps .who { display: inline-block; font-size: .75rem; font-weight: 800; padding: .05rem .55rem; border-radius: 99px; margin-right: .35rem; vertical-align: .1em; }
+.lesson .who.u { background: var(--info-soft); color: var(--info); }
+.lesson .who.a { background: var(--violet-soft); color: var(--violet); }
+.lesson .who.p { background: var(--ok-soft); color: var(--ok); }
+.lesson .ticket { display: block; margin: .45rem 0 0; padding: .55rem .8rem; border-radius: .5rem; background: var(--surface-2); border: 1px dashed var(--line); font-size: .9rem; }
+
+/* tables */
+.lesson .tbl { width: 100%; border-collapse: separate; border-spacing: 0; margin: 1rem 0; font-size: .93rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.lesson .tbl th, .lesson .tbl td { padding: .7rem .85rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.lesson .tbl tr:last-child td { border-bottom: 0; }
+.lesson .tbl th { background: var(--surface-2); font-weight: 800; font-size: .85rem; color: var(--ink-2); }
+.lesson .tbl tr.hl td { background: var(--brand-soft); }
+.lesson .lvl { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 800; color: var(--brand); }
+
+/* summary */
+.lesson .summary { text-align: center; padding: 1.6rem 1.3rem; border-radius: var(--radius); border: 1px solid #22d3ee59; background: radial-gradient(ellipse at 50% 0%, var(--brand-soft), var(--surface) 70%); box-shadow: var(--shadow); }
+.lesson .tbl + .summary { margin-top: 1.2rem; }
+.lesson .summary .t { display: block; font-size: .85rem; font-weight: 800; color: var(--brand); letter-spacing: .08em; }
+.lesson .summary p { font-size: 1.15rem; font-weight: 800; margin: .5rem 0 0; line-height: 1.7; }
+
+/* loop diagram */
+.lesson .loop { margin: 1.2rem 0; padding: 1.2rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.lesson .loop-row { display: flex; align-items: stretch; justify-content: center; gap: .5rem; }
+.lesson .node { flex: 1; max-width: 11rem; text-align: center; padding: .9rem .5rem; border-radius: .7rem; background: var(--surface-2); border: 1px solid color-mix(in oklab, var(--brand) 35%, var(--line)); box-shadow: 0 0 14px -4px var(--glow); }
+.lesson .node .ico { display: block; font-size: 1.6rem; line-height: 1.2; }
+.lesson .node b { display: block; font-size: 1.15rem; font-weight: 900; color: var(--brand); }
+.lesson .node small { display: block; font-size: .82rem; color: var(--ink-2); }
+.lesson .arr { align-self: center; font-size: 1.4rem; font-weight: 700; color: var(--brand); }
+.lesson .loop-back { margin-top: .8rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: .55rem .9rem; border-radius: .6rem; border: 1px dashed color-mix(in oklab, var(--brand) 45%, var(--line)); font-size: .9rem; font-weight: 700; color: var(--brand); }
+.lesson .loop-back .done { color: var(--ok); }
+
+/* good / bad comparison */
+.lesson .compare { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin: 1rem 0; }
+.lesson .cmp { border-radius: var(--radius); padding: 1rem; border: 1px solid; display: flex; flex-direction: column; gap: .6rem; }
+.lesson .cmp .tag { font-weight: 800; font-size: .9rem; }
+.lesson .cmp .bubble { max-width: 100%; align-self: flex-end; }
+.lesson .cmp p { margin: 0; font-size: .9rem; color: var(--ink-2); }
+.lesson .cmp.bad { background: var(--accent-soft); border-color: color-mix(in oklab, var(--accent) 30%, transparent); }
+.lesson .cmp.bad .tag { color: var(--accent); }
+.lesson .cmp.good { background: var(--ok-soft); border-color: color-mix(in oklab, var(--ok) 30%, transparent); }
+.lesson .cmp.good .tag { color: var(--ok); }
+
+/* pager */
+.lesson .pager { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 2.5rem 0; }
+.lesson .pager a, .lesson .pager span { display: block; padding: .9rem 1.1rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); text-decoration: none; color: var(--ink); box-shadow: var(--shadow); }
+.lesson .pager a:hover { border-color: var(--brand); }
+.lesson .pager small { display: block; color: var(--ink-2); font-size: .8rem; }
+.lesson .pager b { font-weight: 800; }
+.lesson .pager .next { text-align: right; }
+.lesson .pager .off { opacity: .55; box-shadow: none; }
+
+@media (max-width: 560px) {
+  .lesson .loop-row { flex-direction: column; align-items: center; }
+  .lesson .node { max-width: none; width: 100%; }
+  .lesson .arr { transform: rotate(90deg); }
+  .lesson .hero-cover { padding: 2rem 1.25rem; }
+  .lesson .hero-meta { padding: .8rem 1.25rem; }
+  .lesson .pager { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import PageHero from '../../components/PageHero.astro'
+import Icon from '../../components/Icon.astro'
+import { courses } from '../../data/courses'
+import { lessonsOf, courseUrl } from '../../lib/lessons'
+---
+
+<BaseLayout title="課程" description="用白話和生活比喻寫的 AI 入門課，一個主題一個系列，從零開始也看得懂。">
+  <PageHero icon="course" title="課程" lead="新聞看不懂的名詞，這裡用白話和生活比喻一課一課講清楚。不用技術背景，每課約 10 分鐘。" />
+
+  <div class="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+    <ul class="grid gap-4 md:grid-cols-2">
+      {courses.map(c => {
+        const n = lessonsOf(c.id).length
+        return (
+          <li class="card">
+            <a href={courseUrl(c)} class="flex h-full flex-col">
+              <span aria-hidden="true" class="card-cover"><Icon name="course" /></span>
+              <span class="card-body flex-1 pb-4">
+                <span class="card-tag">已發布 {n} / {c.total} 課</span>
+                <span class="card-title block">{c.title}</span>
+                <span class="mt-1 block text-[15px] leading-[1.75] text-ink-2">{c.description}</span>
+              </span>
+            </a>
+          </li>
+        )
+      })}
+    </ul>
+  </div>
+</BaseLayout>

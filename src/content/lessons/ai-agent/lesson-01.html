@@ -1,0 +1,111 @@
+<!--meta
+{
+  "series": "ai-agent",
+  "seriesTitle": "AI 代理入門",
+  "lesson": 1,
+  "title": "AI 只會「寫字」，它怎麼幫你「做事」？",
+  "summary": "用白話和比喻，帶你搞懂 AI 的本質、AI 的「辦公桌」，以及 AI 是怎麼透過工具幫你做事的。",
+  "minutes": 8,
+  "audience": "完全沒有技術背景的人",
+  "learn": [
+    "聊天 AI 的本質到底是什麼",
+    "為什麼對話一長，AI 就容易「忘東忘西」",
+    "AI 明明只會打字，為什麼能幫你查天氣、整理檔案",
+    "讓 AI 幫你做事時，真正保護你的是什麼"
+  ]
+}
+-->
+
+<section>
+    <h2>先看全貌：把 AI 想成一位新進員工</h2>
+    <p>最近常聽到的 AI 代理、MCP、Skills，看起來是一堆新名詞，其實可以用同一個比喻串起來：</p>
+    <div class="grid">
+      <div class="mini"><span class="ico">🧠</span><span class="k">大腦</span><span class="v">AI 模型</span><p>會思考、會說話，但手腳被綁住。</p></div>
+      <div class="mini"><span class="ico">✋</span><span class="k">雙手</span><span class="v">工具</span><p>讓 AI 能真的去查資料、開檔案。</p></div>
+      <div class="mini dim"><span class="ico">🏃</span><span class="k">能獨立做事的員工</span><span class="v">AI 代理 Agent</span><p>交代目標後，自己一步步做完。</p></div>
+      <div class="mini dim"><span class="ico">🔌</span><span class="k">萬用插座</span><span class="v">MCP</span><p>統一規格，任何工具都能接上任何 AI。</p></div>
+      <div class="mini dim"><span class="ico">📘</span><span class="k">工作手冊</span><span class="v">Skills</span><p>教 AI「這件事要怎麼做」的 SOP。</p></div>
+    </div>
+    <p>這個系列會一個一個拆開來講。<strong>這一課先講最亮的那兩個：大腦和雙手。</strong></p>
+  </section>
+  <section>
+    <h2><span class="num">01</span>AI 的本質：超強的「接話高手」</h2>
+    <p>ChatGPT、Claude、Gemini 這類聊天 AI，背後都是一種叫 <span class="term" tabindex="0">大型語言模型<span class="tip"><b>大型語言模型（LLM）</b><br>讀過海量文字後，學會「接下來最可能出現什麼字」的 AI。聊天 AI 的大腦就是它。</span></span> 的技術。</p>
+    <p>它其實只做一件事：<strong>讀一段文字，然後猜出接下來最合理的文字。</strong></p>
+    <div class="note analogy">
+      <span class="t">🎯 比喻：文字接龍冠軍</span>
+      <p>你說「今天天氣真⋯⋯」，它會接「好」。它讀過的文字比任何人一輩子讀的都多，所以接得又快又通順，看起來就像真的在思考。</p>
+    </div>
+    <p>但是請注意：<strong>它只會「寫字」，沒有手腳。</strong>它不能上網、不能開檔案、也看不到現在幾點。如果你問它「今天台南天氣如何？」，光靠模型本身，它只能憑以前讀過的東西<strong>用猜的</strong>。</p>
+  </section>
+  <section>
+    <h2><span class="num">02</span>AI 的「辦公桌」：它只看得到桌上的東西</h2>
+    <p>AI 每次回答你，都只能看到擺在它「桌上」的東西。這張桌子有個專有名詞，叫 <span class="term" tabindex="0">上下文視窗<span class="tip"><b>上下文視窗（Context window）</b><br>AI 每次回答時能看到的全部內容，包含你們的對話、它拿到的資料等等。</span></span>。</p>
+    <p>桌上會擺什麼？你們目前為止的對話、你上傳的檔案、它查回來的資料、App 給它的各種說明⋯⋯全部都在這張桌上。</p>
+    <div class="note warn">
+      <span class="t">⚠️ 桌子有大小限制</span>
+      <p>桌子的大小用 <span class="term" tabindex="0">token<span class="tip"><b>Token</b><br>AI 計算文字量的單位，可以先粗略想成「字數」。AI 服務也常用它來計費。</span></span> 來計算。東西堆太多，AI 就會<strong>分心、變慢、變貴</strong>，太舊的內容甚至會被收掉。</p>
+    </div>
+    <div class="note life">
+      <span class="t">💡 生活中你可能遇過</span>
+      <p>跟 AI 聊了很久之後，它突然忘記你一開始交代的事？這不是它變笨，而是桌子太滿，最早的東西被擠到看不到了。<strong>重要的事情，開一個新對話重新交代，效果通常更好。</strong></p>
+    </div>
+  </section>
+  <section>
+    <h2><span class="num">03</span>AI 怎麼「做事」？答案是：開工單</h2>
+    <p>既然 AI 不能自己動手，那它怎麼幫你查天氣、整理檔案？方法很聰明：<strong>讓 AI「開工單」，再由 App 照著工單去辦事。</strong>這就叫 <span class="term" tabindex="0">工具呼叫<span class="tip"><b>工具呼叫（Tool use）</b><br>AI 不親自動手，而是寫下「我想用哪個工具、要什麼資料」，由 App 代為執行，再把結果交回給 AI。</span></span>。</p>
+    <p>來看看你問天氣時，背後實際發生了什麼事：</p>
+    <ol class="steps">
+      <li><span class="who p">App</span>先告訴 AI：「你可以使用這些工具：查天氣、搜尋網路⋯⋯」</li>
+      <li><span class="who u">你</span>問：「今天台南天氣如何？」</li>
+      <li><span class="who a">AI</span>不直接回答，而是開出一張工單：
+        <span class="ticket">📋 我要用「查天氣」工具，城市：台南</span></li>
+      <li><span class="who p">App</span>真的去氣象網站查詢，拿到「晴天，24°C」</li>
+      <li><span class="who p">App</span>把結果放回 AI 的辦公桌上</li>
+      <li><span class="who a">AI</span>看到結果，才回答你：</li>
+    </ol>
+    <div class="chat">
+      <div class="bubble me">今天台南天氣如何？</div>
+      <div class="bubble ai">今天台南是晴天，氣溫大約 24 度，很適合出門 ☀️</div>
+    </div>
+    <div class="note analogy">
+      <span class="t">🎯 比喻：只會寫工單的主管 ＋ 照單辦事的助理</span>
+      <p><strong>AI 是主管</strong>：很會判斷、很會寫，但不親自動手。<br><strong>App 是助理</strong>：拿到工單就去辦，辦完把結果交回來。</p>
+    </div>
+    <p>你在使用聊天 AI 時，畫面上偶爾會出現「正在搜尋網路⋯⋯」之類的字，那就是助理正在照工單辦事。</p>
+  </section>
+  <section>
+    <h2><span class="num">04</span>懂了「開工單」，你就懂了三件重要的事</h2>
+    <h3>① AI 從來沒有親手碰過你的東西</h3>
+    <p>每一個動作，都是 App 照著工單去做的。所以，<strong>真正能保護你的，是「你給 App 什麼權限」，而不是「你叮嚀 AI 什麼」。</strong></p>
+    <p>就算你跟 AI 說「絕對不要刪除我的檔案」，也不等於安全，因為：</p>
+    <ul>
+      <li>AI 是用「猜」的，99% 會聽話，不代表 100%</li>
+      <li>它可能誤會你的意思，例如「幫我清理一下」到底算不算刪除？</li>
+      <li>更危險的是 <span class="term" tabindex="0">提示注入<span class="tip"><b>提示注入（Prompt injection）</b><br>有心人把指令藏在網頁、文件或信件裡，AI 讀到後可能誤以為是你的命令，照著去做。</span></span>：壞人可能把「刪掉所有檔案」偷偷藏在一個網頁裡，AI 讀到之後被騙</li>
+    </ul>
+    <p>保護自己，可以用公司管理新進員工的思維來想，<strong>越下面越可靠</strong>：</p>
+    <table class="tbl">
+      <thead><tr><th>防線</th><th>做法</th><th>就像⋯⋯</th></tr></thead>
+      <tbody>
+        <tr><td><span class="lvl">1</span>口頭叮嚀</td><td>跟 AI 說「不要刪除」</td><td>口頭交代新人</td></tr>
+        <tr><td><span class="lvl">2</span>不給工具</td><td>根本不給 AI「刪除」這個功能</td><td>不給他那把鑰匙</td></tr>
+        <tr class="hl"><td><span class="lvl">3</span>限制權限</td><td>只允許 AI「讀取」，不能修改</td><td>鑰匙本身就打不開那扇門</td></tr>
+        <tr class="hl"><td><span class="lvl">4</span>人工把關</td><td>重要動作要你按「允許」，並保留紀錄、做好備份</td><td>主管簽核＋監視器＋保險</td></tr>
+      </tbody>
+    </table>
+    <div class="note life">
+      <span class="t">💡 實際用起來是這樣</span>
+      <p>當 AI App 跳出視窗問你「是否允許使用這個工具？」，那就是第 4 道防線在保護你。<strong>看清楚它要做什麼再按允許</strong>，不要習慣性一直按「同意」。</p>
+    </div>
+    <h3>② 工具的「說明書」寫得好，AI 才會用對</h3>
+    <p>每個工具都附有一段說明，例如「查天氣：輸入城市名稱，回傳今日天氣」。AI 完全是讀這段說明，來決定什麼時候用、怎麼用。說明寫得不清楚，AI 就會用錯或不用。</p>
+    <h3>③ 工具不是越多越好</h3>
+    <p>還記得辦公桌嗎？每個工具的說明書都要擺在桌上。接了 50 個工具，桌子還沒開始做事就先被塞滿了。<strong>這個問題，正是後面幾課 MCP 和 Skills 要解決的。</strong></p>
+  </section>
+  <section>
+    <div class="summary">
+      <span class="t">一句話記住這一課</span>
+      <p>AI 只會寫字，它是靠「開工單、讓 App 去辦」來做事的；<br>所以真正的安全，取決於你給 App 什麼權限。</p>
+    </div>
+  </section>

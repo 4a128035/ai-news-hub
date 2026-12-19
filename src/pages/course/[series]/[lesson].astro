@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import { courses } from '../../../data/courses'
+import { lessons, lessonsOf, lessonUrl } from '../../../lib/lessons'
+import { url } from '../../../lib/url'
+import '../../../styles/lesson.css'
+
+export function getStaticPaths() {
+  return lessons.map(l => ({ params: { series: l.series, lesson: l.slug }, props: { l } }))
+}
+const { l } = Astro.props
+const course = courses.find(c => c.id === l.series)!
+const all = lessonsOf(l.series)
+const prev = all.filter(x => x.lesson < l.lesson).at(-1)
+const next = all.find(x => x.lesson > l.lesson)
+const upcoming = next ? undefined : course.upcoming.find(u => u.lesson > l.lesson)
+// 「…」 in the title get the gradient highlight, like the original design.
+const titleParts = l.title.split(/(「[^」]*」)/).filter(Boolean)
+---
+
+<BaseLayout title={`第 ${l.lesson} 課｜${l.title}`} description={l.summary}>
+  <article class="lesson mx-auto max-w-[46rem] px-5 pb-16 pt-6">
+    <nav aria-label="麵包屑" class="text-sm font-bold text-ink-2">
+      <a href={url('course/')}>課程</a> ／ <a href={url(`course/${course.id}/`)}>{course.title}</a> ／ 第 {l.lesson} 課
+    </nav>
+
+    <div class="hero">
+      <div class="hero-cover">
+        <span class="badge">{course.title} · LESSON {String(l.lesson).padStart(2, '0')}</span>
+        <h1>{titleParts.map(p => p.startsWith('「') ? <span class="hl">{p}</span> : p)}</h1>
+        <p class="sub">{l.summary}</p>
+      </div>
+      <div class="hero-meta">
+        <span>約 {l.minutes} 分鐘</span>
+        <span>適合：{l.audience}</span>
+        <span class="progress" role="img" aria-label={`系列進度 ${l.lesson} / ${course.total}`}>系列進度 {Array.from({ length: course.total }, (_, i) => <i class:list={{ on: i < l.lesson }}></i>)}</span>
+      </div>
+    </div>
+
+    <div class="lesson-learn">
+      <h2>讀完這一課，你會知道</h2>
+      <ul>{l.learn.map(x => <li>{x}</li>)}</ul>
+    </div>
+
+    <Fragment set:html={l.body} />
+
+    <nav class="pager" aria-label="課程導覽">
+      {prev ? <a href={lessonUrl(prev)}><small>← 上一課</small><b>第 {prev.lesson} 課：{prev.title}</b></a> : <span class="off"><small>上一課</small><b>這是第一課</b></span>}
+      {next
+        ? <a class="next" href={lessonUrl(next)}><small>下一課 →</small><b>第 {next.lesson} 課：{next.title}</b></a>
+        : <span class="next off"><small>下一課</small><b>{upcoming ? `第 ${upcoming.lesson} 課：${upcoming.title}（即將推出）` : '已經是最後一課'}</b></span>}
+    </nav>
+  </article>
+
+  <script>
+    import '../../../scripts/lesson-terms'
+  </script>
+</BaseLayout>

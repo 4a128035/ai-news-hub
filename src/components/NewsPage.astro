@@ -53,6 +53,13 @@ const showTopic = !topic
     </header>
   )}
 
+  {!topic && (
+    <a href={url('course/')} class="mt-4 flex items-center gap-3 rounded-[var(--radius-card)] border border-line bg-surface px-4 py-3 shadow-[var(--shadow-soft)] transition hover:border-brand">
+      <span aria-hidden="true" class="text-2xl text-brand"><Icon name="course" /></span>
+      <span class="min-w-0 text-[15px] leading-[1.6]"><strong class="font-extrabold">新手入門課</strong>：新聞看不懂？用白話和比喻，從「AI 代理」開始學。<span class="whitespace-nowrap font-bold text-brand"> 看課程 →</span></span>
+    </a>
+  )}
+
   {list.length === 0 && (
     <p class="mt-6 rounded-[var(--radius-card)] bg-surface-2 p-5 text-ink-2">這個主題近 {keepDays} 天沒有新聞，每天晚上會整理新的新聞上架。</p>
   )}

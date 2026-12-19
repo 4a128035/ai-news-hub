@@ -1,0 +1,148 @@
+<!--meta
+{
+  "series": "ai-agent",
+  "seriesTitle": "AI 代理入門",
+  "lesson": 2,
+  "title": "AI 代理是怎麼「自己做事」的？",
+  "summary": "用白話和比喻，帶你搞懂 AI 代理的運作迴圈、規劃與記憶，以及交辦 AI 代理的訣竅。",
+  "minutes": 10,
+  "audience": "完全沒有技術背景的人",
+  "learn": [
+    "聊天 AI 和「AI 代理」到底差在哪裡",
+    "AI 代理是怎麼一步一步把事情做完的",
+    "什麼事適合交給 AI 代理，什麼事用固定流程就好",
+    "AI 是怎麼「記住」事情的，又為什麼會忘記",
+    "交辦事情給 AI 代理的訣竅"
+  ]
+}
+-->
+
+<div class="note key">
+    <span class="t">📌 先複習第 1 課</span>
+    <p>AI 只會寫字。它做事的方法是「開工單」：寫下要用哪個工具，由 App 去辦，再把結果放回 AI 的辦公桌上。<a href="lesson-01.html">還沒看第 1 課？點這裡</a></p>
+  </div>
+  <section>
+    <h2><span class="num">01</span>聊天 AI vs AI 代理</h2>
+    <p>第 1 課的 AI 只開了<strong>一張</strong>工單：查完天氣就回答你。但如果事情比較複雜呢？這時候就需要 <span class="term" tabindex="0">AI 代理<span class="tip"><b>AI 代理（AI Agent）</b><br>能接下一個目標，自己決定步驟、使用工具、反覆嘗試，直到把事情做完的 AI。</span></span> 出場了。</p>
+    <table class="tbl">
+      <thead><tr><th></th><th>聊天 AI</th><th>AI 代理</th></tr></thead>
+      <tbody>
+        <tr><td><b>怎麼運作</b></td><td>你問一句，它答一句</td><td>你給一個目標，它<strong>自己一步步做完</strong></td></tr>
+        <tr><td><b>工具</b></td><td>不用，或只用一次</td><td>連續用很多次，看結果決定下一步</td></tr>
+        <tr><td><b>就像⋯⋯</b></td><td>服務台的諮詢人員</td><td>交代任務後，會自己跑完的同事</td></tr>
+      </tbody>
+    </table>
+    <div class="summary">
+      <span class="t">一個公式記住 AI 代理</span>
+      <p>AI 代理 ＝ AI 模型 ＋ 工具 ＋ 迴圈</p>
+    </div>
+    <p>前兩個在第 1 課已經認識了。這一課的主角，就是<strong>迴圈</strong>。</p>
+  </section>
+  <section>
+    <h2><span class="num">02</span>代理迴圈：想 → 做 → 看，一直轉到完成</h2>
+    <p>AI 代理做事，靠的是一個不斷重複的循環：</p>
+    <div class="loop" role="img" aria-label="代理迴圈：想、做、看，重複直到完成">
+      <div class="loop-row">
+        <div class="node"><span class="ico">🤔</span><b>想</b><small>現在該做什麼？</small></div>
+        <span class="arr" aria-hidden="true">→</span>
+        <div class="node"><span class="ico">🛠️</span><b>做</b><small>開工單、用工具</small></div>
+        <span class="arr" aria-hidden="true">→</span>
+        <div class="node"><span class="ico">👀</span><b>看</b><small>結果是什麼？</small></div>
+      </div>
+      <div class="loop-back"><span>↺ 還沒完成？回到「想」，再轉一圈</span><span class="done">✅ 完成了 → 回報給你</span></div>
+    </div>
+    <h3>實際走一遍：「幫我查查看，電腦的硬碟為什麼快滿了」</h3>
+    <table class="tbl">
+      <thead><tr><th>圈數</th><th>🤔 想</th><th>🛠️ 做</th><th>👀 看到的結果</th></tr></thead>
+      <tbody>
+        <tr><td><span class="lvl">1</span></td><td>先看還剩多少空間</td><td>查詢硬碟容量</td><td>只剩 3 GB</td></tr>
+        <tr><td><span class="lvl">2</span></td><td>找出哪個資料夾最大</td><td>列出資料夾大小</td><td>「下載」資料夾占了 80 GB</td></tr>
+        <tr><td><span class="lvl">3</span></td><td>看看「下載」裡有什麼</td><td>列出大型檔案</td><td>一堆用過的舊安裝檔</td></tr>
+        <tr><td><span class="lvl">4</span></td><td>再檢查暫存檔</td><td>查詢暫存資料夾</td><td>占了 15 GB</td></tr>
+        <tr class="hl"><td><span class="lvl">5</span></td><td>資訊夠了</td><td>（不用工具了）</td><td>→ 回報原因，附上建議清理清單</td></tr>
+      </tbody>
+    </table>
+    <div class="note key">
+      <span class="t">🔑 最關鍵的一點</span>
+      <p>第 2 圈要查什麼，是<strong>看了第 1 圈的結果才決定的</strong>。沒有人事先把步驟寫好，這就是 AI 代理和傳統自動化程式最大的不同。</p>
+    </div>
+    <div class="note life">
+      <span class="t">💡 你其實已經看過它在轉圈</span>
+      <p>請 AI 幫你查資料時，如果畫面上出現「搜尋了網路 2 次」，而且第二次的關鍵字跟第一次不一樣，那就是它看了第一次的結果不滿意，<strong>自己換個方式再查一次</strong>。這就是迴圈在運作。</p>
+    </div>
+  </section>
+  <section>
+    <h2><span class="num">03</span>什麼都要交給 AI 代理嗎？不一定</h2>
+    <p>有些事情，用 <span class="term" tabindex="0">固定流程<span class="tip"><b>固定流程（Workflow）</b><br>事先把步驟定好、每次都照順序執行的自動化，例如「每月 1 號自動寄出報表」。</span></span> 反而更好。</p>
+    <table class="tbl">
+      <thead><tr><th></th><th>固定流程</th><th>AI 代理</th></tr></thead>
+      <tbody>
+        <tr><td><b>步驟</b></td><td>人事先定好：A → B → C</td><td>AI 看情況自己決定</td></tr>
+        <tr><td><b>優點</b></td><td>穩定、便宜、結果好預測</td><td>有彈性，能處理沒遇過的狀況</td></tr>
+        <tr><td><b>缺點</b></td><td>遇到例外就卡住</td><td>比較貴、比較慢，可能走錯路</td></tr>
+        <tr><td><b>例子</b></td><td>每月 1 號把帳單整理成表格</td><td>「幫我規劃一趟三天兩夜的花蓮旅行」</td></tr>
+      </tbody>
+    </table>
+    <div class="note analogy">
+      <span class="t">🎯 判斷口訣</span>
+      <p><strong>能畫成流程圖的 → 固定流程；需要「看狀況判斷」的 → AI 代理。</strong><br>簡單的方法能解決，就不用動用複雜的。</p>
+    </div>
+    <h3>最常見的其實是「混合式」</h3>
+    <p>真實世界裡，很多事是<strong>固定的骨架，加上局部交給 AI</strong>。例如每月整理帳單：統計金額是固定流程，最後「寫一段這個月花費變化的說明」就交給 AI。遇到例外狀況（例如某筆帳對不上），再停下來交給人或 AI 判斷。</p>
+  </section>
+  <section>
+    <h2><span class="num">04</span>規劃：先列待辦清單，再開始做</h2>
+    <p>遇到大任務，好的 AI 代理會先把它<strong>拆成待辦清單</strong>，再一項一項完成。</p>
+    <div class="note analogy">
+      <span class="t">🎯 比喻：搬家</span>
+      <p>沒人會在搬家當天才想「接下來要幹嘛」。先列好「打包 → 叫車 → 斷水電 → 搬運 → 拆箱」，才不會漏東漏西，也比較不會做到一半忘了原本的目的。</p>
+    </div>
+    <p>有些 AI App 會把這份清單顯示在畫面上，讓你隨時看到它做到哪一步。如果你看到清單裡有一步怪怪的，<strong>可以馬上叫它停下來修正</strong>。</p>
+  </section>
+  <section>
+    <h2><span class="num">05</span>記憶：AI 怎麼記得事情，又為什麼會忘記</h2>
+    <p>還記得第 1 課的「辦公桌」嗎？AI 的記憶分成兩種：</p>
+    <div class="grid">
+      <div class="mini"><span class="ico">🗂️</span><span class="k">短期記憶</span><span class="v">＝ 辦公桌上的東西</span><p>只在這次對話有效。桌子滿了會被整理，對話結束就清空。</p></div>
+      <div class="mini"><span class="ico">🗄️</span><span class="k">長期記憶</span><span class="v">＝ 抽屜裡的檔案</span><p>存在對話之外，下次還找得到。但要用的時候，AI 得主動去翻。</p></div>
+    </div>
+    <p>對話太長、桌子快滿時，App 會把前面的內容 <span class="term" tabindex="0">摘要壓縮<span class="tip"><b>摘要壓縮</b><br>把前面很長的對話濃縮成一小段重點，騰出桌面空間。缺點是細節可能因此不見。</span></span>，騰出空間。所以聊得很久之後，AI 有時會漏掉你早先講過的細節。</p>
+    <div class="note life">
+      <span class="t">💡 實用建議</span>
+      <p>很多 AI App 都有「記憶」或「專案」功能，那就是長期記憶。<strong>想讓 AI 一直記得的事（你的偏好、固定的背景資料），就放在那裡</strong>，不要只在某次對話中提一次。</p>
+    </div>
+  </section>
+  <section>
+    <h2><span class="num">06</span>分身術：子代理</h2>
+    <p>任務很大的時候，AI 代理可以派出 <span class="term" tabindex="0">子代理<span class="tip"><b>子代理（Subagent）</b><br>主要的 AI 代理派出去處理一部分工作的「助手」，用自己的辦公桌做事，做完只交回結論。</span></span> 分頭處理。每個子代理都用<strong>自己的辦公桌</strong>，做完只交回一份結論。</p>
+    <div class="note analogy">
+      <span class="t">🎯 比喻：主管派三個人分頭查資料</span>
+      <p>主管不需要看每個人查資料的過程，只要看最後三份摘要。這樣主管的桌子就不會被一堆草稿塞滿，可以專心做決定。</p>
+    </div>
+  </section>
+  <section>
+    <h2><span class="num">07</span>AI 代理的弱點，與交辦的訣竅</h2>
+    <p>AI 代理很強，但它也有弱點。知道了，才會用：</p>
+    <div class="grid">
+      <div class="mini"><span class="ico">🧱</span><span class="k">錯誤會累積</span><p>前面一步走錯，後面全部跟著歪。</p></div>
+      <div class="mini"><span class="ico">🌀</span><span class="k">可能鬼打牆</span><p>一直重複同樣的嘗試，卻沒有進展。</p></div>
+      <div class="mini"><span class="ico">💸</span><span class="k">轉越多圈越貴</span><p>每轉一圈，都要重新讀一次整張辦公桌。</p></div>
+      <div class="mini"><span class="ico">😎</span><span class="k">很有自信地做錯</span><p>結果看起來很像一回事，但不一定正確。</p></div>
+    </div>
+    <h3>交辦 AI 代理，就像交辦一位新同事</h3>
+    <p>講清楚<strong>目標、範圍、完成標準</strong>，結果會差很多。比較看看：</p>
+    <div class="compare">
+      <div class="cmp bad"><span class="tag">❌ 模糊的交辦</span><div class="bubble me">幫我找旅館</div><p>要找哪裡？幾號？預算多少？AI 只能用猜的。</p></div>
+      <div class="cmp good"><span class="tag">✅ 清楚的交辦</span><div class="bubble me">幫我找 1/10～1/12 台南火車站附近、一晚 3000 元以內、評價 8.5 分以上的旅館，列 3 間做比較表。先不要訂房。</div><p>有目標、有範圍、有完成標準，<strong>還說清楚哪一步要留給你決定</strong>。</p></div>
+    </div>
+    <div class="note warn">
+      <span class="t">⚠️ 記得驗證</span>
+      <p>AI 代理交回來的結果，<strong>重要的事一定要自己再確認一次</strong>，例如價格、日期、數字。付款、寄信、刪除這類動作，留給自己按下最後的確認鍵。</p>
+    </div>
+  </section>
+  <section>
+    <div class="summary">
+      <span class="t">一句話記住這一課</span>
+      <p>AI 代理就是會「想 → 做 → 看」一直轉圈的 AI；<br>交辦得越清楚，它就做得越好。</p>
+    </div>
+  </section>

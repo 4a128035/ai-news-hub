@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import PageHero from '../../../components/PageHero.astro'
+import { courses } from '../../../data/courses'
+import { lessonsOf, lessonUrl } from '../../../lib/lessons'
+import { url } from '../../../lib/url'
+
+export function getStaticPaths() {
+  return courses.map(course => ({ params: { series: course.id }, props: { course } }))
+}
+const { course } = Astro.props
+const published = lessonsOf(course.id)
+const pending = course.upcoming.filter(u => !published.some(l => l.lesson === u.lesson))
+---
+
+<BaseLayout title={course.title} description={course.description}>
+  <PageHero icon="course" title={course.title} lead={course.description}>
+    <p class="mt-3 text-sm font-bold text-ink-2">
+      <a href={url('course/')} class="underline underline-offset-4 hover:text-ink">課程</a>・已發布 {published.length} / {course.total} 課・適合：{course.audience}
+    </p>
+  </PageHero>
+
+  <div class="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
+    <ol class="space-y-3">
+      {published.map(l => (
+        <li>
+          <a href={lessonUrl(l)} class="flex gap-4 rounded-[var(--radius-card)] border border-line bg-surface p-4 shadow-[var(--shadow-soft)] transition hover:border-brand">
+            <span aria-hidden="true" class="grid h-12 w-12 flex-none place-items-center rounded-xl bg-brand-soft text-xl font-extrabold text-brand">{l.lesson}</span>
+            <span class="min-w-0">
+              <span class="block text-lg font-extrabold leading-snug">{l.title}</span>
+              <span class="mt-1 block text-[15px] leading-[1.7] text-ink-2">{l.summary}</span>
+              <span class="mt-1 block text-sm font-bold text-ink-2">約 {l.minutes} 分鐘</span>
+            </span>
+          </a>
+        </li>
+      ))}
+      {pending.map(u => (
+        <li class="flex gap-4 rounded-[var(--radius-card)] border border-dashed border-line p-4 opacity-70">
+          <span aria-hidden="true" class="grid h-12 w-12 flex-none place-items-center rounded-xl bg-surface-2 text-xl font-extrabold text-ink-2">{u.lesson}</span>
+          <span class="min-w-0">
+            <span class="block text-lg font-extrabold leading-snug">{u.title}</span>
+            <span class="mt-1 block text-sm font-bold text-ink-2">即將推出</span>
+          </span>
+        </li>
+      ))}
+    </ol>
+  </div>
+</BaseLayout>
