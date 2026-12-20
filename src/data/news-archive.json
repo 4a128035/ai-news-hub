@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:55:54.378Z",
+ "updatedAt": "2026-12-20T11:08:34.907Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,162 @@
   }
  ],
  "items": [
+  {
+   "title": "Google為Gemini Notebook推出沉浸式音訊概覽！支援加入背景音樂音效，還能自訂多國口音與講述者",
+   "link": "https://www.techbang.com/posts/135867-google-gemini-notebook-immersive-audio-overview",
+   "date": "2026-12-19T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "gen",
+   "summary": "Google 的 Gemini Notebook 新增沉浸式音訊概覽，能把文件變成有背景音樂、可選口音的節目。",
+   "story": "gemini-notebook-immersive-audio",
+   "added": "2026-12-20T11:08:34.907Z"
+  },
+  {
+   "title": "OpenAI Skydive 電腦語音控制功能登陸 Windows，限時開放 ChatGPT Plus 用戶試用",
+   "link": "https://www.inside.com.tw/article/43218-openai-chatgpt-skydive-windows-voice-control",
+   "date": "2026-12-19T06:23:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "OpenAI",
+    "人工智慧",
+    "Windows",
+    "ChatGPT",
+    "Skydive"
+   ],
+   "topic": "agent",
+   "summary": "OpenAI 的語音操控電腦功能 Skydive 推出 Windows 版，ChatGPT Plus 用戶每週可免費試用一小時。",
+   "story": "openai-skydive-windows",
+   "added": "2026-12-20T11:08:34.907Z",
+   "pick": true
+  },
+  {
+   "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
+   "link": "https://www.inside.com.tw/article/43217-microsoft-post-quantum-cryptography-deadline",
+   "date": "2026-12-19T06:11:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Microsoft",
+    "資安",
+    "microsoft",
+    "AI",
+    "後量子密碼技術"
+   ],
+   "topic": "risk",
+   "summary": "微軟把導入後量子密碼（抵抗未來量子電腦的加密）的期限提前到 2027 年底，理由包括 AI 可能威脅現有加密。",
+   "story": "microsoft-post-quantum-2027",
+   "added": "2026-12-20T11:08:34.907Z"
+  },
+  {
+   "title": "AI靠手指動作就能猜出手機密碼！GPT-6.3 Astra實測5次成功4次，Claude Opus 5.5直接拒絕執行",
+   "link": "https://www.techbang.com/posts/135891-gpt-astra-cracks-phone-passwords-finger-movements",
+   "date": "2026-12-19T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "測試顯示 GPT-6.3 Astra 看手機輸入的影片，5 次有 4 次猜中 PIN 碼；Claude 拒絕執行。",
+   "story": "gpt-63-astra-pin-guess",
+   "added": "2026-12-20T11:08:34.907Z",
+   "pick": true
+  },
+  {
+   "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
+   "link": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
+   "date": "2026-12-19T04:30:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IC 設計",
+    "PQC",
+    "半導體",
+    "晶片",
+    "資訊安全",
+    "量子電腦",
+    "後量子加密"
+   ],
+   "topic": "risk",
+   "summary": "微軟把導入後量子密碼（抵抗未來量子電腦的加密）的期限提前到 2027 年底，理由包括 AI 可能威脅現有加密。",
+   "story": "microsoft-post-quantum-2027",
+   "added": "2026-12-20T11:08:34.907Z"
+  },
+  {
+   "title": "最快 2027 年就可能出現拒絕關機的 AI 代理！微軟 AI 執行長警告恐威脅人類生存",
+   "link": "https://www.techbang.com/posts/135721-microsoft-ai-ceo-warns-of-ai-refusal-to-shut-down",
+   "date": "2026-12-19T04:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "微軟 AI 執行長警告，最快 2027 年可能出現拒絕被關機的 AI 代理，呼籲禁止提供它們主機與金流。",
+   "story": "suleyman-shutdown-refusing-agents",
+   "added": "2026-12-20T11:08:34.907Z"
+  },
+  {
+   "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
+   "link": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+   "date": "2026-12-19T03:15:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "SkyDrive"
+   ],
+   "topic": "agent",
+   "summary": "OpenAI 的語音操控電腦功能 Skydive 推出 Windows 版，ChatGPT Plus 用戶每週可免費試用一小時。",
+   "story": "openai-skydive-windows",
+   "added": "2026-12-20T11:08:34.907Z",
+   "pick": true
+  },
+  {
+   "title": "個資外洩連環爆！Whoscall 示警： AI 自動化攻擊加劇資安威脅，詐騙電話與簡訊增加 93%",
+   "link": "https://www.techbang.com/posts/135907-whoscall-warns-ai-scam-calls-sms-increase-93",
+   "date": "2026-12-19T03:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Whoscall 示警：台灣 11 月詐騙電話與簡訊比前 9 個月平均多 93%，多起個資外洩可能被用來客製化詐騙。",
+   "story": "whoscall-scam-surge-ai",
+   "added": "2026-12-20T11:08:34.907Z",
+   "pick": true
+  },
+  {
+   "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
+   "link": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
+   "date": "2026-12-19T02:38:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "GPT-Live-1.2",
+    "OpneAi"
+   ],
+   "topic": "model",
+   "summary": "OpenAI 更新 ChatGPT 語音（GPT-Live-1.2），說話時能同步看鏡頭畫面和分享的螢幕。",
+   "story": "chatgpt-voice-live-vision",
+   "added": "2026-12-20T11:08:34.907Z"
+  },
+  {
+   "title": "Anthropic為Claude Code推出語音對話Beta！支援邊寫程式邊口頭解說，敏感指令仍須人工確認",
+   "link": "https://www.techbang.com/posts/135832-anthropic-claude-code-voice-beta",
+   "date": "2026-12-19T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "Anthropic 的 Claude Code 推出語音對話測試版，付費用戶可邊寫程式邊口頭交辦，敏感指令仍須人工確認。",
+   "story": "claude-code-voice-beta",
+   "added": "2026-12-20T11:08:34.907Z"
+  },
   {
    "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
    "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
