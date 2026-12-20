@@ -138,3 +138,11 @@
   .lesson .hero-meta { padding: .8rem 1.25rem; }
   .lesson .pager { grid-template-columns: 1fr; }
 }
+
+/* numbered checklist (.points) and inline code */
+.lesson .points { display: grid; gap: .7rem; margin: 1rem 0; }
+.lesson .point { display: flex; gap: .85rem; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem; box-shadow: var(--shadow); }
+.lesson .point .n { flex: none; width: 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 99px; font-weight: 800; font-size: .85rem; background: var(--brand-soft); color: var(--brand); }
+.lesson .point b { display: block; }
+.lesson .point p { margin: .25rem 0 0; font-size: .93rem; }
+.lesson code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; padding: .1rem .4rem; border-radius: .35rem; background: var(--surface-2); border: 1px solid var(--line); word-break: break-all; }

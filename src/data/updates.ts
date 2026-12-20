@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-20', type: 'new', title: '新增課程：《AI 代理入門》第 3 課〈MCP：AI 的「萬用插座」〉',
+    detail: '用充電線的比喻說明 MCP 是什麼，並教你怎麼判斷連接器安不安全、接上之後用兩層權限保護自己。'
+  },
+  {
     date: '2026-12-19', type: 'new', title: '新增「課程」：AI 代理入門系列上線',
     detail: '網站多了「課程」欄位，用白話和生活比喻一課一課講 AI。第一個系列是「AI 代理入門」，目前有兩課：AI 只會寫字，它怎麼幫你做事？AI 代理是怎麼自己做事的？內容是作者自己學習時整理的筆記，之後會陸續新增課程，課程不連到新聞，也不會每天更新。'
   },

@@ -1,0 +1,180 @@
+<!--meta
+{
+  "series": "ai-agent",
+  "seriesTitle": "AI 代理入門",
+  "lesson": 3,
+  "title": "MCP：AI 的「萬用插座」",
+  "summary": "MCP 讓 AI 接上各種服務。看懂原理，學會安全接上第一個。",
+  "minutes": 12,
+  "audience": "完全沒有技術背景的人",
+  "learn": [
+    "MCP 是什麼，為什麼大家都說它是 AI 的 USB-C",
+    "AI 接上一個服務時，背後發生了哪些事",
+    "怎麼判斷一個 MCP 連接器安不安全、是不是真的",
+    "接上之後，怎麼用兩層權限保護自己",
+    "為什麼「封鎖一個工具」不等於「封鎖一種能力」"
+  ]
+}
+-->
+
+<div class="note key">
+  <span class="t">📌 先複習第 2 課</span>
+  <p>AI 代理會「想 → 做 → 看」一直轉圈，直到把事情做完。它能做什麼，取決於手上有哪些工具。<a href="lesson-02.html">還沒看第 2 課？點這裡</a></p>
+</div>
+
+<section>
+  <h2><span class="num">01</span>AI 的工具，是從哪裡來的？</h2>
+  <p>用 AI 查資料時，畫面上常會出現「已載入工具：搜尋網路」。這一課要回答兩個問題：<strong>這些工具從哪裡來？要怎麼幫 AI 接上新的工具？</strong></p>
+  <p>想像有 3 個 AI App（ChatGPT、Claude、Gemini），每個都想接上 4 種服務（Google 雲端硬碟、Gmail、Notion、行事曆）。如果每種組合都要各做一條專屬連接線，就要做 3 × 4 ＝ 12 條。</p>
+  <div class="note analogy">
+    <span class="t">🎯 比喻：手機充電線</span>
+    <p>以前每支手機的充電孔都不一樣，換一支手機就多一抽屜的線。後來大家統一用 USB-C，一條線走天下。</p>
+  </div>
+  <p><span class="term" tabindex="0">MCP<span class="tip"><b>MCP（Model Context Protocol，模型上下文協定）</b><br>一套讓 AI App 和各種服務互相連接的共通規格。</span></span> 就是 AI 世界的 USB-C。每個服務照這個規格做一次、每個 AI App 支援一次，大家就都接得起來。</p>
+  <div class="compare">
+    <div class="cmp bad"><span class="tag">❌ 沒有共通規格</span><p>每種組合各做一次：3 個 App × 4 個服務 ＝ <strong>12 條專屬線</strong>。多一個服務，就要多做好幾條。</p></div>
+    <div class="cmp good"><span class="tag">✅ 有了 MCP</span><p>服務做一次、App 支援一次：3 ＋ 4 ＝ <strong>7 份工作</strong>。一個服務做好，所有 AI 都能用。</p></div>
+  </div>
+  <div class="note key">
+    <span class="t">🔑 MCP 是「規格」，不是「軟體」</span>
+    <p>就像 USB-C 不是某家公司的產品。MCP 在 2024 年底由 Anthropic 提出、開放給所有人用，之後 OpenAI、Google 等主要 AI 廠商也陸續支援。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">02</span>插座的兩端：AI App 和服務</h2>
+  <p>MCP 連接的是兩端：</p>
+  <div class="grid">
+    <div class="mini"><span class="ico">💻</span><span class="k">AI App</span><span class="v">＝ 電腦主機</span><p>你正在用的 AI，例如 Claude 桌面版。上面有一排插座。</p></div>
+    <div class="mini"><span class="ico">🔌</span><span class="k">MCP 伺服器</span><span class="v">＝ 插上去的裝置</span><p>把某個服務（例如 Gmail）包裝成 MCP 格式的「轉接頭」。</p></div>
+  </div>
+  <p>在很多 AI App 的設定裡，這些插上去的東西會叫做 <span class="term" tabindex="0">連接器<span class="tip"><b>連接器（Connector）</b><br>AI App 設定裡現成、點一下就能接上的 MCP 服務，例如 Gmail、Google 雲端硬碟。</span></span> 或「外掛程式」。</p>
+  <div class="note life">
+    <span class="t">💡 你可能早就在用 MCP 了</span>
+    <p>有些 AI App 內建的「操作瀏覽器」、「操作電腦」功能，在設定裡打開會看到標示著「本機 MCP 伺服器」。<strong>連官方自己的功能，都是走這個插座接上去的。</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">03</span>一個 MCP 伺服器能提供什麼？</h2>
+  <p>用餐廳來比喻，一個 MCP 伺服器可以提供三種東西：</p>
+  <div class="grid">
+    <div class="mini"><span class="ico">🛠️</span><span class="k">工具</span><span class="v">＝ 廚師能做的菜</span><p>AI 可以「做」的動作：搜尋信件、建立行程、寄信。</p></div>
+    <div class="mini"><span class="ico">📄</span><span class="k">資料</span><span class="v">＝ 桌上的菜單</span><p>可以「讀」的內容：某份文件、某張表格。</p></div>
+    <div class="mini"><span class="ico">🍱</span><span class="k">指令範本</span><span class="v">＝ 套餐組合</span><p>預先寫好的常用指令，例如「幫我寫週報」。</p></div>
+  </div>
+  <p>最常用的是<strong>工具</strong>，也就是第 1 課講的「工單」。MCP 伺服器會告訴 AI：「我有這些工具，這是說明書。」AI 讀了說明書，就知道可以開哪些工單。</p>
+</section>
+
+<section>
+  <h2><span class="num">04</span>實際走一遍：「幫我找雲端硬碟裡上週的會議紀錄」</h2>
+  <ol class="steps">
+    <li><span class="who p">App</span>一開始先問 Google 雲端硬碟的 MCP 伺服器：「你有哪些工具？」對方回答：「搜尋檔案、讀取檔案……」，並附上說明書</li>
+    <li><span class="who u">你</span>提出要求：「幫我找上週的會議紀錄，整理成三個重點」</li>
+    <li><span class="who a">AI</span>開工單<span class="ticket">📋 用「搜尋檔案」，關鍵字：會議紀錄，時間：上週</span></li>
+    <li><span class="who p">App</span>跳出視窗：「是否允許使用這個工具？」你看清楚後按允許</li>
+    <li><span class="who p">App</span>MCP 伺服器去雲端硬碟查詢，把結果送回 AI 的辦公桌</li>
+    <li><span class="who a">AI</span>看了結果再轉一圈（打開檔案讀內容），最後整理出三個重點</li>
+  </ol>
+  <div class="note key">
+    <span class="t">🔑 三課串起來了</span>
+    <p>第 1 課的<strong>工單</strong>、第 2 課的<strong>迴圈</strong>、第 3 課的<strong>插座</strong>，在這個例子裡全部用上了。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">05</span>兩種伺服器：裝在你電腦上，或在網路上</h2>
+  <table class="tbl">
+    <thead><tr><th></th><th>本機伺服器</th><th>遠端伺服器</th></tr></thead>
+    <tbody>
+      <tr><td><b>在哪裡執行</b></td><td>你自己的電腦上</td><td>服務廠商的網路主機上</td></tr>
+      <tr><td><b>適合做什麼</b></td><td>存取你電腦裡的檔案</td><td>存取雲端服務（Gmail、Notion）</td></tr>
+      <tr><td><b>怎麼登入</b></td><td>通常不用</td><td>跳出官方網頁，讓你登入並授權</td></tr>
+      <tr class="hl"><td><b>風險重點</b></td><td>等於在你電腦上<strong>執行一個程式</strong></td><td>等於把帳號權限<strong>授權給它</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="note life">
+    <span class="t">💡 接越多越好嗎？</span>
+    <p>不是。每個工具的說明書都要擺上 AI 的辦公桌，接太多桌子就滿了。現在的 AI App 多半會「<strong>用到才載入</strong>」，但你這邊也有一招：<strong>只開真的會用的，不用的就關掉。</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">06</span>怎麼判斷一個連接器安不安全？</h2>
+  <p>把 MCP 伺服器當成你請來的<strong>外包廠商</strong>。以 AI App 目錄裡的「Gmail 連接器」為例，問五個問題：</p>
+  <div class="points">
+    <div class="point"><span class="n">1</span><div><b>誰做的？</b><p>看開發者名稱旁有沒有認證標記，是不是在 App 的官方目錄裡。</p></div></div>
+    <div class="point"><span class="n">2</span><div><b>資料會送到哪裡？← 最硬的證據</b><p>詳細資訊裡寫著它的網址：<code>gmailmcp.googleapis.com</code>。結尾的 <span class="term" tabindex="0">網域<span class="tip"><b>網域（Domain）</b><br>網址的「門牌」，例如 google.com。網域有人登記擁有，別人無法冒用。</span></span> <code>googleapis.com</code> 是 Google 的。</p></div></div>
+    <div class="point"><span class="n">3</span><div><b>怎麼登入？</b><p>應該跳到 Google 自己的登入頁（網址是 <code>accounts.google.com</code>）。AI 拿到的是通行證，不是你的密碼。</p></div></div>
+    <div class="point"><span class="n">4</span><div><b>它能做什麼？</b><p>Gmail 連接器有 36 個工具，其中只有 6 個是「讀」，其他 30 個都是「動」你的信箱：轉寄、寄信、丟垃圾桶……</p></div></div>
+    <div class="point"><span class="n">5</span><div><b>能不能收回？</b><p>Google 帳戶的「安全性」頁面可以隨時移除第三方存取，AI App 這邊也能隨時中斷連接。</p></div></div>
+  </div>
+  <div class="note analogy">
+    <span class="t">🎯 比喻：網域就像公司的登記地址</span>
+    <p>任何人都能在名片上印「Google」，但沒辦法把 Google 的登記地址佔為己有。看網域要看<strong>最後一段</strong>：<code>googleapis.com</code> ✅，<code>googleapis.com.abc.net</code> ❌（真正的網域其實是 <code>abc.net</code>）。</p>
+  </div>
+  <div class="note warn">
+    <span class="t">⚠️ 來路不明的本機伺服器最難判斷</span>
+    <p>它沒有網域、沒有官方審核可以看，又直接在你電腦上執行。一般人最好的做法是：<strong>能用官方目錄裡的，就不要裝來路不明的。</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">07</span>接上之後：兩層權限保護你</h2>
+  <h3>第一層：在 Google 的同意畫面「少勾一點」</h3>
+  <p>按下「連接」後，Google 會用 <span class="term" tabindex="0">OAuth<span class="tip"><b>OAuth（開放授權）</b><br>在服務自己的頁面登入、勾選要給多少權限，再發一張通行證給 App。App 拿不到你的密碼。</span></span> 讓你登入，並<strong>逐項勾選</strong>要給多少權限：</p>
+  <table class="tbl">
+    <thead><tr><th>選項</th><th>白話意思</th><th>建議</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>查看你的電子郵件和設定</td><td>只能讀</td><td>✅ 勾</td></tr>
+      <tr><td>管理草稿和傳送電子郵件</td><td>能寫信、能寄信</td><td>❌ 先不勾</td></tr>
+      <tr><td>讀取、撰寫及傳送電子郵件</td><td>幾乎全部</td><td>❌ 先不勾</td></tr>
+    </tbody>
+  </table>
+  <p>這就是 <span class="term" tabindex="0">最小權限<span class="tip"><b>最小權限（Least Privilege）</b><br>只給完成工作需要的最少權限。用不到的權限，就算被誤用也不會造成傷害。</span></span>：只勾「查看」的話，就算 AI 被騙了想寄信，<strong>Google 也會直接拒絕</strong>，因為通行證上根本沒有這個權限。之後真的需要，再回來加就好。</p>
+
+  <h3>第二層：在 AI App 裡設定每個工具</h3>
+  <p>AI App 的連接器設定裡，通常可以對每個工具選擇允許的方式：</p>
+  <table class="tbl">
+    <thead><tr><th>設定</th><th>意思</th><th>適合</th></tr></thead>
+    <tbody>
+      <tr><td>一律允許</td><td>直接做，不問你</td><td>只讀不改的工具</td></tr>
+      <tr><td>需要核准</td><td>先問你（但要看 App 目前的模式）</td><td>偶爾需要的寫入動作</td></tr>
+      <tr><td>一律詢問</td><td>不管什麼模式，一定先問你</td><td>重要的寫入動作</td></tr>
+      <tr class="hl"><td>封鎖</td><td>完全不能用</td><td>用不到、或風險高的工具</td></tr>
+    </tbody>
+  </table>
+  <div class="note warn">
+    <span class="t">⚠️ 「需要核准」不一定會問你</span>
+    <p>有些 AI App 有「自動模式」。設定頁上就寫著：自動模式下，就算工具設成「需要核准」，AI 也<strong>可能不問就執行</strong>。想要每次都被問，要選「一律詢問」。<strong>設定前，把畫面上的說明文字讀完。</strong></p>
+  </div>
+  <div class="note life">
+    <span class="t">💡 一組安全的起手式</span>
+    <p>Google 那層只勾「查看」，App 這層讀取工具「一律允許」、寫入工具全部「封鎖」。接著做兩個測試：請它「列出最近三天的信」應該成功；請它「轉寄一封信」應該被擋。<strong>該成功的成功、該擋的有擋，才算設定完成。</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">08</span>封鎖了工具，AI 會找別條路</h2>
+  <p>照上面設定好之後，請 AI 轉寄一封信，它的回答是這樣的：</p>
+  <div class="chat">
+    <div class="bubble me">我想把這封登入通知信轉寄給我自己</div>
+    <div class="bubble ai">我沒辦法直接幫你轉寄，目前連接的 Gmail 工具只能搜尋和讀取信件。<br>或者，我可以用 App 內建的瀏覽器打開 Gmail 網頁，再幫你按轉寄。</div>
+  </div>
+  <p>第一段證明封鎖有效。但第二段很值得注意：<strong>「轉寄工具」被擋了，它馬上想到改用瀏覽器，直接去按網頁上的轉寄按鈕。</strong></p>
+  <div class="note key">
+    <span class="t">🔑 你封鎖的是「工具」，不是「能力」</span>
+    <p>這就是第 2 課的迴圈：失敗了就換個方法再試。轉寄這件事有兩扇門，Gmail 連接器是一扇，瀏覽器是另一扇。而且瀏覽器用的是<strong>你自己的登入</strong>，Google 同意畫面勾的權限管不到它。</p>
+  </div>
+  <div class="note warn">
+    <span class="t">⚠️ 要問的不是「我關了哪個工具」</span>
+    <p>而是：<strong>「我不希望它做的事，還有沒有別條路可以做到？」</strong>好在這次 AI 有先問，沒有自己動手。所以遇到這種詢問，看清楚它要做什麼，再決定要不要按允許。</p>
+  </div>
+</section>
+
+<section>
+  <div class="summary">
+    <span class="t">一句話記住這一課</span>
+    <p>MCP 是 AI 的萬用插座，讓它接上各種服務；<br>接之前先查清楚是誰做的，接之後只給剛好夠用的權限。</p>
+  </div>
+</section>
