@@ -1,9 +1,120 @@
 {
- "updatedAt": "2026-12-20T14:55:20.880Z",
+ "updatedAt": "2026-12-21T00:50:27.335Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "AI 新創募資失利的五種提案，問題多半出在商業邏輯而不是技術",
+   "link": "https://technews.tw/2026/12/21/ai-startup-pitches-that-are-dead-on-arrival/",
+   "date": "2026-12-21T00:45:14.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "投資",
+    "提案"
+   ]
+  },
+  {
+   "title": "憂 OpenAI 信用 傳晶片融資收緊、恐波及 CoreWeave",
+   "link": "https://finance.technews.tw/2026/12/21/openai-faces-harsher-demands-from-lenders-as-doubts-about-its-future-grow/",
+   "date": "2026-12-21T00:40:15.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "OpenAI",
+    "財經",
+    "CoreWeave",
+    "Neocloud",
+    "融資",
+    "輝達"
+   ]
+  },
+  {
+   "title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案",
+   "link": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+   "date": "2026-12-21T00:35:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "AI 監管",
+    "川普",
+    "資料中心"
+   ]
+  },
+  {
+   "title": "微軟總裁史密斯警告：AI 讓漏洞發現更快，開發者倉促釋出修補程式恐引發更多當機！",
+   "link": "https://www.techbang.com/posts/135190-microsoft-smith-ai-vulnerability-patch-risks",
+   "date": "2026-12-21T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
+   "link": "https://www.ithome.com.tw/news/181300",
+   "date": "2026-12-21T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
+   "link": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
+   "date": "2026-12-20T23:50:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Microsoft",
+    "資訊安全",
+    "AI 自動化攻擊",
+    "微軟",
+    "資安",
+    "駭客"
+   ]
+  },
+  {
+   "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
+   "link": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
+   "date": "2026-12-20T23:40:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "3D列印",
+    "AI 人工智慧",
+    "手機"
+   ]
+  },
+  {
+   "title": "人人都買得到 AI 模型，行為數據才是企業難以被複製的競爭優勢",
+   "link": "https://technews.tw/2026/12/21/enterprise-ai-behavioral-data-core-asset/",
+   "date": "2026-12-20T23:20:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "職場",
+    "AI 代理人",
+    "AI 模型",
+    "AI 決策",
+    "AI 競賽",
+    "企業 AI",
+    "商業策略"
+   ]
+  },
+  {
+   "title": "Meta 從 2027 年 1 月起為員工設每月 AI Token 預算，依五類職能分配額度",
+   "link": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
+   "date": "2026-12-20T23:10:49.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Meta",
+    "公司治理",
+    "AI 代理",
+    "Token"
+   ]
+  },
   {
    "title": "告別如廁尷尬？GPT‑6.3 Astra 出奇招挑戰廁所難題",
    "link": "https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/",
