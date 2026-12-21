@@ -3,328 +3,7 @@
  "failed": [
   "電腦王阿達"
  ],
- "items": [
-  {
-   "title": "AI 新創募資失利的五種提案，問題多半出在商業邏輯而不是技術",
-   "link": "https://technews.tw/2026/12/21/ai-startup-pitches-that-are-dead-on-arrival/",
-   "date": "2026-12-21T00:45:14.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "新創",
-    "投資",
-    "提案"
-   ]
-  },
-  {
-   "title": "憂 OpenAI 信用 傳晶片融資收緊、恐波及 CoreWeave",
-   "link": "https://finance.technews.tw/2026/12/21/openai-faces-harsher-demands-from-lenders-as-doubts-about-its-future-grow/",
-   "date": "2026-12-21T00:40:15.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "OpenAI",
-    "財經",
-    "CoreWeave",
-    "Neocloud",
-    "融資",
-    "輝達"
-   ]
-  },
-  {
-   "title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案",
-   "link": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
-   "date": "2026-12-21T00:35:23.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際觀察",
-    "AI 監管",
-    "川普",
-    "資料中心"
-   ]
-  },
-  {
-   "title": "微軟總裁史密斯警告：AI 讓漏洞發現更快，開發者倉促釋出修補程式恐引發更多當機！",
-   "link": "https://www.techbang.com/posts/135190-microsoft-smith-ai-vulnerability-patch-risks",
-   "date": "2026-12-21T00:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
-   "link": "https://www.ithome.com.tw/news/181300",
-   "date": "2026-12-21T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
-   "link": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
-   "date": "2026-12-20T23:50:52.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Microsoft",
-    "資訊安全",
-    "AI 自動化攻擊",
-    "微軟",
-    "資安",
-    "駭客"
-   ]
-  },
-  {
-   "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
-   "link": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
-   "date": "2026-12-20T23:40:43.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "3D列印",
-    "AI 人工智慧",
-    "手機"
-   ]
-  },
-  {
-   "title": "人人都買得到 AI 模型，行為數據才是企業難以被複製的競爭優勢",
-   "link": "https://technews.tw/2026/12/21/enterprise-ai-behavioral-data-core-asset/",
-   "date": "2026-12-20T23:20:37.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "職場",
-    "AI 代理人",
-    "AI 模型",
-    "AI 決策",
-    "AI 競賽",
-    "企業 AI",
-    "商業策略"
-   ]
-  },
-  {
-   "title": "Meta 從 2027 年 1 月起為員工設每月 AI Token 預算，依五類職能分配額度",
-   "link": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
-   "date": "2026-12-20T23:10:49.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Meta",
-    "公司治理",
-    "AI 代理",
-    "Token"
-   ]
-  },
-  {
-   "title": "告別如廁尷尬？GPT‑6.3 Astra 出奇招挑戰廁所難題",
-   "link": "https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/",
-   "date": "2026-12-20T10:04:05.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "OpenAI",
-    "網路趣聞",
-    "波賽頓之吻",
-    "流體"
-   ]
-  },
-  {
-   "title": "AI 趨勢不可逆，施崇棠揭華碩兩大因應策略",
-   "link": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/",
-   "date": "2026-12-20T10:01:29.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "公司治理",
-    "華碩",
-    "邊緣 AI",
-    "雲端 AI"
-   ]
-  },
-  {
-   "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
-   "link": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
-   "date": "2026-12-20T09:48:41.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "伺服器",
-    "公司治理",
-    "AI 伺服器",
-    "施崇棠",
-    "華碩",
-    "走私"
-   ]
-  },
-  {
-   "title": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷",
-   "link": "https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/",
-   "date": "2026-12-20T08:30:04.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "生物科技",
-    "醫療科技",
-    "AI 偵測",
-    "勞動",
-    "急性腎損傷",
-    "戶外工作者",
-    "生物貼片"
-   ]
-  },
-  {
-   "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
-   "link": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
-   "date": "2026-12-20T07:39:39.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Claude",
-    "資訊安全",
-    "Anthropic"
-   ]
-  },
-  {
-   "title": "AI 在百萬篇論文發現 500 篇數據造假，將亂數生成資料充當真實數據",
-   "link": "https://technews.tw/2026/12/20/blacklight-finds-500-papers-presenting-random-numbers-as-measured-data/",
-   "date": "2026-12-20T07:00:50.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Blacklight Science",
-    "亂數產生器",
-    "研究數據"
-   ]
-  },
-  {
-   "title": "Slack 訊息 97% 都是 AI 發的！Anthropic 揭密內部超狂現狀：AI 代理人竟學會「推拖拉」自建官僚體系",
-   "link": "https://www.techbang.com/posts/135829-anthropic-slack-ai-agents-micro-bureaucracy",
-   "date": "2026-12-20T06:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "歐美六大主流媒體評論版陷 AI 爭議，GPTZero 揭：12.5% 客座投書疑由 AI 執筆",
-   "link": "https://technews.tw/2026/12/20/study-six-media-guest-articles-ai-traces/",
-   "date": "2026-12-20T05:30:05.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "網路",
-    "AI 偵測",
-    "AI 寫作",
-    "GPTZero",
-    "媒體業",
-    "投書"
-   ]
-  },
-  {
-   "title": "AI 沒有重新發明攻擊，而是加速攻擊！Akamai 揭資安洞察與 5 大防禦重點",
-   "link": "https://www.techbang.com/posts/135824-ai-accelerates-attacks-akamai-security-insights",
-   "date": "2026-12-20T04:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "替 AI 打造一個 Google，新創 Exa 靠「不賣廣告、預測下一個連結」搶占搜尋新戰場",
-   "link": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/",
-   "date": "2026-12-20T03:00:07.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "新創",
-    "AI 代理人",
-    "AI 搜尋",
-    "AI 模型",
-    "Exa Labs",
-    "GPT-3"
-   ]
-  },
-  {
-   "title": "擔心 AI 失控也要先有退路？灣區 AI 從業者搶購高隱私「避難所」豪宅",
-   "link": "https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/",
-   "date": "2026-12-20T02:30:07.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際觀察",
-    "理財",
-    "財經",
-    "Anthropic",
-    "豪宅",
-    "避難所"
-   ]
-  },
-  {
-   "title": "OpenAI自研AI晶片Jalapeño跑分曝光，17倍每瓦效能完勝輝達最強平台",
-   "link": "https://www.techbang.com/posts/135894-openai-jalapeno-agentx-vs-nvidia-rubin-efficiency",
-   "date": "2026-12-20T02:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購",
-   "link": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
-   "date": "2026-12-20T02:00:48.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "財經",
-    "電子商務",
-    "AI 代理",
-    "AI 代購",
-    "AI 購物助理",
-    "亞馬遜",
-    "酷澎"
-   ]
-  },
-  {
-   "title": "台灣之光！Appier 三篇論文入選 AI 國際頂會 ICLR，大模型合併速度狂飆 20 倍",
-   "link": "https://www.techbang.com/posts/135917-scaling-agentic-ai-with-alphatransfer",
-   "date": "2026-12-20T02:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "Anthropic 發布受 Rust 啟發的程式語言 Rattle，可形式化驗證程式碼直到機器碼層級",
-   "link": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/",
-   "date": "2026-12-20T01:53:19.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Claude",
-    "Anthropic",
-    "rattle"
-   ]
-  },
-  {
-   "title": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站",
-   "link": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/",
-   "date": "2026-12-20T00:30:23.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位通訊",
-    "新創",
-    "航太科技",
-    "衛星通訊",
-    "Joytel",
-    "智慧節點",
-    "網路光纖"
-   ]
-  }
- ],
+ "items": [],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
@@ -3437,6 +3116,106 @@
   {
    "link": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
    "at": "2026-12-20T11:08:34.907Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135917-scaling-agentic-ai-with-alphatransfer",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135894-openai-jalapeno-agentx-vs-nvidia-rubin-efficiency",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135824-ai-accelerates-attacks-akamai-security-insights",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/20/study-six-media-guest-articles-ai-traces/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135829-anthropic-slack-ai-agents-micro-bureaucracy",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/20/blacklight-finds-500-papers-presenting-random-numbers-as-measured-data/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/21/enterprise-ai-behavioral-data-core-asset/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181300",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135190-microsoft-smith-ai-vulnerability-patch-risks",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/21/openai-faces-harsher-demands-from-lenders-as-doubts-about-its-future-grow/",
+   "at": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/21/ai-startup-pitches-that-are-dead-on-arrival/",
+   "at": "2026-12-21T11:56:08.379Z"
   }
  ]
 }

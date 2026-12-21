@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T11:08:34.907Z",
+ "updatedAt": "2026-12-21T11:56:08.379Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,101 @@
   }
  ],
  "items": [
+  {
+   "title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案",
+   "link": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+   "date": "2026-12-21T00:35:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "AI 監管",
+    "川普",
+    "資料中心"
+   ],
+   "topic": "law",
+   "summary": "美國民主黨即將掌控國會，傳出會把「嚴管 AI」列為優先法案，推動一系列 AI 監管。",
+   "story": "democrats-strict-ai-bills",
+   "added": "2026-12-21T11:56:08.379Z",
+   "pick": true
+  },
+  {
+   "title": "微軟總裁史密斯警告：AI 讓漏洞發現更快，開發者倉促釋出修補程式恐引發更多當機！",
+   "link": "https://www.techbang.com/posts/135190-microsoft-smith-ai-vulnerability-patch-risks",
+   "date": "2026-12-21T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "微軟總裁警告類似 Microsoft 365 的大當機可能再發生：AI 讓漏洞更快被找出，廠商趕著修補反而可能出包。",
+   "story": "microsoft-smith-outage-warning",
+   "added": "2026-12-21T11:56:08.379Z",
+   "pick": true
+  },
+  {
+   "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+   "link": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
+   "date": "2026-12-20T07:39:39.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "資訊安全",
+    "Anthropic"
+   ],
+   "topic": "risk",
+   "summary": "報導指 Anthropic 下一代 Claude Opus 將封鎖預訓練相關研究，目的是防範 AI 研發失控。",
+   "story": "anthropic-opus-blocks-pretrain-research",
+   "added": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "title": "Slack 訊息 97% 都是 AI 發的！Anthropic 揭密內部超狂現狀：AI 代理人竟學會「推拖拉」自建官僚體系",
+   "link": "https://www.techbang.com/posts/135829-anthropic-slack-ai-agents-micro-bureaucracy",
+   "date": "2026-12-20T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "agent",
+   "summary": "Anthropic 說公司內部 Slack 有 97% 的訊息由 AI 代理發出，代理之間還自己搭起審核流程，一天互送六萬多次許可請求。",
+   "story": "anthropic-slack-97-agents",
+   "added": "2026-12-21T11:56:08.379Z",
+   "pick": true
+  },
+  {
+   "title": "歐美六大主流媒體評論版陷 AI 爭議，GPTZero 揭：12.5% 客座投書疑由 AI 執筆",
+   "link": "https://technews.tw/2026/12/20/study-six-media-guest-articles-ai-traces/",
+   "date": "2026-12-20T05:30:05.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "網路",
+    "AI 偵測",
+    "AI 寫作",
+    "GPTZero",
+    "媒體業",
+    "投書"
+   ],
+   "topic": "gen",
+   "summary": "GPTZero 調查發現，歐美六大主流媒體評論版的客座投書中，約 12.5% 疑似由 AI 撰寫。",
+   "story": "gptzero-ai-op-eds",
+   "added": "2026-12-21T11:56:08.379Z"
+  },
+  {
+   "title": "AI 沒有重新發明攻擊，而是加速攻擊！Akamai 揭資安洞察與 5 大防禦重點",
+   "link": "https://www.techbang.com/posts/135824-ai-accelerates-attacks-akamai-security-insights",
+   "date": "2026-12-20T04:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Akamai 指出 AI 沒有發明新攻擊，而是讓攻擊更快；2025 年每日 API 攻擊次數比前一年增加 113%，並提出五項防禦重點。",
+   "story": "akamai-ai-speeds-attacks",
+   "added": "2026-12-21T11:56:08.379Z"
+  },
   {
    "title": "Google為Gemini Notebook推出沉浸式音訊概覽！支援加入背景音樂音效，還能自訂多國口音與講述者",
    "link": "https://www.techbang.com/posts/135867-google-gemini-notebook-immersive-audio-overview",
