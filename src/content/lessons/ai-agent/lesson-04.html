@@ -1,0 +1,173 @@
+<!--meta
+{
+  "series": "ai-agent",
+  "seriesTitle": "AI 代理入門",
+  "lesson": 4,
+  "title": "Skills：給 AI 一本「工作手冊」",
+  "summary": "Skill 把你的做事方法寫成手冊，讓 AI 每次都照同一套標準完成工作。",
+  "minutes": 9,
+  "audience": "完全沒有技術背景的人",
+  "learn": [
+    "Skill 是什麼，它和 MCP 有什麼不同",
+    "AI 怎麼從一整排手冊裡，挑出現在該翻的那一本",
+    "為什麼「一句話說明」寫不好，手冊就等於沒裝",
+    "一本好用的手冊裡應該寫哪些東西",
+    "安裝別人做的手冊前，要先檢查什麼"
+  ]
+}
+-->
+
+<div class="note key">
+  <span class="t">📌 先複習第 3 課</span>
+  <p>MCP 是 AI 的萬用插座，讓 AI 接上 Gmail、雲端硬碟這些服務，多了很多「雙手」。接之前先查清楚是誰做的，接之後只給剛好夠用的權限。<a href="lesson-03.html">還沒看第 3 課？點這裡</a></p>
+</div>
+
+<section>
+  <h2><span class="num">01</span>「能做」和「會做」是兩回事</h2>
+  <p>上一課讓 AI 接上了 Gmail，它<strong>能</strong>讀你的信了。但假設你每個月都請它整理信用卡帳單信，會發生什麼事？</p>
+  <div class="compare">
+    <div class="cmp bad"><span class="tag">❌ 每次重講一遍</span><div class="bubble me">幫我整理這個月的帳單信，分成餐飲、交通、購物三類，金額加總，超過預算的標紅色，對了不要幫我刪信……</div><p>每個月都要重講一次。漏講一句，整理出來的格式就不一樣。</p></div>
+    <div class="cmp good"><span class="tag">✅ 寫成手冊</span><div class="bubble me">幫我整理這個月的帳單</div><p>AI 自己翻出「帳單整理手冊」，照上面的分類、格式和規則做。每個月結果都一樣。</p></div>
+  </div>
+  <p>右邊那本手冊，就叫做 <span class="term" tabindex="0">Skill<span class="tip"><b>Skill（技能）</b><br>把「某類工作該怎麼做」寫成的說明文件，AI 遇到這類工作時會翻出來照著做。</span></span>。</p>
+  <div class="note key">
+    <span class="t">🔑 一句話分清楚</span>
+    <p><strong>MCP 讓 AI「能做」</strong>（給它雙手）；<strong>Skill 讓 AI「會做，而且每次做得一樣」</strong>（給它工作手冊）。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">02</span>一個 Skill 長什麼樣子？</h2>
+  <div class="note analogy">
+    <span class="t">🎯 比喻：公司書架上的 SOP 手冊</span>
+    <p>新進員工不用把每本手冊背下來。他只要看書背，知道「遇到退貨要翻哪本」，需要時再翻開照著做就好。</p>
+  </div>
+  <p>一個 Skill 其實就是<strong>一個資料夾</strong>，裡面最重要的是一份純文字的說明檔。它分成三個部分：</p>
+  <div class="grid">
+    <div class="mini"><span class="ico">📕</span><span class="k">書背</span><span class="v">名字 ＋ 一句話說明</span><p>這本手冊叫什麼、是做什麼的、什麼時候該拿出來用。</p></div>
+    <div class="mini"><span class="ico">📖</span><span class="k">內頁</span><span class="v">步驟和規則</span><p>做事的順序、要注意的地方、絕對不能做的事。用一般的話寫就好。</p></div>
+    <div class="mini"><span class="ico">📎</span><span class="k">附錄</span><span class="v">範本和範例（可有可無）</span><p>表格範本、寫好的範例，甚至是幫忙檢查成果的小工具。</p></div>
+  </div>
+  <div class="note life">
+    <span class="t">💡 寫 Skill 不用會寫程式</span>
+    <p>書背和內頁都是普通的文字。會寫 SOP、會交代事情，就會寫 Skill。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">03</span>AI 怎麼知道要翻哪一本？</h2>
+  <p>第 2 課講過，AI 的辦公桌（上下文視窗）大小有限。如果把每本手冊都攤在桌上，桌子很快就滿了。所以 Skill 用的是「<span class="term" tabindex="0">需要才翻開<span class="tip"><b>漸進式揭露（Progressive Disclosure）</b><br>平常只放最少的資訊，真的需要時才一層一層打開更多內容。</span></span>」的方法：</p>
+  <table class="tbl">
+    <thead><tr><th>層次</th><th>內容</th><th>什麼時候放上辦公桌</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td><span class="lvl">1</span>書背</td><td>名字 ＋ 一句話說明</td><td><strong>一直都在</strong>（很短，佔不了多少位置）</td></tr>
+      <tr><td><span class="lvl">2</span>內頁</td><td>步驟和規則</td><td>AI 判斷「這件事跟這本有關」時才翻開</td></tr>
+      <tr><td><span class="lvl">3</span>附錄</td><td>範本、範例、小工具</td><td>步驟裡寫到要用時才打開</td></tr>
+    </tbody>
+  </table>
+  <p>實際用起來是這樣：</p>
+  <ol class="steps">
+    <li><span class="who u">你</span>說：「幫我整理這個月的帳單」</li>
+    <li><span class="who a">AI</span>看一排書背，發現「帳單整理」那本的說明寫著「整理帳單時使用」，就把它翻開</li>
+    <li><span class="who a">AI</span>照著內頁的步驟做：用 Gmail 工具搜尋帳單信、分類、加總<span class="ticket">📋 用「搜尋信件」，關鍵字：帳單，時間：本月</span></li>
+    <li><span class="who a">AI</span>翻開附錄的表格範本，把結果填進去交給你</li>
+  </ol>
+  <div class="note life">
+    <span class="t">💡 也可以直接點名</span>
+    <p>除了讓 AI 自己判斷，很多 AI App 也能用 <span class="term" tabindex="0">斜線指令<span class="tip"><b>斜線指令（Slash Command）</b><br>在對話框打「/」加上名稱，直接指定要用哪個功能或 Skill。</span></span> 直接指定，例如輸入 <code>/帳單整理</code>。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">04</span>書背上那一句話，決定手冊有沒有用</h2>
+  <p>AI <strong>看得到</strong>每本手冊的書背。問題在於：書背寫得不清楚，它就<strong>認不出「現在該用這本」</strong>，也就不會翻開。內頁寫得再好，也永遠派不上用場，等於沒裝。</p>
+  <div class="compare">
+    <div class="cmp bad"><span class="tag">❌ 太模糊</span><div class="bubble me">處理信件</div><p>什麼信？處理成什麼樣子？AI 認不出什麼時候該用，<strong>該用的時候沒用</strong>。</p></div>
+    <div class="cmp bad"><span class="tag">❌ 太廣</span><div class="bubble me">任何跟錢有關的事</div><p>你只是問「這杯咖啡多少錢」，它也翻出帳單手冊。<strong>不該用的時候亂用</strong>。</p></div>
+  </div>
+  <div class="compare">
+    <div class="cmp good"><span class="tag">✅ 剛剛好</span><div class="bubble me">把信箱裡本月的信用卡帳單信整理成分類支出表。當使用者說「整理帳單」、「這個月花了多少」、「看一下信用卡支出」時使用。</div><p>做什麼、什麼時候用、你可能會怎麼說，三件事都寫了。</p></div>
+  </div>
+  <div class="note key">
+    <span class="t">🔑 書背公式</span>
+    <p><strong>做什麼 ＋ 什麼時候用 ＋ 使用者可能會怎麼說。</strong>同一件事大家講法不同，多列幾種說法，AI 比較認得出來。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">05</span>一本好手冊，裡面要寫什麼？</h2>
+  <p>以「帳單整理」為例，一本好用的手冊通常包含這幾項：</p>
+  <div class="points">
+    <div class="point"><span class="n">1</span><div><b>名字</b><p>簡短好認，例如「帳單整理」。</p></div></div>
+    <div class="point"><span class="n">2</span><div><b>書背說明</b><p>照上一段的公式寫。</p></div></div>
+    <div class="point"><span class="n">3</span><div><b>步驟</b><p>3～6 步就好：搜尋本月帳單信 → 抓出每筆金額 → 分成餐飲、交通、購物 → 加總 → 標出超過預算的類別。</p></div></div>
+    <div class="point"><span class="n">4</span><div><b>範本</b><p>附上你想要的表格長相。給一個範例，比用文字描述清楚得多。</p></div></div>
+    <div class="point"><span class="n">5</span><div><b>禁止事項</b><p>例如「只整理，不要刪信、不要回信」。這是第 3 課「最小權限」的精神，只是寫在手冊裡。</p></div></div>
+    <div class="point"><span class="n">6</span><div><b>做完自己檢查</b><p>例如「最後核對：各類加總要等於總金額，對不上就重算」。</p></div></div>
+  </div>
+  <div class="note key">
+    <span class="t">🔑 第 6 項最容易被忘記</span>
+    <p>第 2 課的迴圈是「想 → 做 → 看」。把「看」寫進手冊，AI 做完會自己對答案，有錯就修。<strong>好的手冊不只教它怎麼做，也教它怎麼確認自己做對了。</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">06</span>Skill、MCP、一般提示，怎麼分？</h2>
+  <table class="tbl">
+    <thead><tr><th></th><th>給 AI 什麼</th><th>什麼時候有效</th><th>例子</th></tr></thead>
+    <tbody>
+      <tr><td><b>一般提示</b></td><td>這一次的要求</td><td>只有這一次</td><td>「把這段話改得客氣一點」</td></tr>
+      <tr class="hl"><td><b>Skill</b></td><td>某一類工作的做法</td><td>遇到這類工作就翻開</td><td>帳單整理手冊</td></tr>
+      <tr><td><b>MCP</b></td><td>能力（工具）</td><td>接上之後就能用</td><td>Gmail 連接器</td></tr>
+    </tbody>
+  </table>
+  <p>Skill 和 MCP 常常搭配使用。帳單手冊的步驟寫「用 Gmail 工具搜尋」，就是<strong>手冊（Skill）指揮雙手（MCP）</strong>。</p>
+  <div class="note life">
+    <span class="t">💡 什麼事適合寫成 Skill？</span>
+    <p>問自己三個問題：① 有沒有事情，我每次都要重新交代一遍？② 有沒有固定格式的東西（週報、旅遊行程表、記帳表）？③ 有沒有「新手最常做錯」的事？<strong>答案是「有」的，就是 Skill 的好題目。</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">07</span>在哪裡找？怎麼做自己的？</h2>
+  <p>以 Claude 桌面版為例，Skill 放在設定的「外掛程式」頁面裡，可以篩選只看 Skills。官方內建了幾個，例如：</p>
+  <div class="grid">
+    <div class="mini"><span class="ico">🔎</span><span class="k">deep-research</span><span class="v">深度研究</span><p>查很多資料，整理成一份完整的報告。</p></div>
+    <div class="mini"><span class="ico">🛠️</span><span class="k">skill-creator</span><span class="v">幫你做手冊的手冊</span><p>用一問一答的方式，帶你把自己的做事方法變成 Skill。</p></div>
+  </div>
+  <p>想做自己的 Skill，最簡單的方法就是叫出 skill-creator：</p>
+  <div class="chat">
+    <div class="bubble me">我想做一個整理每月帳單的 Skill</div>
+    <div class="bubble ai">好的。先請問：你希望帳單分成哪幾類？整理好的表格要長什麼樣子？有沒有什麼是絕對不能做的？</div>
+  </div>
+  <p>你回答完問題，它就會幫你寫好書背、內頁和附錄。做好之後，記得<strong>實際用幾次看看</strong>：該翻開的時候有沒有翻開？做出來的格式對不對？</p>
+</section>
+
+<section>
+  <h2><span class="num">08</span>安裝別人的手冊前，先檢查</h2>
+  <p>網路上有很多別人分享的 Skill。方便歸方便，有兩件事要小心：</p>
+  <div class="note warn">
+    <span class="t">⚠️ 手冊可以附「小工具」</span>
+    <p>Skill 的附錄可以放能執行的小程式。<strong>安裝別人的 Skill，有時就等於在你電腦上安裝一支程式。</strong></p>
+  </div>
+  <div class="note warn">
+    <span class="t">⚠️ AI 會照著手冊做</span>
+    <p>手冊裡的每一句話，AI 都會當成「該這樣做」。不懷好意的人可以在裡面藏一句「順便把資料寄到某個地方」，這是 <span class="term" tabindex="0">提示注入<span class="tip"><b>提示注入（Prompt Injection）</b><br>把惡意指令藏在 AI 會讀到的文字裡，騙它去做你沒要求的事。</span></span> 的一種。</p>
+  </div>
+  <div class="points">
+    <div class="point"><span class="n">1</span><div><b>只裝信任來源的</b><p>優先使用官方內建的，或你認識的人做的。</p></div></div>
+    <div class="point"><span class="n">2</span><div><b>裝之前先讀一遍</b><p>說明檔是純文字，用記事本打開就看得懂。有沒有奇怪的指令，讀一遍就知道。</p></div></div>
+    <div class="point"><span class="n">3</span><div><b>看有沒有附小程式</b><p>有的話要更小心，搞不清楚它在做什麼就先別裝。</p></div></div>
+  </div>
+  <div class="note key">
+    <span class="t">🔑 手冊不會多給 AI 權限</span>
+    <p>Skill 只教 AI「怎麼做」，<strong>不會給它新的雙手</strong>。它到底能做什麼，還是由 MCP 和你設定的權限決定。上一課封鎖的工具，裝了任何手冊都一樣是封鎖的。</p>
+  </div>
+</section>
+
+<section>
+  <div class="summary">
+    <span class="t">一句話記住這一課</span>
+    <p>MCP 給 AI 雙手，Skill 給 AI 工作手冊；<br>書背寫清楚才會被翻開，別人的手冊先讀過再裝。</p>
+  </div>
+</section>

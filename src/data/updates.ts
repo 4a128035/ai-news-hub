@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-21', type: 'new', title: '新增課程：《AI 代理入門》第 4 課〈Skills：給 AI 一本「工作手冊」〉',
+    detail: '用公司 SOP 手冊的比喻說明 Skill 是什麼、和 MCP 有什麼不同，教你怎麼寫好一本手冊，以及安裝別人做的 Skill 前要先檢查什麼。'
+  },
+  {
     date: '2026-12-20', type: 'new', title: '新增課程：《AI 代理入門》第 3 課〈MCP：AI 的「萬用插座」〉',
     detail: '用充電線的比喻說明 MCP 是什麼，並教你怎麼判斷連接器安不安全、接上之後用兩層權限保護自己。'
   },
