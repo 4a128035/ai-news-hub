@@ -1,9 +1,518 @@
 {
- "updatedAt": "2026-12-21T00:50:27.335Z",
+ "updatedAt": "2026-12-21T18:18:38.186Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "Google 開放免費用戶使用 Antigravity 遠端代理，關機後雲端仍可持續寫程式",
+   "link": "https://technews.tw/2026/12/21/google-makes-cloud-based-vibe-coding-free-even-with-your-computer-switched-off/",
+   "date": "2026-12-21T09:40:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "雲端",
+    "Antigravity",
+    "Jules",
+    "遠端代理"
+   ]
+  },
+  {
+   "title": "鴻海成立 52 年首度進軍 CES，秀 AI、機器人、數位健康與電動車",
+   "link": "https://technews.tw/2026/12/21/honhai-go-to-ces-2027/",
+   "date": "2026-12-21T09:30:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "機器人",
+    "科技生活",
+    "零組件",
+    "電動車",
+    "CES 2027",
+    "鴻海"
+   ]
+  },
+  {
+   "title": "OpenAI 釋出 896 頁手稿，宣稱解開「BSD 猜想」關鍵部分",
+   "link": "https://technews.tw/2026/12/21/openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics/",
+   "date": "2026-12-21T08:20:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "BSD 猜想",
+    "數學"
+   ]
+  },
+  {
+   "title": "速度提升 26 倍！OpenAI Skydive 支援 Windows 平台，限時開放 Plus 會員免費試用",
+   "link": "https://www.techbang.com/posts/135951-openai-chatgpt-skydive-windows-computer-use",
+   "date": "2026-12-21T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境",
+   "link": "https://www.techbang.com/posts/135943-vs-code-vibe-coding",
+   "date": "2026-12-21T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "DeepSeek 囊括全球 AI 大模型週調用榜前三",
+   "link": "https://technews.tw/2026/12/21/deepseek-takes-top-three-spots-in-global-ai-model-usage-rankings/",
+   "date": "2026-12-21T07:00:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "DeepSeek",
+    "OpenRouter",
+    "Token"
+   ]
+  },
+  {
+   "title": "Meta智慧眼鏡迎來Muse AI代理！支援自訂語音喚醒與跨裝置對話，可連動第三方服務",
+   "link": "https://www.techbang.com/posts/135865-meta-smart-glasses-muse-ai-agent",
+   "date": "2026-12-21T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "鴻海子公司爆發集體內鬼案，半年內高達百片 NVIDIA 晶片消失、損失高達 6000 萬",
+   "link": "https://www.techbang.com/posts/135958-foxconn-insider-stole-nvidia-chips-smuggling",
+   "date": "2026-12-21T06:45:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "央行揭 AI 發展存風險，中國擴張非美市場恐排擠台廠訂單",
+   "link": "https://technews.tw/2026/12/21/china-global-expansion-threatens-taiwan-ai-orders/",
+   "date": "2026-12-21T06:20:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "零組件",
+    "AI",
+    "AI 伺服器",
+    "AI 基礎建設",
+    "台灣"
+   ]
+  },
+  {
+   "title": "Google 推出 Gemini Helium：主打高量工作負載與平行子代理，Token 用量較 Hydrogen 減少逾 40%",
+   "link": "https://www.techbang.com/posts/135945-google-gemini-helium-high-volume-workloads-token-reduction",
+   "date": "2026-12-21T06:15:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "公司電腦不能亂裝軟體？上班族如何用 AI 與 Excel 自動化日常工作（讀者來稿）",
+   "link": "https://www.techbang.com/posts/135400-ai-excel-automation-office-workers",
+   "date": "2026-12-21T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Meta 員工 AI 吃到飽日子結束了！明年起實施 Token 限制，五大職位配額大不同",
+   "link": "https://www.techbang.com/posts/135863-meta-to-limit-employee-ai-token-usage",
+   "date": "2026-12-21T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 搶電雙面刃，MIT 揭 SpaceX 資料中心空污代價",
+   "link": "https://technews.tw/2026/12/21/ai-power-demand-mit-natural-gas-pollution-risks/",
+   "date": "2026-12-21T05:23:08.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Grok",
+    "Colossus 2",
+    "空汙",
+    "馬斯克"
+   ]
+  },
+  {
+   "title": "Anthropic 限制用 Claude 研究 LLM 預訓練，Hugging Face 執行長批「非常糟的決定」",
+   "link": "https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining",
+   "date": "2026-12-21T05:06:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Anthropic",
+    "人工智慧",
+    "開發者",
+    "AI 安全",
+    "開放原始碼",
+    "預訓練",
+    "算力乘數"
+   ]
+  },
+  {
+   "title": "任天堂新專利曝光：用小型 AI 模型壓縮遊戲檔案，品質無損、體積更小",
+   "link": "https://technews.tw/2026/12/21/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality/",
+   "date": "2026-12-21T04:50:38.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "遊戲軟體",
+    "電子娛樂",
+    "任天堂",
+    "專利",
+    "資料壓縮",
+    "遊戲"
+   ]
+  },
+  {
+   "title": "OpenAI 內部研究：Codex 決定的研究設計半年增 16 倍，連研究員都難以掌握",
+   "link": "https://infosecu.technews.tw/2026/12/21/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "date": "2026-12-21T04:20:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "資訊安全",
+    "AI 代理",
+    "AI 黑箱",
+    "Codex"
+   ]
+  },
+  {
+   "title": "輝達四款晶片輸中喊卡！中國 AI 供應鏈迎重組，華為拚出貨成長十倍",
+   "link": "https://technews.tw/2026/12/21/morgan-stanley-see-china-ai-gpu/",
+   "date": "2026-12-21T04:14:58.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "中國觀察",
+    "晶片",
+    "AI 晶片",
+    "中國",
+    "中國供應鏈",
+    "大摩"
+   ]
+  },
+  {
+   "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
+   "link": "https://www.ithome.com.tw/news/181502",
+   "date": "2026-12-21T04:12:28.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半",
+   "link": "https://www.ithome.com.tw/news/181494",
+   "date": "2026-12-21T04:12:16.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+   "link": "https://www.ithome.com.tw/news/181505",
+   "date": "2026-12-21T04:12:10.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "緯謙主權 AI 算力平台上線，營運商機從算力延伸至應用服務",
+   "link": "https://technews.tw/2026/12/21/wiadvance-wimaas/",
+   "date": "2026-12-21T04:08:21.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技政策",
+    "WiMaaS",
+    "算力中心",
+    "緯謙科技"
+   ]
+  },
+  {
+   "title": "校園吹起反 AI 風潮，LinkedIn 創辦人警告：Z 世代別錯失最大求職優勢",
+   "link": "https://technews.tw/2026/12/21/linkedin-founder-warns-students-rejecting-ai-risk-competitiveness/",
+   "date": "2026-12-21T04:00:58.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "社群",
+    "科技教育",
+    "科技生活",
+    "Linkedin",
+    "Reid Hoffman",
+    "Z 世代"
+   ]
+  },
+  {
+   "title": "〈沙丘：第三部〉導演維勒納夫：片中「沒有 AI」，但不反對別人用",
+   "link": "https://technews.tw/2026/12/21/dune-director-says-theres-no-ai-in-the-film/",
+   "date": "2026-12-21T03:35:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "電子娛樂",
+    "沙丘",
+    "沙丘：第三部",
+    "電影",
+    "電腦生成影像"
+   ]
+  },
+  {
+   "title": "FAA 吹哨者示警國會：AI 航路系統 SMART 倉促上線，航管人員「困惑又沮喪」",
+   "link": "https://infosecu.technews.tw/2026/12/21/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "date": "2026-12-21T03:30:38.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "交通運輸",
+    "航太科技",
+    "資訊安全",
+    "軟體、系統",
+    "AI",
+    "FAA",
+    "SMART"
+   ]
+  },
+  {
+   "title": "擔心「AI 車諾比」，Google DeepMind 研究員離職轉戰 AI 評估組織 METR",
+   "link": "https://technews.tw/2026/12/21/google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns/",
+   "date": "2026-12-21T03:25:32.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "Google DeepMind",
+    "METR",
+    "Neel Nanda",
+    "辭職"
+   ]
+  },
+  {
+   "title": "Epic Games 更新服務條款 2027 年開始禁止以旗下遊戲訓練 AI，引外界批雙標",
+   "link": "https://technews.tw/2026/12/21/epic-games-is-all-in-on-ai-just-not-when-its-own-intellectual-property-is-involved/",
+   "date": "2026-12-21T03:20:34.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "遊戲軟體",
+    "電子娛樂",
+    "AI",
+    "Epic Games",
+    "Tim Sweeney",
+    "火箭聯盟",
+    "要塞英雄"
+   ]
+  },
+  {
+   "title": "AI 獲利流向美中科技巨頭，歐洲恐面臨工作與稅收雙重流失",
+   "link": "https://technews.tw/2026/12/21/europe-warned-of-threat-to-tax-revenues-from-ai-revolution/",
+   "date": "2026-12-21T03:15:57.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "國際觀察",
+    "AI 發展",
+    "工作",
+    "歐盟"
+   ]
+  },
+  {
+   "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
+   "link": "https://www.ithome.com.tw/news/181501",
+   "date": "2026-12-21T03:12:57.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "美國 AI 資料中心的燃氣電廠八個月暴增 76%，最高年排放量逼近一個加拿大",
+   "link": "https://technews.tw/2026/12/21/report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions/",
+   "date": "2026-12-21T02:50:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "環境科學",
+    "能源科技",
+    "AI 資料中心",
+    "天然氣發電",
+    "溫室氣體"
+   ]
+  },
+  {
+   "title": "Anthropic 市值飆破 2 兆美元！超越台積電、Meta、博通，躍居全球第七大企業",
+   "link": "https://www.inside.com.tw/article/43222-anthropic-2-trillion-market-cap-7th-largest-nasdaq-100",
+   "date": "2026-12-21T02:47:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "投資",
+    "人工智慧",
+    "Anthropic",
+    "市值",
+    "IPO",
+    "那斯達克100指數"
+   ]
+  },
+  {
+   "title": "Rubin 放量延後！小摩兩年來首砍台積電 CoWoS 預測，輝達、AMD、Google 需求大洗牌",
+   "link": "https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/",
+   "date": "2026-12-21T02:46:36.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "封裝測試",
+    "晶圓",
+    "AMD",
+    "aws",
+    "Meta",
+    "TPU",
+    "台積電"
+   ]
+  },
+  {
+   "title": "Google 推出 Gemini Decision 2：不寫文章、只做判斷的 AI 模型，速度與準確度雙升級",
+   "link": "https://technews.tw/2026/12/21/google-gemini-decision-2/",
+   "date": "2026-12-21T02:45:55.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "Gemini Decision 2",
+    "大型語言模型"
+   ]
+  },
+  {
+   "title": "輝達、馬斯克加入批評 Anthropic 限制 Claude 協助 AI 預訓練研究，開發者發起「Declaude」與排除條款授權",
+   "link": "https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+   "date": "2026-12-21T02:30:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "AI 減速",
+    "Anthropic",
+    "伊隆·馬斯克",
+    "輝達"
+   ]
+  },
+  {
+   "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+   "link": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/",
+   "date": "2026-12-21T02:10:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "資訊安全",
+    "AI 代理",
+    "E1M1",
+    "存取權限",
+    "實驗模型",
+    "機密資料"
+   ]
+  },
+  {
+   "title": "AI 時代老師只剩管秩序？劍橋學者揭教師不可取代的價值",
+   "link": "https://technews.tw/2026/12/21/in-the-age-of-ai-are-teachers-reduced-to-mere-disciplinarians-a-cambridge-scholar-reveals-the-irreplaceable-value-of-educators/",
+   "date": "2026-12-21T01:39:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技教育",
+    "AI",
+    "AI 教育",
+    "人才培育",
+    "判斷力",
+    "後設認知懶惰",
+    "批判性思考"
+   ]
+  },
+  {
+   "title": "AI 防駭成永久稅負？納德拉示警 微軟加速 PQC 轉型",
+   "link": "https://infosecu.technews.tw/2026/12/21/the-asymmetry-of-fire-and-new-physics-of-cyber/",
+   "date": "2026-12-21T01:30:58.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Microsoft",
+    "資訊安全",
+    "AI 代理",
+    "AI 模型",
+    "Satya Nadella",
+    "後量子密碼",
+    "微軟"
+   ]
+  },
+  {
+   "title": "搶攻 AI 用 SSD 需求 鎧俠收購東芝菲律賓工廠",
+   "link": "https://technews.tw/2026/12/21/kioxia-to-buy-toshibas-philippine-ssd-assembly-plant-amid-ai-boom/",
+   "date": "2026-12-21T00:50:39.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "記憶體",
+    "NAND Flash",
+    "SSD",
+    "東芝",
+    "資料中心",
+    "鎧俠"
+   ]
+  },
+  {
+   "title": "不只挑便宜的AI模型，五倍學院創辦人揭3大AI省錢術",
+   "link": "https://www.ithome.com.tw/news/181533",
+   "date": "2026-12-20T21:12:53.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "紐西蘭政府測試AI代理人結合數位憑證及跨機關資料交換，簡化民眾申辦程序",
+   "link": "https://www.ithome.com.tw/news/181529",
+   "date": "2026-12-20T20:12:59.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Bun 1.5支援將JavaScript預先編譯成機器碼，Claude Code記憶體用量減少4成",
+   "link": "https://www.ithome.com.tw/news/181512",
+   "date": "2026-12-20T19:12:32.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "緯謙主權AI平臺WiMaaS上線，以Token儲值制提供境內AI模型服務",
+   "link": "https://www.ithome.com.tw/news/181521",
+   "date": "2026-12-20T19:12:19.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "借鏡晶圓代工產業分工，數發部要以AI Token Factory打造臺灣主權AI生態系",
+   "link": "https://www.ithome.com.tw/news/181525",
+   "date": "2026-12-20T19:12:09.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Anthropic下一代Opus將封鎖LLM預訓練研究，遭開發者抵制並推MITNC條款反制",
+   "link": "https://www.ithome.com.tw/news/181503",
+   "date": "2026-12-20T17:12:20.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Perplexity推出跨模型程式設計代理人，搶攻GitHub Copilot及Cursor市場",
+   "link": "https://www.ithome.com.tw/news/181507",
+   "date": "2026-12-20T17:12:00.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
