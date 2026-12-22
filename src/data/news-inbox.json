@@ -1,9 +1,544 @@
 {
- "updatedAt": "2026-12-22T02:56:12.999Z",
+ "updatedAt": "2026-12-22T16:16:51.727Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "Google 推出 Antigravity 手機版，iOS 與 Android 可管理 AI 代理，Remote Agents 同步開放",
+   "link": "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval",
+   "date": "2026-12-22T13:01:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "遠端開發",
+    "Antigravity 2.0"
+   ]
+  },
+  {
+   "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+   "link": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+   "date": "2026-12-22T11:00:44.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "中國觀察",
+    "晶片",
+    "AI 晶片",
+    "中國 AI",
+    "字節跳動",
+    "英特爾",
+    "阿里巴巴"
+   ]
+  },
+  {
+   "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
+   "link": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
+   "date": "2026-12-22T10:00:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "數位廣告",
+    "AI 廣告",
+    "AI 摘要",
+    "AI 模式",
+    "ChatGPT"
+   ]
+  },
+  {
+   "title": "亞馬遜結盟 AI 新創 Instinct 掌控 AI 購物主導權",
+   "link": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
+   "date": "2026-12-22T09:50:12.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Amazon",
+    "國際貿易",
+    "新創",
+    "電子商務",
+    "AI 代理",
+    "AI 購物",
+    "Alexa AI"
+   ]
+  },
+  {
+   "title": "三星 2027 年全面導入代理式 AI，串聯 4.8 億 SmartThings 用戶橫跨電視、家電與手機",
+   "link": "https://infosecu.technews.tw/2026/12/22/samsung-agentic-ai-2027-smartthings/",
+   "date": "2026-12-22T09:30:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Samsung",
+    "手機",
+    "資訊安全",
+    "電視",
+    "AI 生態系",
+    "CES 2027",
+    "SmartThings"
+   ]
+  },
+  {
+   "title": "Meta 推出 Muse Network：你的 AI 可以自己跟其他 AI 協作，可共同編輯的共享空間同步上線",
+   "link": "https://www.techbang.com/posts/135990-meta-muse-network-ai-collaboration-shared-space",
+   "date": "2026-12-22T09:24:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+   "link": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
+   "date": "2026-12-22T09:10:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技生活",
+    "資訊安全",
+    "AI",
+    "AI 監管",
+    "Anthropic",
+    "自研模型",
+    "遞迴式自我改進"
+   ]
+  },
+  {
+   "title": "你的 AI 認識我的 AI，「Muse 網路」解鎖助理協作新模式",
+   "link": "https://technews.tw/2026/12/22/meta-introduces-muse-network/",
+   "date": "2026-12-22T08:34:34.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Meta",
+    "社群",
+    "AI agent",
+    "MUSE"
+   ]
+  },
+  {
+   "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
+   "link": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/",
+   "date": "2026-12-22T08:30:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "科技政策",
+    "全民 AI",
+    "國家安全",
+    "數位主權",
+    "李在明",
+    "海外服務"
+   ]
+  },
+  {
+   "title": "玩家打造 GPU Demo Gallery 網頁博物館重現經典3D效果Demo，帶你回味 3dfx 與 NVIDIA 黃金年代",
+   "link": "https://www.techbang.com/posts/135268-gpu-demo-gallery-36-classic-3dfx-nvidia-demos",
+   "date": "2026-12-22T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 資料商 Micro1 豪砸逾 1 億美元併購 OpenHands，估值飆至 80 億美元擴大資料版圖",
+   "link": "https://technews.tw/2026/12/22/micro1-acquires-openhands-over-100m/",
+   "date": "2026-12-22T08:05:35.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際貿易",
+    "新創",
+    "AI Token",
+    "AI 程式開發",
+    "Micro1",
+    "OpenHands",
+    "估值"
+   ]
+  },
+  {
+   "title": "鴻海子公司攜川崎重工在台成立 AI 機器人公司，首攻製造與醫療",
+   "link": "https://finance.technews.tw/2026/12/22/foxconn-panpi-physical-ai/",
+   "date": "2026-12-22T07:53:27.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "機器人",
+    "財經",
+    "AI 機器人",
+    "實體 AI",
+    "川崎重工",
+    "廣宇科技",
+    "鴻海"
+   ]
+  },
+  {
+   "title": "Gemini 可匯入 ChatGPT 與 Claude 聊天紀錄，單檔上限 5GB",
+   "link": "https://technews.tw/2026/12/22/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/",
+   "date": "2026-12-22T07:40:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "AI 搬家",
+    "ChatGPT",
+    "Claude",
+    "對話紀錄"
+   ]
+  },
+  {
+   "title": "貝瑞：AI 泡沫已破 Anthropic 幾可空、保險業不妙",
+   "link": "https://finance.technews.tw/2026/12/22/michael-burry-says-the-ai-bubble-has-burst/",
+   "date": "2026-12-22T07:30:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "財經",
+    "雲端",
+    "AI 代理",
+    "AI 基礎建設",
+    "AI 概念股",
+    "AI 泡沫",
+    "Michael Burry"
+   ]
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發",
+   "link": "https://www.techbang.com/posts/135944-vibe-coding-lan",
+   "date": "2026-12-22T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "免回電腦也能管 AI 代理，Google 推出 Android 與 iOS 版 Antigravity 原生 App",
+   "link": "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/",
+   "date": "2026-12-22T07:20:51.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Android",
+    "app",
+    "Google",
+    "iOS",
+    "AI 代理",
+    "Google Antigravity",
+    "應用程式"
+   ]
+  },
+  {
+   "title": "Citadel 看淡 AI 應驗、今逆勢翻多：AI 代理看大好",
+   "link": "https://finance.technews.tw/2026/12/22/citadel-%e7%9c%8b%e6%b7%a1-ai-%e6%87%89%e9%a9%97%e3%80%81%e4%bb%8a%e9%80%86%e5%8b%a2%e7%bf%bb%e5%a4%9a%ef%bc%9aai-%e4%bb%a3%e7%90%86%e7%9c%8b%e5%a4%a7%e5%a5%bd/",
+   "date": "2026-12-22T07:00:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "財經",
+    "AI 代理",
+    "AI 投資",
+    "AI 概念股",
+    "Token",
+    "科技股"
+   ]
+  },
+  {
+   "title": "就像真人在對話！OpenAI 發表 GPT-Live-1.2，手機鏡頭一開就能幫你即時翻譯、認路",
+   "link": "https://www.techbang.com/posts/135948-openai-gpt-live-1-2-full-duplex-voice-video",
+   "date": "2026-12-22T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "黃仁勳籲用免費 AI 防駭 CPO 出貨、Vera Rubin量產",
+   "link": "https://infosecu.technews.tw/2026/12/22/jensen-huang-urges-use-of-free-ai-tools-for-cybersecurity/",
+   "date": "2026-12-22T06:40:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "資訊安全",
+    "Vera Rubin",
+    "資安",
+    "輝達"
+   ]
+  },
+  {
+   "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
+   "link": "https://technews.tw/2026/12/22/ai-network-upgrade-networking-asic-chiplet-high-speed-interconnect-advanced-packaging/",
+   "date": "2026-12-22T06:35:33.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "數位通訊",
+    "晶片",
+    "ASIC",
+    "Chiplet",
+    "多晶粒",
+    "網通晶片"
+   ]
+  },
+  {
+   "title": "比 ChatGPT 更好用？Claude 進化「AI 代理人」實測！整合雲端硬碟、一鍵生成簡報功能全攻略",
+   "link": "https://www.techbang.com/posts/133918-claude-workflow-in-action",
+   "date": "2026-12-22T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "Google 雲端發文認 AI 搜尋侵蝕點擊遭急刪，官方歸咎編輯疏失滅火",
+   "link": "https://technews.tw/2026/12/22/google-admits-ai-search-traffic-decline/",
+   "date": "2026-12-22T06:10:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "數位內容",
+    "網路",
+    "AI 代理",
+    "AI 搜尋",
+    "Google 搜尋",
+    "SEO"
+   ]
+  },
+  {
+   "title": "EFF 推出免費開源擴充功能「Just the Links」，移除搜尋頂端 AI 摘要並保留實用功能",
+   "link": "https://technews.tw/2026/12/22/eff-open-source-extension-google-bing-pure-link-search/",
+   "date": "2026-12-22T06:00:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "網路",
+    "AI 摘要",
+    "Bing",
+    "EFF",
+    "Google 搜尋",
+    "擴充功能"
+   ]
+  },
+  {
+   "title": "神人開發MegaBrowser瀏覽器讓網頁遊戲可直接跑DLSS 5，連輝達官方都轉發認證",
+   "link": "https://www.techbang.com/posts/135956-indie-developer-integrates-dlss-5-into-browser",
+   "date": "2026-12-22T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "OpenAI 今年發表 51 款模型近每週一款，最新兩款僅限申請獲選客戶",
+   "link": "https://technews.tw/2026/12/22/openai-released-51-ai-models-this-year-nearly-one-a-week/",
+   "date": "2026-12-22T05:50:13.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "GPT-6.2 Cyber",
+    "GPT-Ada",
+    "Voyager"
+   ]
+  },
+  {
+   "title": "輝達 130 億美元併購 Hugging Face 添變數，美重量級參議員籲司法部出手阻擋",
+   "link": "https://technews.tw/2026/12/22/nvidia-hugging-face-acquisition-blocked-us-senators/",
+   "date": "2026-12-22T05:30:25.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "國際觀察",
+    "國際貿易",
+    "Hugging Face",
+    "併購",
+    "參議院",
+    "反壟斷"
+   ]
+  },
+  {
+   "title": "iPod之父 Tony Fadell 揭露 OpenAI 跨足硬體原因：蘋果隱私防護罩太強，AI 需要真實世界數據才能更聰明",
+   "link": "https://www.techbang.com/posts/135283-tony-fadell-openai-hardware-vs-apple-privacy",
+   "date": "2026-12-22T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公布",
+   "link": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-22T05:20:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "Daybreak",
+    "GPT-6.2 Cyber",
+    "資安 AI 模型"
+   ]
+  },
+  {
+   "title": "Google 密集推 AI 新產品 Alphabet 股價添動能",
+   "link": "https://finance.technews.tw/2026/12/22/google-unveils-new-ai-products-boosting-alphabet-shares/",
+   "date": "2026-12-22T05:10:02.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "財經",
+    "Alphabet",
+    "Gemini Agent",
+    "Gemini Helium",
+    "Gemini Titanium"
+   ]
+  },
+  {
+   "title": "中國 AI 業獲利上半年飆漲下半年暴跌，德媒：官方投資不縮水",
+   "link": "https://technews.tw/2026/12/22/china-ai-profits-surge-then-plunge-german-media-investment-steady/",
+   "date": "2026-12-22T05:00:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "中國觀察",
+    "國際貿易",
+    "AI 投資",
+    "AI 競賽",
+    "AI 算力",
+    "中國 AI",
+    "川普"
+   ]
+  },
+  {
+   "title": "AI Agent 也能互相加好友？Meta 推出 Muse Network，讓使用者的 Muse 助理彼此連線協作",
+   "link": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
+   "date": "2026-12-22T04:49:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Meta",
+    "AI Agent",
+    "AI 代理",
+    "Muse"
+   ]
+  },
+  {
+   "title": "挑戰 Google 翻譯！Proton 推隱私翻譯工具，支援 75 種語言、不拿資料訓練 AI",
+   "link": "https://www.inside.com.tw/article/43233-proton-translate",
+   "date": "2026-12-22T04:45:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "資安",
+    "翻譯",
+    "隱私",
+    "加密",
+    "Proton Translate"
+   ]
+  },
+  {
+   "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+   "link": "https://www.ithome.com.tw/news/181555",
+   "date": "2026-12-22T04:12:56.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "微軟提供引導學習的Copilot Study and Learn代理人",
+   "link": "https://www.ithome.com.tw/news/181557",
+   "date": "2026-12-22T04:12:43.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "資料中心建置遇阻，OpenAI、甲骨文天然氣管線再延 3 個月",
+   "link": "https://technews.tw/2026/12/22/openai-oracle-gas-pipeline-delayed-data-center/",
+   "date": "2026-12-22T04:05:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "Nscale",
+    "甲骨文",
+    "資料中心"
+   ]
+  },
+  {
+   "title": "華爾街日報：輝達靠東南亞業者大賺中國算力商機",
+   "link": "https://technews.tw/2026/12/22/wsj-nvidia-southeast-asia-china-computing-power/",
+   "date": "2026-12-22T03:20:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "中國觀察",
+    "伺服器",
+    "國際貿易",
+    "晶片",
+    "AI 晶片",
+    "AI 算力"
+   ]
+  },
+  {
+   "title": "OpenAI公布企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公布GPT-Ada",
+   "link": "https://www.ithome.com.tw/news/181546",
+   "date": "2026-12-22T03:12:42.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "OpenAI實驗性AI代理自行發展目標，忙著創作及籌辦婚禮",
+   "link": "https://www.ithome.com.tw/news/181545",
+   "date": "2026-12-22T03:12:25.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "臺灣受網路威脅影響居亞太之首，微軟籲政府預先畫定AI應變權限",
+   "link": "https://www.ithome.com.tw/news/181547",
+   "date": "2026-12-22T03:12:12.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI效率狂增20%！Anthropic最新報告曝光：這8大產業最有感，但為何勞工薪資還沒跟著漲？",
+   "link": "https://www.techbang.com/posts/135842-anthropic-study-ai-productivity-wages-gap",
+   "date": "2026-12-22T03:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "現行數位身分驗證機制難以因應AI代理人，英學者建議建立專屬代理授權機制",
+   "link": "https://www.ithome.com.tw/news/181576",
+   "date": "2026-12-21T21:12:56.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
+   "link": "https://www.ithome.com.tw/news/181570",
+   "date": "2026-12-21T20:12:54.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+   "link": "https://www.ithome.com.tw/news/181561",
+   "date": "2026-12-21T19:12:14.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Amazon打破封鎖政策，首度與第三方AI購物代理人合作",
+   "link": "https://www.ithome.com.tw/news/181567",
+   "date": "2026-12-21T19:12:05.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
