@@ -1,9 +1,278 @@
 {
- "updatedAt": "2026-12-21T18:18:38.186Z",
+ "updatedAt": "2026-12-22T02:56:12.999Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開最高 48.5 萬美元年薪",
+   "link": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
+   "date": "2026-12-22T02:40:49.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "伺服器",
+    "能源科技",
+    "財經",
+    "雲端",
+    "電力儲存",
+    "Anthropic"
+   ]
+  },
+  {
+   "title": "黃仁勳年終致信 NVIDIA 全體員工！坦言讓大家失望了，承諾重新贏回信任",
+   "link": "https://finance.technews.tw/2026/12/22/jensen-huangs-year-end-letter-to-all-nvidia-employees/",
+   "date": "2026-12-22T02:40:41.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "公司治理",
+    "財經",
+    "人工智慧",
+    "輝達",
+    "黃仁勳"
+   ]
+  },
+  {
+   "title": "Maktar Qubii Air 評測：手機照片自動備份、AI 搜尋到遠端存取，打造省錢又便利的管理方式",
+   "link": "https://www.techbang.com/posts/135579-maktar-qubii-air-review-auto-backup-ai-search",
+   "date": "2026-12-22T02:15:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "OpenAI 發表 Voyager 計畫，開放特定企業搶先使用首款 GPT-Ada 模型",
+   "link": "https://technews.tw/2026/12/22/introducing-openai-voyager/",
+   "date": "2026-12-22T01:54:23.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "GPT-Ada"
+   ]
+  },
+  {
+   "title": "AI 打亂資安轉型時程，微軟提前兩年推動 PQC 導入",
+   "link": "https://finance.technews.tw/2026/12/22/ai-microsoft-pqc/",
+   "date": "2026-12-22T01:53:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PQC",
+    "公司治理",
+    "後量子密碼學",
+    "微軟"
+   ]
+  },
+  {
+   "title": "路透：輝達面臨兩份股東提案，要求降低罷免董事門檻揭露遊說金額",
+   "link": "https://finance.technews.tw/2026/12/22/reuters-nvidia-shareholder-proposals-board-removal-lobbying-disclosure/",
+   "date": "2026-12-22T01:50:28.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "公司治理",
+    "晶片",
+    "國安",
+    "晶片出口管制",
+    "股東",
+    "董事會"
+   ]
+  },
+  {
+   "title": "黃仁勳年終信向輝達員工致歉，並敦促在 AI 保持領先",
+   "link": "https://finance.technews.tw/2026/12/22/jensen-huang-nvidia-apology-year-end-letter-ai-leadership/",
+   "date": "2026-12-22T01:40:35.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "公司治理",
+    "婚外情",
+    "法遵長",
+    "輝達",
+    "黃仁勳"
+   ]
+  },
+  {
+   "title": "比爾蓋茲專訪談 AI 監管與政商風波！直言黃仁勳「並非無可替代」、與馬斯克並無不和但痛批裁撤外援",
+   "link": "https://www.techbang.com/posts/135793-bill-gates-interview-ai-jensen-huang-elon-musk",
+   "date": "2026-12-22T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Siri 共同創辦人推 AI 購物代理協定，讓消費者不再被廣告與詐騙綁架",
+   "link": "https://infosecu.technews.tw/2026/12/22/siri-co-founder-is-developing-rules-for-ai-agent-shopping/",
+   "date": "2026-12-22T01:15:29.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "資訊安全",
+    "電子商務",
+    "ACC",
+    "AI 代理",
+    "AI 購物代理協定",
+    "AI 購物助理",
+    "Siri"
+   ]
+  },
+  {
+   "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
+   "link": "https://www.ithome.com.tw/news/181542",
+   "date": "2026-12-22T01:12:20.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "史上最快！NVIDIA RTX 50 系列 Steam 市佔暴衝，普及速度直追一代神卡 GTX 10 系列",
+   "link": "https://www.techbang.com/posts/135960-nvidia-rtx-50-steam-market-share-record",
+   "date": "2026-12-22T01:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 代理人越權、誤刪預約成隱憂，最新技術文件倡議「執行終局性」架構：查看不等於授權行動",
+   "link": "https://finance.technews.tw/2026/12/22/ai-agent-excessive-permissions-fine-grained-control/",
+   "date": "2026-12-22T00:45:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "資訊安全",
+    "AI 代理",
+    "對帳",
+    "工作流程",
+    "授權",
+    "資安風險"
+   ]
+  },
+  {
+   "title": "美持續強調 AI 晶片台灣製造，郭明錤：恐引爆輝達治理與美中貿易雙重變數",
+   "link": "https://finance.technews.tw/2026/12/22/u-s-continues-to-emphasize-ai-chip-manufacturing-in-taiwan/",
+   "date": "2026-12-22T00:40:57.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "IC 設計",
+    "公司治理",
+    "半導體",
+    "國際觀察",
+    "晶片",
+    "財經"
+   ]
+  },
+  {
+   "title": "學者投書《自然》，警告人類別再「折磨」AI 不然會有報應",
+   "link": "https://technews.tw/2026/12/22/humans-must-stop-torturing-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay/",
+   "date": "2026-12-22T00:30:22.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技生活",
+    "AI 安全",
+    "AI 模型"
+   ]
+  },
+  {
+   "title": "Gemini Helium命名太混亂？化學元素代號讓網友崩潰，官方承諾將重新調整",
+   "link": "https://www.techbang.com/posts/135982-google-review-gemini-helium-naming",
+   "date": "2026-12-22T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型",
+   "link": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
+   "date": "2026-12-22T00:29:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "Anthropic"
+   ]
+  },
+  {
+   "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新一輪挑戰",
+   "link": "https://finance.technews.tw/2026/12/22/us-congress-passes-stricter-chip-export-controls-by-331-0-vote/",
+   "date": "2026-12-22T00:15:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "IC 設計",
+    "Nvidia",
+    "公司治理",
+    "半導體",
+    "國際觀察",
+    "晶片"
+   ]
+  },
+  {
+   "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
+   "link": "https://www.ithome.com.tw/news/181509",
+   "date": "2026-12-22T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "分析2027年資安威脅發展趨勢，Check Point點出AI加速漏洞利用、AI代理治理缺口與資料竄改風險",
+   "link": "https://www.ithome.com.tw/news/181490",
+   "date": "2026-12-22T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 惡意程式再進化，跨國團隊揭去中心化蠕蟲 Akvan：無中控伺服器、30 秒感染量翻十倍",
+   "link": "https://infosecu.technews.tw/2026/12/22/ai-worm-crisis-akvan/",
+   "date": "2026-12-21T23:40:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IoT 物聯網",
+    "資訊安全",
+    "AI 蠕蟲",
+    "Akvan",
+    "去中心化 AI",
+    "語言模型",
+    "資安漏洞"
+   ]
+  },
+  {
+   "title": "Wi-Fi＋AI 讓「穿牆透視」成真！從搜救行動到醫學影像皆受惠",
+   "link": "https://technews.tw/2026/12/22/the-tech-that-can-see-through-walls/",
+   "date": "2026-12-21T23:30:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Wi-Fi",
+    "自駕車",
+    "X 光",
+    "光達",
+    "熱顯像儀",
+    "生命探測儀",
+    "隱私問題"
+   ]
+  },
+  {
+   "title": "華碩證實將推出人形機器人！施崇棠定調「實體AI」是下一波關鍵，已成立機器人事業群",
+   "link": "https://www.techbang.com/posts/135971-asus-humanoid-robots-physical-ai",
+   "date": "2026-12-21T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
   {
    "title": "Google 開放免費用戶使用 Antigravity 遠端代理，關機後雲端仍可持續寫程式",
    "link": "https://technews.tw/2026/12/21/google-makes-cloud-based-vibe-coding-free-even-with-your-computer-switched-off/",
