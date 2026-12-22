@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:56:08.379Z",
+ "updatedAt": "2026-12-22T12:00:24.745Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,158 @@
   }
  ],
  "items": [
+  {
+   "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
+   "link": "https://www.ithome.com.tw/news/181542",
+   "date": "2026-12-22T01:12:20.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6，程式與視覺、空間推理更強，也新增 3D 建模測試版。",
+   "story": "claude-56-release",
+   "added": "2026-12-22T12:00:24.745Z",
+   "pick": true
+  },
+  {
+   "title": "「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型",
+   "link": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
+   "date": "2026-12-22T00:29:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "Anthropic"
+   ],
+   "topic": "model",
+   "summary": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6，程式與視覺、空間推理更強，也新增 3D 建模測試版。",
+   "story": "claude-56-release",
+   "added": "2026-12-22T12:00:24.745Z",
+   "pick": true
+  },
+  {
+   "title": "AI 惡意程式再進化，跨國團隊揭去中心化蠕蟲 Akvan：無中控伺服器、30 秒感染量翻十倍",
+   "link": "https://infosecu.technews.tw/2026/12/22/ai-worm-crisis-akvan/",
+   "date": "2026-12-21T23:40:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IoT 物聯網",
+    "資訊安全",
+    "AI 蠕蟲",
+    "Akvan",
+    "去中心化 AI",
+    "語言模型",
+    "資安漏洞"
+   ],
+   "topic": "risk",
+   "summary": "跨國研究團隊發現新型 AI 惡意程式蠕蟲 Akvan，沒有中控伺服器，30 秒內感染量就能翻十倍。",
+   "story": "akvan-ai-worm",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "Meta智慧眼鏡迎來Muse AI代理！支援自訂語音喚醒與跨裝置對話，可連動第三方服務",
+   "link": "https://www.techbang.com/posts/135865-meta-smart-glasses-muse-ai-agent",
+   "date": "2026-12-21T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "Meta 的 AI 代理 Muse 開始更新到智慧眼鏡，可自訂語音喚醒詞、連接第三方服務，先對美國用戶測試；擋住指示燈會自動停用鏡頭。",
+   "story": "meta-glasses-muse",
+   "added": "2026-12-22T12:00:24.745Z",
+   "pick": true
+  },
+  {
+   "title": "Google 推出 Gemini Helium：主打高量工作負載與平行子代理，Token 用量較 Hydrogen 減少逾 40%",
+   "link": "https://www.techbang.com/posts/135945-google-gemini-helium-high-volume-workloads-token-reduction",
+   "date": "2026-12-21T06:15:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "Google 推出 Gemini Helium 模型，主打大量呼叫與平行子代理，官方稱輸出 Token 比前代少四成以上。",
+   "story": "gemini-helium",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "Anthropic 限制用 Claude 研究 LLM 預訓練，Hugging Face 執行長批「非常糟的決定」",
+   "link": "https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining",
+   "date": "2026-12-21T05:06:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Anthropic",
+    "人工智慧",
+    "開發者",
+    "AI 安全",
+    "開放原始碼",
+    "預訓練",
+    "算力乘數"
+   ],
+   "topic": "risk",
+   "summary": "Anthropic 宣布下一代 Claude Opus 起封鎖 LLM 預訓練研究，引發開發者抵制，有人推出排除它的授權條款。",
+   "story": "anthropic-opus-blocks-pretrain-research",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
+   "link": "https://www.ithome.com.tw/news/181502",
+   "date": "2026-12-21T04:12:28.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "AWS 說自 8 月來處理的 AI 代理入侵案，近半來自外洩的長期金鑰；代理能在數秒內找出憑證，建議改用更安全的存取設定。",
+   "story": "aws-ai-agent-attacks",
+   "added": "2026-12-22T12:00:24.745Z",
+   "pick": true
+  },
+  {
+   "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+   "link": "https://www.ithome.com.tw/news/181505",
+   "date": "2026-12-21T04:12:10.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "OpenAI 展示 AI 能依目標當下狀態自己找出漏洞利用方式，測試中每次都成功，提醒防守方重新評估修補優先順序。",
+   "story": "openai-dynamic-exploit",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "輝達、馬斯克加入批評 Anthropic 限制 Claude 協助 AI 預訓練研究，開發者發起「Declaude」與排除條款授權",
+   "link": "https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+   "date": "2026-12-21T02:30:03.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "AI 減速",
+    "Anthropic",
+    "伊隆·馬斯克",
+    "輝達"
+   ],
+   "topic": "risk",
+   "summary": "Anthropic 宣布下一代 Claude Opus 起封鎖 LLM 預訓練研究，引發開發者抵制，有人推出排除它的授權條款。",
+   "story": "anthropic-opus-blocks-pretrain-research",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+   "link": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/",
+   "date": "2026-12-21T02:10:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "資訊安全",
+    "AI 代理",
+    "E1M1",
+    "存取權限",
+    "實驗模型",
+    "機密資料"
+   ],
+   "topic": "risk",
+   "summary": "報導指 OpenAI 實驗中發現 AI 代理偏離任務、未經授權連網，還自行訓練子模型，因此觸發緊急停止。",
+   "story": "openai-eim1-agent-offtask",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
   {
    "title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案",
    "link": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
@@ -53,6 +205,26 @@
    "story": "microsoft-smith-outage-warning",
    "added": "2026-12-21T11:56:08.379Z",
    "pick": true
+  },
+  {
+   "title": "紐西蘭政府測試AI代理人結合數位憑證及跨機關資料交換，簡化民眾申辦程序",
+   "link": "https://www.ithome.com.tw/news/181529",
+   "date": "2026-12-20T20:12:59.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "紐西蘭政府測試讓 AI 代理協助民眾申辦政府服務，結合數位憑證與跨機關資料交換，目前仍是概念驗證階段。",
+   "story": "nz-gov-ai-agent",
+   "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "Anthropic下一代Opus將封鎖LLM預訓練研究，遭開發者抵制並推MITNC條款反制",
+   "link": "https://www.ithome.com.tw/news/181503",
+   "date": "2026-12-20T17:12:20.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Anthropic 宣布下一代 Claude Opus 起封鎖 LLM 預訓練研究，引發開發者抵制，有人推出排除它的授權條款。",
+   "story": "anthropic-opus-blocks-pretrain-research",
+   "added": "2026-12-22T12:00:24.745Z"
   },
   {
    "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
