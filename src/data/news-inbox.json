@@ -1,9 +1,447 @@
 {
- "updatedAt": "2026-12-23T01:51:27.544Z",
+ "updatedAt": "2026-12-23T16:04:21.943Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "Claude Code 之父宣告邁入軟體奇點，團隊以目標取代長期產品藍圖",
+   "link": "https://technews.tw/2026/12/23/entering-the-software-singularity/",
+   "date": "2026-12-23T11:09:02.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "軟體、系統",
+    "Anthropic",
+    "Boris Cherny",
+    "Claude Code"
+   ]
+  },
+  {
+   "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
+   "link": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
+   "date": "2026-12-23T10:10:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際貿易",
+    "國際金融",
+    "財經",
+    "零組件",
+    "AI 供應鏈",
+    "傳產",
+    "台美貿易協定"
+   ]
+  },
+  {
+   "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
+   "link": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+   "date": "2026-12-23T10:00:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "AI 模型",
+    "GPT-5.6 Sol",
+    "GPT-6.2 Sol",
+    "付費用戶",
+    "資料匯出"
+   ]
+  },
+  {
+   "title": "OpenAI 升級 Office 增益集，ChatGPT 對話跨 Word、Excel、PowerPoint 無縫接續",
+   "link": "https://technews.tw/2026/12/23/continue-your-analysis-across-chatgpt-and-office/",
+   "date": "2026-12-23T08:44:14.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "Microsoft",
+    "Excel",
+    "OpenAI",
+    "PowerPoint",
+    "Word"
+   ]
+  },
+  {
+   "title": "資安專家在系統裡埋《俄羅斯方塊》當誘餌，竟讓駭客 AI 沉迷遊戲到忘記任務，甚至轉方塊轉了 4003 次！",
+   "link": "https://www.techbang.com/posts/135901-tetris-nethack-decoys-stop-ai-hackers",
+   "date": "2026-12-23T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "99 美元的 iPhone 手機殼內建 AI 助理，Jarvis 能替你回訊息、操作 App",
+   "link": "https://ccc.technews.tw/2026/12/23/siri-has-a-new-rival-and-its-built-into-a-99-iphone-case/",
+   "date": "2026-12-23T08:20:55.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "3C周邊",
+    "AI 人工智慧",
+    "iPhone",
+    "手機",
+    "科技趣聞",
+    "AI 助理",
+    "Jarvis",
+    "手機殼"
+   ]
+  },
+  {
+   "title": "OpenAI 首款 AI 硬體曝光！無螢幕圓環設計搭環境感測，預計 2027 年初登場",
+   "link": "https://www.techbang.com/posts/135849-openai-first-ai-hardware-ring-2027",
+   "date": "2026-12-23T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "2027 年企業不僅要防駭客、防深偽，還得防 AI 宿醉？",
+   "link": "https://infosecu.technews.tw/2026/12/23/check-point-2027-cybersecurity-forecast/",
+   "date": "2026-12-23T06:41:17.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "財經",
+    "資訊安全",
+    "AI 供應鏈",
+    "AI 宿醉",
+    "PQC",
+    "企業資安",
+    "後量子密碼"
+   ]
+  },
+  {
+   "title": "SK 海力士前進矽谷設 AI 測試平台，導入輝達、AMD 晶片搶攻客製化 HBM",
+   "link": "https://technews.tw/2026/12/23/sk-hynix-ai-testing-platform-silicon-valley/",
+   "date": "2026-12-23T06:40:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "半導體",
+    "國際貿易",
+    "晶片",
+    "記憶體",
+    "AI 系統",
+    "HBM"
+   ]
+  },
+  {
+   "title": "美中 AI 競賽，傳美 CIA 向 OpenAI 等頂尖業者分享情資",
+   "link": "https://infosecu.technews.tw/2026/12/23/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china/",
+   "date": "2026-12-23T06:30:57.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "資訊安全",
+    "AI 產業",
+    "Anthropic",
+    "CIA",
+    "美國中情局",
+    "黃仁勳"
+   ]
+  },
+  {
+   "title": "年度5大機王PK實測！iPhone 18 Pro Max vs 三星 S26 Ultra，2億畫素長焦與AI背螢幕誰更強？",
+   "link": "https://www.techbang.com/posts/135781-2026-flagship-smartphone-showdown",
+   "date": "2026-12-23T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "川普拒立 AI 新法，白宮：開發商須對自身產品傷害負責",
+   "link": "https://infosecu.technews.tw/2026/12/23/trump-refuses-new-ai-laws-white-house-developers-responsible-harm/",
+   "date": "2026-12-23T06:20:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "資訊安全",
+    "AI 代理",
+    "AI 巨頭",
+    "AI 法規",
+    "AI 監管",
+    "川普"
+   ]
+  },
+  {
+   "title": "AI寫程式總是出錯？OpenAI技術大咖教你最強「五步開發法」，別再只會丟一句話給AI代理了",
+   "link": "https://www.techbang.com/posts/135805-ex-claude-dev-openai-ai-agent-5-steps",
+   "date": "2026-12-23T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 網攻激增＋量子運算威脅 資安成重點產業",
+   "link": "https://infosecu.technews.tw/2026/12/23/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks/",
+   "date": "2026-12-23T05:45:36.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PQC",
+    "資訊安全",
+    "量子電腦",
+    "AI 投資",
+    "後量子密碼",
+    "資安產業",
+    "量子運算"
+   ]
+  },
+  {
+   "title": "Gemini 也有年度回顧！Google 公開 70 個 AI 實用技巧與提示詞，從寫履歷、即時翻譯到跨裝置代理全攻略",
+   "link": "https://www.techbang.com/posts/135991-google-gemini-70-ai-tips-and-prompts",
+   "date": "2026-12-23T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "商務筆電規格不將就！Acer TravelMate P4 14 AI 換上 Intel Core Ultra 系列 3 處理器搭配 2.8K 顯示器，使用體驗再升級",
+   "link": "https://www.techbang.com/posts/135998-acer-travelmate-p4-14-ai-intel-core-ultra-3-2k",
+   "date": "2026-12-23T05:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "調研：2035 年全球實體 AI 裝置出貨量將突破 3,500 萬台",
+   "link": "https://technews.tw/2026/12/23/2027-ces-robot-physical-ai/",
+   "date": "2026-12-23T04:46:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "機器人",
+    "CES 2027",
+    "人型機器人",
+    "實體 AI"
+   ]
+  },
+  {
+   "title": "AI 攻擊讓資安業者接案塞車，Bloomberg 點名台灣 TeamT5 已婉拒部分新客戶",
+   "link": "https://www.inside.com.tw/article/43238-ai-attacks-incident-response-firms-turn-away-clients-teamt5-palo-alto-levelblue-bloomberg",
+   "date": "2026-12-23T04:15:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "資安",
+    "人工智慧",
+    "TeamT5"
+   ]
+  },
+  {
+   "title": "Vals AI利用大型語言模型直接設計小型模型，省略傳統訓練程序",
+   "link": "https://www.ithome.com.tw/news/181607",
+   "date": "2026-12-23T04:12:15.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Google Cloud 文章稱 AI 搜尋讓更少人點進網站，Google 刪文致歉",
+   "link": "https://www.inside.com.tw/article/43237-google-cloud-ai-search-fewer-clicks-blog-deleted",
+   "date": "2026-12-23T03:49:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "Google",
+    "人工智慧",
+    "網站",
+    "流量",
+    "Google Cloud",
+    "AI 搜尋",
+    "Google Zero"
+   ]
+  },
+  {
+   "title": "Google DeepMind 推內建「安全監督代理」，執行前即時把關防範提示詞注入",
+   "link": "https://infosecu.technews.tw/2026/12/23/intel-ceo-lip-bu-tan-son-found-venture-capital/",
+   "date": "2026-12-23T03:20:21.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Google",
+    "資訊安全",
+    "AI 代理",
+    "Google DeepMind",
+    "安全監督",
+    "提示詞注入"
+   ]
+  },
+  {
+   "title": "71%受訪CEO盼1到3年看見AI投資回報，企業怎麼算這筆帳？",
+   "link": "https://www.ithome.com.tw/news/181600",
+   "date": "2026-12-23T03:12:21.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "蘋果繼隱形浮水印後再升級，iOS 27.3 為 AI 影像加上可驗證數位簽章",
+   "link": "https://technews.tw/2026/12/23/ios-27-3-digital-id-photos-ai-editing-transparency/",
+   "date": "2026-12-23T03:10:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Apple",
+    "iOS",
+    "iPhone",
+    "軟體、系統",
+    "AI 內容",
+    "iOS 27.3",
+    "SynthID"
+   ]
+  },
+  {
+   "title": "Scale AI 共同創辦人 Lucy Guo 推出 GiveSpree 平台，聖誕節前每天實現陌生人願望",
+   "link": "https://www.inside.com.tw/article/43234-lucy-guo-givespree-grant-strangers-christmas-wishes-daily-no-fee-scale-ai-passes",
+   "date": "2026-12-23T03:09:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "行銷",
+    "Scale AI"
+   ]
+  },
+  {
+   "title": "比爾蓋茲：駭客取得更強 AI 工具，未來一年重大網路攻擊恐每週上演",
+   "link": "https://infosecu.technews.tw/2026/12/23/bill-gates-says-we-are-pretty-much-screwed-from-here-on-out/",
+   "date": "2026-12-23T03:05:53.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "資訊安全",
+    "AI 工具",
+    "微軟",
+    "比爾蓋茲",
+    "網路攻擊",
+    "駭客"
+   ]
+  },
+  {
+   "title": "三星CES 2027將發表全新AI廚電系列！內建攝影機自動盤點冰箱食材，電磁爐還能偵測沸騰自動轉小火",
+   "link": "https://www.techbang.com/posts/135868-samsung-ces-2027-ai-kitchen-appliances",
+   "date": "2026-12-23T03:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "中國 AI 業者調整模型架構以配合華為昇騰晶片，MiniMax 受惠股價激升",
+   "link": "https://finance.technews.tw/2026/12/23/chinas-ai-startups-adapt-as-us-curbs-limit-access-to-nvidia-chips/",
+   "date": "2026-12-23T02:50:39.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "中國觀察",
+    "晶片",
+    "科技政策",
+    "金融政策",
+    "MiniMax",
+    "昇騰",
+    "現代化出口管制法案"
+   ]
+  },
+  {
+   "title": "AI 技能排行榜也能造假，近萬個惡意技能鎖定 Windows 用戶",
+   "link": "https://infosecu.technews.tw/2026/12/23/faje-ai-skills-tool/",
+   "date": "2026-12-23T02:49:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Windows",
+    "資訊安全",
+    "AI 代理",
+    "AI 技能",
+    "skills.sh",
+    "駭客"
+   ]
+  },
+  {
+   "title": "Pat Gelsinger 籲美國全面升級 AI 出口管制，力推三道防線缺一不可",
+   "link": "https://technews.tw/2026/12/23/pat-gelsinger-urges-u-s-to-fully-upgrade-ai-export-controls/",
+   "date": "2026-12-23T02:30:08.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "中國觀察",
+    "半導體",
+    "晶片",
+    "材料、設備",
+    "零組件",
+    "Pat Gelsinger",
+    "人工智慧"
+   ]
+  },
+  {
+   "title": "AI教父辛頓警告銀行可能被AI癱瘓，他自爆把錢存三家銀行防身！",
+   "link": "https://www.techbang.com/posts/135825-hinton-warns-ai-threat-to-banks",
+   "date": "2026-12-23T02:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
+   "link": "https://infosecu.technews.tw/2026/12/23/study-warns-anthropic-ai-agents-out-of-control-hard-to-detect/",
+   "date": "2026-12-23T02:20:49.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "資訊安全",
+    "AI 代理",
+    "AI 監督",
+    "Anthropic",
+    "安全控管"
+   ]
+  },
+  {
+   "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+   "link": "https://www.ithome.com.tw/news/181599",
+   "date": "2026-12-23T02:12:53.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+   "link": "https://www.ithome.com.tw/news/181598",
+   "date": "2026-12-23T02:12:13.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "黃仁勳再喊美國晶片稱霸全球，盼 AI 技術市占高達九成",
+   "link": "https://technews.tw/2026/12/23/jensen-huang-us-chip-supremacy-ai-market-share-90-percent/",
+   "date": "2026-12-23T02:00:05.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "半導體",
+    "國際貿易",
+    "晶片",
+    "太空 AI",
+    "晶片出口管制",
+    "資料中心"
+   ]
+  },
+  {
+   "title": "Gemini 網頁版開始合併 Chat 與 Task 模式，不必再手動切換，由 Gemini 自己判斷怎麼處理",
+   "link": "https://www.inside.com.tw/article/43231-google-gemini-web-merge-chat-task-modes-no-manual-switch",
+   "date": "2026-12-23T01:58:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "ChatGPT",
+    "Gemini"
+   ]
+  },
   {
    "title": "微軟CEO誇讚用11人團隊打造Copilot Cowork，遭前顧問開酸：根本是拿別人的來改",
    "link": "https://www.techbang.com/posts/135977-microsoft-copilot-cowork-11-person-team-truth",
@@ -75,6 +513,12 @@
    ]
   },
   {
+   "title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手，明年底釋出第一版InsurLLM",
+   "link": "https://www.ithome.com.tw/news/181629",
+   "date": "2026-12-23T00:12:47.000Z",
+   "source": "iThome"
+  },
+  {
    "title": "AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型",
    "link": "https://www.ithome.com.tw/news/181488",
    "date": "2026-12-23T00:12:00.000Z",
@@ -111,6 +555,30 @@
     "賽車遊戲",
     "遊戲開發"
    ]
+  },
+  {
+   "title": "OpenRouter新增零資料留存驗證機制，持續檢測1,436個AI推論端點",
+   "link": "https://www.ithome.com.tw/news/181623",
+   "date": "2026-12-22T21:12:30.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "國內AI綠領工作機會年增71.2％，電子資訊、軟體及半導體業人才需求居各產業之首",
+   "link": "https://www.ithome.com.tw/news/181621",
+   "date": "2026-12-22T19:12:37.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證",
+   "link": "https://www.ithome.com.tw/news/181614",
+   "date": "2026-12-22T18:12:39.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
+   "link": "https://www.ithome.com.tw/news/181584",
+   "date": "2026-12-22T17:12:06.000Z",
+   "source": "iThome"
   },
   {
    "title": "Google 推出 Antigravity 手機版，iOS 與 Android 可管理 AI 代理，Remote Agents 同步開放",
