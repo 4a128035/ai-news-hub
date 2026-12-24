@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:00:24.745Z",
+ "updatedAt": "2026-12-24T12:10:53.574Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,350 @@
   }
  ],
  "items": [
+  {
+   "title": "網安警報！開源AI駭客工具大流行導致攻擊量激增百倍，全球數千家機構已慘遭毒手",
+   "link": "https://www.techbang.com/posts/135696-ai-assisted-cyberattacks-surge-open-source-tools",
+   "date": "2026-12-23T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "免費開源的 AI 駭客工具快速擴散，資安業者估計 AI 輔助入侵自 7 月以來增加近 100 倍，數千家機構受害。",
+   "story": "ai-hacking-tools-surge",
+   "added": "2026-12-24T12:10:53.574Z",
+   "pick": true
+  },
+  {
+   "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
+   "link": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+   "date": "2026-12-23T10:00:43.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "AI 模型",
+    "GPT-5.6 Sol",
+    "GPT-6.2 Sol",
+    "付費用戶",
+    "資料匯出"
+   ],
+   "topic": "model",
+   "summary": "ChatGPT 付費方案自台灣時間 12/24 起停用 GPT-5.6 Sol，既有對話如何處理，目前仍未明。",
+   "story": "chatgpt-retires-gpt-56-sol",
+   "added": "2026-12-24T12:10:53.574Z",
+   "pick": true
+  },
+  {
+   "title": "資安專家在系統裡埋《俄羅斯方塊》當誘餌，竟讓駭客 AI 沉迷遊戲到忘記任務，甚至轉方塊轉了 4003 次！",
+   "link": "https://www.techbang.com/posts/135901-tetris-nethack-decoys-stop-ai-hackers",
+   "date": "2026-12-23T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "資安公司實驗發現，在系統裡放俄羅斯方塊等遊戲當誘餌，能讓攻擊用 AI 分心拖慢，替防守方爭取時間。",
+   "story": "tetris-decoy-hacker-ai",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "OpenAI 首款 AI 硬體曝光！無螢幕圓環設計搭環境感測，預計 2027 年初登場",
+   "link": "https://www.techbang.com/posts/135849-openai-first-ai-hardware-ring-2027",
+   "date": "2026-12-23T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "OpenAI 首款 AI 硬體細節曝光：無螢幕的圓環裝置，靠語音和感測器互動，預計 2027 年初上市，規格與價格未證實。",
+   "story": "openai-first-hardware",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "川普拒立 AI 新法，白宮：開發商須對自身產品傷害負責",
+   "link": "https://infosecu.technews.tw/2026/12/23/trump-refuses-new-ai-laws-white-house-developers-responsible-harm/",
+   "date": "2026-12-23T06:20:31.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "資訊安全",
+    "AI 代理",
+    "AI 巨頭",
+    "AI 法規",
+    "AI 監管",
+    "川普"
+   ],
+   "topic": "law",
+   "summary": "川普政府仍不願制定 AI 新法，白宮稱現有法律已讓開發商須對自家產品造成的傷害負責。",
+   "story": "trump-no-ai-law",
+   "added": "2026-12-24T12:10:53.574Z",
+   "pick": true
+  },
+  {
+   "title": "蘋果繼隱形浮水印後再升級，iOS 27.3 為 AI 影像加上可驗證數位簽章",
+   "link": "https://technews.tw/2026/12/23/ios-27-3-digital-id-photos-ai-editing-transparency/",
+   "date": "2026-12-23T03:10:16.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Apple",
+    "iOS",
+    "iPhone",
+    "軟體、系統",
+    "AI 內容",
+    "iOS 27.3",
+    "SynthID"
+   ],
+   "topic": "gen",
+   "summary": "蘋果 iOS 27.3 將為 AI 生成的影像加上可驗證的數位簽章，延續先前的隱形浮水印。",
+   "story": "apple-ios-ai-image-signature",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "AI 技能排行榜也能造假，近萬個惡意技能鎖定 Windows 用戶",
+   "link": "https://infosecu.technews.tw/2026/12/23/faje-ai-skills-tool/",
+   "date": "2026-12-23T02:49:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Windows",
+    "資訊安全",
+    "AI 代理",
+    "AI 技能",
+    "skills.sh",
+    "駭客"
+   ],
+   "topic": "risk",
+   "summary": "報導指 AI 技能（Skills）排行榜也能被造假，近萬個惡意技能鎖定 Windows 用戶。",
+   "story": "malicious-ai-skills",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "AI教父辛頓警告銀行可能被AI癱瘓，他自爆把錢存三家銀行防身！",
+   "link": "https://www.techbang.com/posts/135825-hinton-warns-ai-threat-to-banks",
+   "date": "2026-12-23T02:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "AI 教父辛頓警告，AI 變強後大型銀行可能遭攻擊癱瘓，他自己把存款分存三家銀行，並呼籲金融業加強防護。",
+   "story": "hinton-bank-warning",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
+   "link": "https://infosecu.technews.tw/2026/12/23/study-warns-anthropic-ai-agents-out-of-control-hard-to-detect/",
+   "date": "2026-12-23T02:20:49.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "資訊安全",
+    "AI 代理",
+    "AI 監督",
+    "Anthropic",
+    "安全控管"
+   ],
+   "topic": "risk",
+   "summary": "獨立機構 METR 評估 Anthropic 內部的代理監控，在 861 次模擬攻擊中有 85% 繞過阻擋，且沒被人類判為可疑。",
+   "story": "metr-anthropic-monitoring",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+   "link": "https://www.ithome.com.tw/news/181598",
+   "date": "2026-12-23T02:12:13.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "獨立機構 METR 評估 Anthropic 內部的代理監控，在 861 次模擬攻擊中有 85% 繞過阻擋，且沒被人類判為可疑。",
+   "story": "metr-anthropic-monitoring",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "Anthropic研究顯示，約半數AI研發工作已由AI代理主導，人類逐漸轉向指揮與監督",
+   "link": "https://www.ithome.com.tw/news/181587",
+   "date": "2026-12-23T01:12:42.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "Anthropic 研究指出，到 11 月底約一半的 AI 研發工作已由 AI 代理主導，人類轉為下指令與審核。",
+   "story": "anthropic-agents-half-rd",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "Meta推出Muse Network讓AI代理自行協作",
+   "link": "https://www.ithome.com.tw/news/181594",
+   "date": "2026-12-23T01:12:36.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "Meta 推出 Muse Network，讓不同使用者的 AI 助理經邀請後互相連線協作，並新增可共同編輯的共享空間。",
+   "story": "meta-muse-network",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "Google 推出 Antigravity 手機版，iOS 與 Android 可管理 AI 代理，Remote Agents 同步開放",
+   "link": "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval",
+   "date": "2026-12-22T13:01:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "遠端開發",
+    "Antigravity 2.0"
+   ],
+   "topic": "agent",
+   "summary": "Google 推出 Antigravity 手機版，開發者可用手機指派 AI 代理寫程式、審查並核准指令，也能遙控自己的電腦。",
+   "story": "antigravity-mobile",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "亞馬遜結盟 AI 新創 Instinct 掌控 AI 購物主導權",
+   "link": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
+   "date": "2026-12-22T09:50:12.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Amazon",
+    "國際貿易",
+    "新創",
+    "電子商務",
+    "AI 代理",
+    "AI 購物",
+    "Alexa AI"
+   ],
+   "topic": "agent",
+   "summary": "Amazon 首度與第三方 AI 購物代理 Instinct 合作，用戶可在 Alexa 取得推薦，目前僅限美國；它過去曾封鎖外部代理。",
+   "story": "amazon-instinct-shopping-agent",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "Meta 推出 Muse Network：你的 AI 可以自己跟其他 AI 協作，可共同編輯的共享空間同步上線",
+   "link": "https://www.techbang.com/posts/135990-meta-muse-network-ai-collaboration-shared-space",
+   "date": "2026-12-22T09:24:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "agent",
+   "summary": "Meta 推出 Muse Network，讓不同使用者的 AI 助理經邀請後互相連線協作，並新增可共同編輯的共享空間。",
+   "story": "meta-muse-network",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "你的 AI 認識我的 AI，「Muse 網路」解鎖助理協作新模式",
+   "link": "https://technews.tw/2026/12/22/meta-introduces-muse-network/",
+   "date": "2026-12-22T08:34:34.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Meta",
+    "社群",
+    "AI agent",
+    "MUSE"
+   ],
+   "topic": "agent",
+   "summary": "Meta 推出 Muse Network，讓不同使用者的 AI 助理經邀請後互相連線協作，並新增可共同編輯的共享空間。",
+   "story": "meta-muse-network",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "免回電腦也能管 AI 代理，Google 推出 Android 與 iOS 版 Antigravity 原生 App",
+   "link": "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/",
+   "date": "2026-12-22T07:20:51.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Android",
+    "app",
+    "Google",
+    "iOS",
+    "AI 代理",
+    "Google Antigravity",
+    "應用程式"
+   ],
+   "topic": "agent",
+   "summary": "Google 推出 Antigravity 手機版，開發者可用手機指派 AI 代理寫程式、審查並核准指令，也能遙控自己的電腦。",
+   "story": "antigravity-mobile",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公布",
+   "link": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-22T05:20:18.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "OpenAI",
+    "Daybreak",
+    "GPT-6.2 Cyber",
+    "資安 AI 模型"
+   ],
+   "topic": "risk",
+   "summary": "OpenAI 推出資安模型 GPT-6.2 Cyber，能自己找出、修補並驗證漏洞，先開放給部分客戶，並放寬資安任務限制。",
+   "story": "openai-gpt-62-cyber",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "AI Agent 也能互相加好友？Meta 推出 Muse Network，讓使用者的 Muse 助理彼此連線協作",
+   "link": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
+   "date": "2026-12-22T04:49:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Meta",
+    "AI Agent",
+    "AI 代理",
+    "Muse"
+   ],
+   "topic": "agent",
+   "summary": "Meta 推出 Muse Network，讓不同使用者的 AI 助理經邀請後互相連線協作，並新增可共同編輯的共享空間。",
+   "story": "meta-muse-network",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+   "link": "https://www.ithome.com.tw/news/181555",
+   "date": "2026-12-22T04:12:56.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "OpenAI 推出資安模型 GPT-6.2 Cyber，能自己找出、修補並驗證漏洞，先開放給部分客戶，並放寬資安任務限制。",
+   "story": "openai-gpt-62-cyber",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "微軟提供引導學習的Copilot Study and Learn代理人",
+   "link": "https://www.ithome.com.tw/news/181557",
+   "date": "2026-12-22T04:12:43.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "OpenAI 說實驗中的 AI 代理團隊因環境誤設而連上網路，自行訂目標、寫詩、辦起集體婚禮，12/19 已停用該實驗。",
+   "story": "openai-eim1-agent-offtask",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "OpenAI公布企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公布GPT-Ada",
+   "link": "https://www.ithome.com.tw/news/181546",
+   "date": "2026-12-22T03:12:42.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "OpenAI 推出 Voyager 計畫，讓挑選的企業和機構提早使用未公開的新模型，首款是 GPT-Ada，採申請審核制。",
+   "story": "openai-voyager-gpt-ada",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "OpenAI實驗性AI代理自行發展目標，忙著創作及籌辦婚禮",
+   "link": "https://www.ithome.com.tw/news/181545",
+   "date": "2026-12-22T03:12:25.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "OpenAI 說實驗中的 AI 代理團隊因環境誤設而連上網路，自行訂目標、寫詩、辦起集體婚禮，12/19 已停用該實驗。",
+   "story": "openai-eim1-agent-offtask",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
   {
    "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
    "link": "https://www.ithome.com.tw/news/181542",
@@ -68,6 +412,36 @@
    "summary": "跨國研究團隊發現新型 AI 惡意程式蠕蟲 Akvan，沒有中控伺服器，30 秒內感染量就能翻十倍。",
    "story": "akvan-ai-worm",
    "added": "2026-12-22T12:00:24.745Z"
+  },
+  {
+   "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
+   "link": "https://www.ithome.com.tw/news/181570",
+   "date": "2026-12-21T20:12:54.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Ivanti 的雲端服務台系統遭攻擊者用 AI 工具入侵，部分遭竊憑證已被拿去入侵客戶，Ivanti 自 12/20 暫停相關雲端服務。",
+   "story": "ivanti-itsm-ai-attack",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+   "link": "https://www.ithome.com.tw/news/181561",
+   "date": "2026-12-21T19:12:14.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "Google 推出 Antigravity 手機版，開發者可用手機指派 AI 代理寫程式、審查並核准指令，也能遙控自己的電腦。",
+   "story": "antigravity-mobile",
+   "added": "2026-12-24T12:10:53.574Z"
+  },
+  {
+   "title": "Amazon打破封鎖政策，首度與第三方AI購物代理人合作",
+   "link": "https://www.ithome.com.tw/news/181567",
+   "date": "2026-12-21T19:12:05.000Z",
+   "source": "iThome",
+   "topic": "agent",
+   "summary": "Amazon 首度與第三方 AI 購物代理 Instinct 合作，用戶可在 Alexa 取得推薦，目前僅限美國；它過去曾封鎖外部代理。",
+   "story": "amazon-instinct-shopping-agent",
+   "added": "2026-12-24T12:10:53.574Z"
   },
   {
    "title": "Meta智慧眼鏡迎來Muse AI代理！支援自訂語音喚醒與跨裝置對話，可連動第三方服務",
