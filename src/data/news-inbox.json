@@ -1,9 +1,415 @@
 {
- "updatedAt": "2026-12-24T02:01:52.497Z",
+ "updatedAt": "2026-12-24T15:58:40.324Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "Claude Code 怎麼用更有效率？Boris Cherny 親授 12 項實戰技巧",
+   "link": "https://technews.tw/2026/12/24/boris-cherny-s-tips-for-using-claude-code-in-2026/",
+   "date": "2026-12-24T09:29:24.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "Boris Cherny",
+    "Claude Code"
+   ]
+  },
+  {
+   "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
+   "link": "https://www.inside.com.tw/article/43252-PGi%20AI%20Agent",
+   "date": "2026-12-24T09:00:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "品牌",
+    "製造業",
+    "資料治理",
+    "AI Agent",
+    "AI治理",
+    "雙層語意層"
+   ]
+  },
+  {
+   "title": "專訪 AIGC 視覺藝創聯盟創辦人林思翰：AI 時代如何讓腦中創意零時差落地！ft. TravelMate P6 14 AI",
+   "link": "https://www.techbang.com/posts/136100-interview-hans-lin-aigc-travelmate-p6-14-ai",
+   "date": "2026-12-24T09:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "採訪"
+   ]
+  },
+  {
+   "title": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
+   "link": "https://finance.technews.tw/2026/12/24/observation-indicators/",
+   "date": "2026-12-24T08:47:11.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "證券",
+    "財經",
+    "台股",
+    "國泰證期",
+    "聯準會"
+   ]
+  },
+  {
+   "title": "數發部徵求出版社無償提供 AI 訓練語料惹議，出版界要求付費，授權範圍成另一道門檻",
+   "link": "https://www.inside.com.tw/article/43249-moda-sovereign-ai-corpus-publishers-free-licensing-dispute-copyright-act-article-37-newsweek-openai",
+   "date": "2026-12-24T08:16:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "科技政策與法律",
+    "人工智慧",
+    "台灣",
+    "出版",
+    "著作權",
+    "主權 AI"
+   ]
+  },
+  {
+   "title": "日企祭出 AI 時代「刀狩令」，員工擅自動手工作就扣考績",
+   "link": "https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/",
+   "date": "2026-12-24T08:10:05.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "公司治理",
+    "職場",
+    "AI 人資",
+    "AI 作業",
+    "MetaReal",
+    "人力縮減"
+   ]
+  },
+  {
+   "title": "Intel Mac 用戶注意！ChatGPT 桌機版將停止支援舊款 Mac，既有用戶仍可開但不再保證修復",
+   "link": "https://www.techbang.com/posts/136004-chatgpt-desktop-ends-intel-mac-support",
+   "date": "2026-12-24T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Claude Code 創造者 Boris Cherny 公開最新用法，95% 的工作改在 Projects 進行、整天跑在雲端",
+   "link": "https://www.inside.com.tw/article/43247-claude-code-boris-cherny-12-habits-projects-cloud-auto-mode-verify-routines",
+   "date": "2026-12-24T07:07:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "開發者",
+    "人工智慧",
+    "Anthropic",
+    "職場",
+    "AI",
+    "AI 代理人",
+    "Claude Code"
+   ]
+  },
+  {
+   "title": "四大券商 AI 工具 2026 年吸引逾 200 萬名客戶採用，交易更頻繁但因果與報酬仍未明",
+   "link": "https://finance.technews.tw/2026/12/24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom/",
+   "date": "2026-12-24T06:20:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "理財",
+    "財經",
+    "AI 代理",
+    "AI 工具",
+    "AI 聊天機器人",
+    "散戶"
+   ]
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（8）】：Vibe Code實戰，透過AI撰寫實用小程式",
+   "link": "https://www.techbang.com/posts/135999-vibe-code-ai-programming",
+   "date": "2026-12-24T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AMD 聯手 Panmnesia 探索跨機櫃 CXL 3.2 記憶體池化，以開放標準突破 AI 算力瓶頸",
+   "link": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/",
+   "date": "2026-12-24T05:40:37.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "伺服器",
+    "國際貿易",
+    "晶片",
+    "處理器",
+    "記憶體",
+    "AI 負載",
+    "AMD"
+   ]
+  },
+  {
+   "title": "2027 台北電玩展陣容公開：日系大廠集結、Ubisoft 回歸、逾 340 款獨立遊戲與 AI 論壇登場",
+   "link": "https://www.techbang.com/posts/135994-2027-taipei-game-show-lineup-ubisoft-ai-forum",
+   "date": "2026-12-24T05:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
+   "link": "https://technews.tw/2026/12/24/openai-proposes-a-federal-agency-to-address-ai-risks-and-expand-access-to-the-technology/",
+   "date": "2026-12-24T05:14:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "科技政策",
+    "Sam Altman",
+    "美國"
+   ]
+  },
+  {
+   "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元",
+   "link": "https://www.ithome.com.tw/news/181645",
+   "date": "2026-12-24T04:12:59.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻",
+   "link": "https://www.ithome.com.tw/news/181642",
+   "date": "2026-12-24T04:12:55.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
+   "link": "https://www.ithome.com.tw/news/181641",
+   "date": "2026-12-24T04:12:37.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
+   "link": "https://www.ithome.com.tw/news/181640",
+   "date": "2026-12-24T04:12:23.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
+   "link": "https://www.ithome.com.tw/news/181647",
+   "date": "2026-12-24T04:12:09.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "SK 海力士宣布 2027 年投資 100 億美元，布局 AI 與半導體",
+   "link": "https://technews.tw/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
+   "date": "2026-12-24T03:35:57.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "半導體",
+    "晶片",
+    "記憶體",
+    "AI 資料中心",
+    "HBM",
+    "SK 海力士"
+   ]
+  },
+  {
+   "title": "Mistral 成立 AI 科學研究團隊 Discovery，攜手研究機構開發開放模型",
+   "link": "https://www.inside.com.tw/article/43244-mistral-discovery-ai-science-research-team-open-models-cern-asml",
+   "date": "2026-12-24T03:35:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "科學",
+    "CERN",
+    "Mistral",
+    "開放權重"
+   ]
+  },
+  {
+   "title": "前有 EDA 大廠加速導入、後有 OpenAI 新模型參戰！晶片前端設計成最新 AI 受害者",
+   "link": "https://technews.tw/2026/12/24/ai-agent-eda-cadenc-synopsys-siemens-eda/",
+   "date": "2026-12-24T03:29:28.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IC 設計",
+    "晶片",
+    "AI 代理",
+    "Cadence",
+    "EDA",
+    "新思科技",
+    "西門子 EDA"
+   ]
+  },
+  {
+   "title": "奧特曼砸逾 4.5 億元擴建加州莊園，OpenAI 駁末日避難說「純屬臆測」",
+   "link": "https://finance.technews.tw/2026/12/24/sam-altman-napa-estate-silicon-valley-bunker-trend/",
+   "date": "2026-12-24T03:20:51.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "名人談",
+    "國際觀察",
+    "房地產",
+    "AI 末日",
+    "Sam Altman",
+    "私人莊園"
+   ]
+  },
+  {
+   "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+   "link": "https://www.ithome.com.tw/news/181638",
+   "date": "2026-12-24T03:12:13.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI、PQC 題材推升資安股、股價逆勢大漲，外資卻大舉賣超",
+   "link": "https://finance.technews.tw/2026/12/24/ai-pqc-cybersecurity-stocks/",
+   "date": "2026-12-24T03:03:11.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PQC",
+    "財經",
+    "AI",
+    "資安股"
+   ]
+  },
+  {
+   "title": "Gemini 突然說起外星語？詭異怪聲嚇壞使用者",
+   "link": "https://technews.tw/2026/12/24/gemini-creeps-out-some-users-by-responding-with-unintelligible-sounds/",
+   "date": "2026-12-24T02:54:04.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "AI 語音對話"
+   ]
+  },
+  {
+   "title": "AI 代理恐破壞監督？Anthropic 仍獲唱多股價飆",
+   "link": "https://finance.technews.tw/2026/12/24/anthropic-wins-analyst-backing-as-shares-surge/",
+   "date": "2026-12-24T02:45:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "財經",
+    "AI 代理",
+    "Anthropic"
+   ]
+  },
+  {
+   "title": "Sony 公開「AI 預測按鍵」手把新專利，按到底前就觸發指令有望破解雲端串流延遲痛點",
+   "link": "https://ccc.technews.tw/2026/12/24/sony-ai-predictive-button-controller-patent/",
+   "date": "2026-12-24T02:40:49.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PlayStation",
+    "AI 手把",
+    "PS5",
+    "SONY",
+    "延遲",
+    "神經網路",
+    "線上學習"
+   ]
+  },
+  {
+   "title": "「將尖端 AI 視為超級武器！」Figma 執行長發長文警告：電網、金融停擺風險已超出可接受範圍",
+   "link": "https://infosecu.technews.tw/2026/12/24/figma-ceo-dylan-field-sees-a-high-risk-of-an-ai-catastrophe-in-2027/",
+   "date": "2026-12-24T02:20:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "資訊安全",
+    "AI 安全",
+    "Dylan Field",
+    "Figma"
+   ]
+  },
+  {
+   "title": "美歐逾130家航太國防供應鏈遭鎖定，駭客透過AI大規模掃描JFrog Artifactory伺服器",
+   "link": "https://www.ithome.com.tw/news/181637",
+   "date": "2026-12-24T02:12:30.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Cloudflare揭露AI自動化網攻激增，資安事件應變求助量暴增3,000%",
+   "link": "https://www.ithome.com.tw/news/181635",
+   "date": "2026-12-24T02:12:12.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "一個三星兩樣情！AI 晶片狂賺爽領 100% 績效獎金，手機部門僅 25% 引爆內部怨氣與停工",
+   "link": "https://technews.tw/2026/12/24/samsung-semiconductor-bonuses-trigger-internal-rivalry-slowdowns/",
+   "date": "2026-12-24T02:10:15.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Samsung",
+    "人力資源",
+    "半導體",
+    "晶片",
+    "三星",
+    "停工",
+    "分紅機制"
+   ]
+  },
+  {
+   "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
+   "link": "https://www.ithome.com.tw/news/181669",
+   "date": "2026-12-23T23:12:20.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略",
+   "link": "https://www.ithome.com.tw/news/181667",
+   "date": "2026-12-23T22:12:41.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "網站如何與使用者的AI Agent打交道？OpenAI用一次預約，拆解dot與WebMCP的協作方法",
+   "link": "https://www.ithome.com.tw/news/181663",
+   "date": "2026-12-23T22:12:19.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data",
+   "link": "https://www.ithome.com.tw/news/181657",
+   "date": "2026-12-23T20:12:28.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "OpenAI推出文字轉音訊模型，ChatGPT與Codex支援多層次立體聲混音",
+   "link": "https://www.ithome.com.tw/news/181651",
+   "date": "2026-12-23T19:12:30.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+   "link": "https://www.ithome.com.tw/news/181652",
+   "date": "2026-12-23T18:12:35.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費",
+   "link": "https://www.ithome.com.tw/news/181643",
+   "date": "2026-12-23T17:12:50.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "OpenAI籲美國成立聯邦AI監管機構，為超級智慧設定能力上限",
+   "link": "https://www.ithome.com.tw/news/181648",
+   "date": "2026-12-23T17:12:15.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
