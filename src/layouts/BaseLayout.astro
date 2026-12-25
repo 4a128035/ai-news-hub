@@ -30,14 +30,13 @@ const siteLinks = [
   { label: '關於', href: url('about/') }
 ]
 const path = Astro.url.pathname
-// The site has two sections that should feel separate: 新聞 (the default) and 課程.
+// The site has three sections that should feel separate: 新聞 (the default), 課程 and 台中歷史.
 // The second row of the top bar belongs to the current section.
 const inCourse = path.startsWith(url('course/'))
 const courseLinks = [
   { label: '全部課程', icon: 'course', href: url('course/') },
   ...courses.map(c => ({ label: c.title, icon: 'agent', href: url(`course/${c.id}/`) }))
 ]
-// 台中歷史 is a side section reached from the footer and 關於; its pages list the books instead of news topics.
 const inTaichung = path.startsWith(url('taichung/'))
 const bookLinks = [
   { label: '總覽', icon: 'book', href: url('taichung/') },
@@ -67,19 +66,20 @@ const tabs = inTaichung ? bookLinks : inCourse ? courseLinks : topicLinks
   <body class="min-h-dvh flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[var(--radius-btn)] focus:bg-surface focus:px-4 focus:py-2 focus:shadow-[var(--shadow-lift)]">跳到主要內容</a>
 
-    <!-- One dark glass bar, iThome style: site name, the news topics, then 更新紀錄／關於 and the theme switch.
-         Below 1280px the topics drop to their own row and scroll sideways. -->
-    <header class:list={['topbar sticky top-0 z-30 shadow-[var(--shadow-soft)]', { 'is-course': inCourse }]}>
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-2 px-4 sm:px-6 xl:flex-nowrap">
+    <!-- Dark glass bar in two rows: site name, 更新紀錄／關於 and the theme switch; then the section switch and
+         that section's tabs, which scroll sideways on narrow screens. -->
+    <header class:list={['topbar sticky top-0 z-30 shadow-[var(--shadow-soft)]', { 'is-course': inCourse, 'is-taichung': inTaichung }]}>
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-2 px-4 sm:px-6">
         <a href={url('')} class="flex h-14 flex-none items-center gap-2.5" aria-label={`${siteName}：回首頁`}>
           <Logo class="h-9 w-9 flex-none rounded-[10px] ring-1 ring-cyan-300/50 shadow-[0_0_12px_rgb(34_211_238/0.45)]" />
           <span class="text-lg font-extrabold tracking-tight">{siteName}</span>
         </a>
 
-        <div class="order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-2 border-t border-white/15 px-2 sm:-mx-6 sm:w-[calc(100%+3rem)] sm:px-4 xl:order-none xl:mx-0 xl:ml-4 xl:w-auto xl:min-w-0 xl:flex-1 xl:border-0 xl:px-0">
+        <div class="order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-2 border-t border-white/15 px-2 sm:-mx-6 sm:w-[calc(100%+3rem)] sm:px-4">
           <div class="section-switch" role="group" aria-label="網站區塊">
             <a href={url('')} aria-current={inCourse || inTaichung ? undefined : 'page'} class="section-pill">新聞</a>
-            <a href={url('course/')} aria-current={inCourse ? 'page' : undefined} class="section-pill is-course"><Icon name="course" class="text-[1.15em]" />課程</a>
+            <a href={url('course/')} aria-current={inCourse ? 'page' : undefined} class="section-pill is-course"><Icon name="course" class="text-[1.15em] max-sm:hidden" />課程</a>
+            <a href={url('taichung/')} aria-current={inTaichung ? 'page' : undefined} class="section-pill is-taichung"><Icon name="book" class="text-[1.15em] max-sm:hidden" />台中歷史</a>
           </div>
           <nav aria-label={inTaichung ? '台中歷史各冊' : inCourse ? '課程系列' : '新聞主題'} class="min-w-0 flex-1">
             <ul class="topic-tabs">
@@ -126,7 +126,6 @@ const tabs = inTaichung ? bookLinks : inCourse ? courseLinks : topicLinks
         </p>
         <ul class="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
           <li><a class="hover:text-ink" href={url('about/')}>關於本站</a></li>
-          <li><a class="hover:text-ink" href={url('taichung/')}>台中歷史</a></li>
           <li><a class="hover:text-ink" href="https://github.com/4a128035/ai-news-hub" rel="noopener noreferrer" target="_blank">GitHub</a></li>
         </ul>
       </div>
