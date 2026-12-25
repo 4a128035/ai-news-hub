@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import { books, bookSlug, bookUrl, volume } from '../../lib/taichung'
+import { url } from '../../lib/url'
+import '@fontsource/lxgw-wenkai-tc/700.css'
+import '../../styles/taichung.css'
+
+export function getStaticPaths() {
+  return books.map(b => ({ params: { book: bookSlug(b) }, props: { b } }))
+}
+const { b } = Astro.props
+const prev = books.find(x => x.n === b.n - 1)
+const next = books.find(x => x.n === b.n + 1)
+// The note goes between the chapter links and the first chapter.
+const cut = b.body.indexOf('</nav>') + '</nav>'.length
+---
+
+<BaseLayout title={`${b.title}｜台中歷史${volume(b.n)}`} description={b.summary}>
+  <article class={`tc tc-${b.n}`}>
+    <Fragment set:html={b.body.slice(0, cut)} />
+    <p class="disclaimer"><a href={url('taichung/')}>台中歷史</a>{volume(b.n)}。這是個人學習筆記，由 AI 協助整理，部分內容未經查證，說法不一的地方請看<a href="#notes">文末註腳</a>。</p>
+    <Fragment set:html={b.body.slice(cut)} />
+    <nav class="pager" aria-label="上一冊與下一冊">
+      {prev ? <a href={bookUrl(prev)}><small>← 上一冊</small><b>{prev.title}</b></a> : <a href={url('taichung/')}><small>← 回總覽</small><b>台中歷史</b></a>}
+      {next ? <a class="next" href={bookUrl(next)}><small>下一冊 →</small><b>{next.title}</b></a> : <a class="next" href={url('taichung/')}><small>回總覽 →</small><b>台中歷史</b></a>}
+    </nav>
+  </article>
+</BaseLayout>

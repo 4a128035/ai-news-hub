@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-25', type: 'new', title: '新增「台中歷史」專區：七冊讀本',
+    detail: '這一區和 AI 無關，純粹是站長的個人興趣：從霧峰林家、文化協會、中央書局、二二八，講到舊城的誕生與興衰，以及漢人來之前的台中。入口在每頁最下方和「關於」頁。內容是個人學習筆記，由 AI 協助整理，部分內容未經查證。'
+  },
+  {
     date: '2026-12-21', type: 'new', title: '新增課程：《AI 代理入門》第 4 課〈Skills：給 AI 一本「工作手冊」〉',
     detail: '用公司 SOP 手冊的比喻說明 Skill 是什麼、和 MCP 有什麼不同，教你怎麼寫好一本手冊，以及安裝別人做的 Skill 前要先檢查什麼。'
   },

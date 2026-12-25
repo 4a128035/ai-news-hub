@@ -7,6 +7,7 @@ import '../styles/global.css'
 import { url } from '../lib/url'
 import { topics } from '../data/news-topics'
 import { courses } from '../data/courses'
+import { books, bookUrl } from '../lib/taichung'
 import themeInit from '../scripts/theme-init.js?raw'
 
 interface Props {
@@ -36,7 +37,13 @@ const courseLinks = [
   { label: '全部課程', icon: 'course', href: url('course/') },
   ...courses.map(c => ({ label: c.title, icon: 'agent', href: url(`course/${c.id}/`) }))
 ]
-const tabs = inCourse ? courseLinks : topicLinks
+// 台中歷史 is a side section reached from the footer and 關於; its pages list the books instead of news topics.
+const inTaichung = path.startsWith(url('taichung/'))
+const bookLinks = [
+  { label: '總覽', icon: 'book', href: url('taichung/') },
+  ...books.map(b => ({ label: b.short, icon: '', href: bookUrl(b) }))
+]
+const tabs = inTaichung ? bookLinks : inCourse ? courseLinks : topicLinks
 ---
 
 <!doctype html>
@@ -71,10 +78,10 @@ const tabs = inCourse ? courseLinks : topicLinks
 
         <div class="order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-2 border-t border-white/15 px-2 sm:-mx-6 sm:w-[calc(100%+3rem)] sm:px-4 xl:order-none xl:mx-0 xl:ml-4 xl:w-auto xl:min-w-0 xl:flex-1 xl:border-0 xl:px-0">
           <div class="section-switch" role="group" aria-label="網站區塊">
-            <a href={url('')} aria-current={inCourse ? undefined : 'page'} class="section-pill">新聞</a>
+            <a href={url('')} aria-current={inCourse || inTaichung ? undefined : 'page'} class="section-pill">新聞</a>
             <a href={url('course/')} aria-current={inCourse ? 'page' : undefined} class="section-pill is-course"><Icon name="course" class="text-[1.15em]" />課程</a>
           </div>
-          <nav aria-label={inCourse ? '課程系列' : '新聞主題'} class="min-w-0 flex-1">
+          <nav aria-label={inTaichung ? '台中歷史各冊' : inCourse ? '課程系列' : '新聞主題'} class="min-w-0 flex-1">
             <ul class="topic-tabs">
               {tabs.map(item => (
                 <li>
@@ -118,7 +125,8 @@ const tabs = inCourse ? courseLinks : topicLinks
           <span class="mt-2 block">© {year} 4a128035。本站自行撰寫的內容採用 <a class="font-semibold text-brand underline underline-offset-4" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0（姓名標示－非商業性）</a> 授權：歡迎分享與改作，但須標示出處，且不得用於商業用途。</span>
         </p>
         <ul class="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
-                    <li><a class="hover:text-ink" href={url('about/')}>關於本站</a></li>
+          <li><a class="hover:text-ink" href={url('about/')}>關於本站</a></li>
+          <li><a class="hover:text-ink" href={url('taichung/')}>台中歷史</a></li>
           <li><a class="hover:text-ink" href="https://github.com/4a128035/ai-news-hub" rel="noopener noreferrer" target="_blank">GitHub</a></li>
         </ul>
       </div>
