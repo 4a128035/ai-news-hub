@@ -1,9 +1,103 @@
 {
- "updatedAt": "2026-12-24T15:58:40.324Z",
+ "updatedAt": "2026-12-25T01:57:57.718Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "AI 攻擊無上限！Check Point 策略長 Roi Karo 談資安，防禦方必須用 AI 對抗 AI",
+   "link": "https://www.inside.com.tw/article/43257-check-point-roi-karo-interview",
+   "date": "2026-12-25T01:41:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "資安",
+    "INSIDE 研究室",
+    "人物專訪",
+    "人工智慧",
+    "零日漏洞",
+    "防火牆"
+   ]
+  },
+  {
+   "title": "偽裝成「電子廢料」闖關！外媒揭輝達 AI 伺服器走私中國新手法，黑市加價 50% 轉賣",
+   "link": "https://technews.tw/2026/12/25/nvidia-servers-disguised-as-broken-e-waste-and-smuggled-to-china/",
+   "date": "2026-12-25T01:40:00.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "伺服器",
+    "國際貿易",
+    "AI 伺服器",
+    "出口管制",
+    "資料中心",
+    "走私"
+   ]
+  },
+  {
+   "title": "AI 不只要會預測，更要懂驗證：打造「實驗回饋迴路」成次世代研發核心",
+   "link": "https://technews.tw/2026/12/25/ai-next-breakthrough-integration-architecture/",
+   "date": "2026-12-25T01:30:49.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "AI 代理",
+    "AI 科學家",
+    "次世代 AI",
+    "研發投資",
+    "科學驗證"
+   ]
+  },
+  {
+   "title": "蘋果 CEO 特納斯反擊 AI 落後質疑！強調「非被動追趕」，裝置端隱私才是核心優勢",
+   "link": "https://www.techbang.com/posts/135850-apple-ternus-defends-ai-on-device-privacy",
+   "date": "2026-12-25T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+   "link": "https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/",
+   "date": "2026-12-25T00:40:19.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "半導體",
+    "晶片",
+    "AI 晶片",
+    "中國",
+    "晶片出口管制",
+    "資料中心"
+   ]
+  },
+  {
+   "title": "Windows 11 經典小畫家、記事本變了！新功能強制登入、沒付費訂閱玩不到 AI",
+   "link": "https://www.techbang.com/posts/136039-windows-11-paint-notepad-ai-no-longer-free",
+   "date": "2026-12-25T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
+   "link": "https://www.ithome.com.tw/news/181604",
+   "date": "2026-12-25T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "買書不准問是誰？韓國出版社接神祕大單疑供AI訓練，合約驚見禁止追查買家身分",
+   "link": "https://www.techbang.com/posts/136035-south-korea-publishers-ai-training-contracts-legislation",
+   "date": "2026-12-24T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
   {
    "title": "Claude Code 怎麼用更有效率？Boris Cherny 親授 12 項實戰技巧",
    "link": "https://technews.tw/2026/12/24/boris-cherny-s-tips-for-using-claude-code-in-2026/",
