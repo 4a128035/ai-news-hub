@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:10:53.574Z",
+ "updatedAt": "2026-12-25T13:15:50.450Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -23,6 +23,103 @@
  ],
  "items": [
   {
+   "title": "Windows 11 經典小畫家、記事本變了！新功能強制登入、沒付費訂閱玩不到 AI",
+   "link": "https://www.techbang.com/posts/136039-windows-11-paint-notepad-ai-no-longer-free",
+   "date": "2026-12-25T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "Windows 11 小畫家的 AI 生圖和記事本的 AI 寫作須登入並付費訂閱；原本的畫圖、打字仍免費。",
+   "story": "windows-paint-notepad-ai-paywall",
+   "added": "2026-12-25T13:15:50.450Z",
+   "pick": true
+  },
+  {
+   "title": "買書不准問是誰？韓國出版社接神祕大單疑供AI訓練，合約驚見禁止追查買家身分",
+   "link": "https://www.techbang.com/posts/136035-south-korea-publishers-ai-training-contracts-legislation",
+   "date": "2026-12-24T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "law",
+   "summary": "韓國多家出版社接到不明買家大量訂書，懷疑是拿去訓練 AI，部分合約還禁止追查買家，業者盼政府立法。",
+   "story": "korea-books-ai-training",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "title": "數發部徵求出版社無償提供 AI 訓練語料惹議，出版界要求付費，授權範圍成另一道門檻",
+   "link": "https://www.inside.com.tw/article/43249-moda-sovereign-ai-corpus-publishers-free-licensing-dispute-copyright-act-article-37-newsweek-openai",
+   "date": "2026-12-24T08:16:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "科技政策與法律",
+    "人工智慧",
+    "台灣",
+    "出版",
+    "著作權",
+    "主權 AI"
+   ],
+   "topic": "law",
+   "summary": "數發部徵求出版社自願、無償提供書籍訓練 AI，出版界不滿並要求付費；文化部也主張不該免費使用。",
+   "story": "taiwan-ai-corpus-publishers",
+   "added": "2026-12-25T13:15:50.450Z",
+   "pick": true
+  },
+  {
+   "title": "Intel Mac 用戶注意！ChatGPT 桌機版將停止支援舊款 Mac，既有用戶仍可開但不再保證修復",
+   "link": "https://www.techbang.com/posts/136004-chatgpt-desktop-ends-intel-mac-support",
+   "date": "2026-12-24T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "ChatGPT 桌機版 2027 年 1 月 15 日起不再支援 Intel 晶片的舊 Mac；已安裝的仍能開啟。",
+   "story": "chatgpt-intel-mac-end",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "title": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
+   "link": "https://technews.tw/2026/12/24/openai-proposes-a-federal-agency-to-address-ai-risks-and-expand-access-to-the-technology/",
+   "date": "2026-12-24T05:14:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "OpenAI",
+    "科技政策",
+    "Sam Altman",
+    "美國"
+   ],
+   "topic": "law",
+   "summary": "OpenAI 執行長奧特曼呼籲美國成立專責機關監管最先進的 AI，並設定能力上限，避免人類失去控制權。",
+   "story": "openai-calls-federal-ai-agency",
+   "added": "2026-12-25T13:15:50.450Z",
+   "pick": true
+  },
+  {
+   "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
+   "link": "https://www.ithome.com.tw/news/181641",
+   "date": "2026-12-24T04:12:37.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "ChatGPT 新語音模型能邊聽邊說，還能即時看鏡頭或螢幕畫面回應；看畫面限付費版，免費版只有語音。",
+   "story": "openai-gpt-live-1-2",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+   "link": "https://www.ithome.com.tw/news/181638",
+   "date": "2026-12-24T03:12:13.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "AI 技能平臺 skills.sh 被查出約 1 萬項可疑技能，安裝後可能偷走瀏覽器密碼，平臺已移除一部分。",
+   "story": "malicious-ai-skills",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
    "title": "網安警報！開源AI駭客工具大流行導致攻擊量激增百倍，全球數千家機構已慘遭毒手",
    "link": "https://www.techbang.com/posts/135696-ai-assisted-cyberattacks-surge-open-source-tools",
    "date": "2026-12-23T23:30:00.000Z",
@@ -34,6 +131,47 @@
    "summary": "免費開源的 AI 駭客工具快速擴散，資安業者估計 AI 輔助入侵自 7 月以來增加近 100 倍，數千家機構受害。",
    "story": "ai-hacking-tools-surge",
    "added": "2026-12-24T12:10:53.574Z",
+   "pick": true
+  },
+  {
+   "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data",
+   "link": "https://www.ithome.com.tw/news/181657",
+   "date": "2026-12-23T20:12:28.000Z",
+   "source": "iThome",
+   "topic": "law",
+   "summary": "台北市府更新 AI 使用規定：會自己辦事的 AI 要限制權限、留紀錄，涉及民眾權益的操作須真人確認。",
+   "story": "taipei-ai-agent-guideline",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "title": "OpenAI推出文字轉音訊模型，ChatGPT與Codex支援多層次立體聲混音",
+   "link": "https://www.ithome.com.tw/news/181651",
+   "date": "2026-12-23T19:12:30.000Z",
+   "source": "iThome",
+   "topic": "gen",
+   "summary": "ChatGPT 付費用戶可用文字生成音效、配樂和旁白；不能複製特定人的聲音，並藏有可辨識的浮水印。",
+   "story": "openai-text-to-audio",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "title": "【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+   "link": "https://www.ithome.com.tw/news/181652",
+   "date": "2026-12-23T18:12:35.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "AI 技能平臺 skills.sh 被查出約 1 萬項可疑技能，安裝後可能偷走瀏覽器密碼，平臺已移除一部分。",
+   "story": "malicious-ai-skills",
+   "added": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "title": "OpenAI籲美國成立聯邦AI監管機構，為超級智慧設定能力上限",
+   "link": "https://www.ithome.com.tw/news/181648",
+   "date": "2026-12-23T17:12:15.000Z",
+   "source": "iThome",
+   "topic": "law",
+   "summary": "OpenAI 執行長奧特曼呼籲美國成立專責機關監管最先進的 AI，並設定能力上限，避免人類失去控制權。",
+   "story": "openai-calls-federal-ai-agency",
+   "added": "2026-12-25T13:15:50.450Z",
    "pick": true
   },
   {
@@ -2075,25 +2213,6 @@
    "topic": "model",
    "summary": "OpenAI 推出新模型 GPT-6.3 Astra，首度能直接看懂影片和聲音，還能自己連續工作超過 24 小時。",
    "story": "openai-gpt-6-3-astra"
-  },
-  {
-   "title": "2026 年底五大主流 AI Agent 深度對決：OpenAI Dots、Grok Bot、Google Antigravity、Meta Muse、Claude Duet 功能、收費與實測痛點一次看",
-   "link": "https://www.kocpc.com.tw/archives/706891",
-   "date": "2026-12-11T12:01:55.000Z",
-   "source": "電腦王阿達",
-   "tags": [
-    "AI 工具分享與教學",
-    "最新科技新聞",
-    "AI AGENT",
-    "Claude Duet",
-    "Google Antigravity",
-    "Grok Bot",
-    "Meta Muse",
-    "Muse"
-   ],
-   "topic": "agent",
-   "summary": "OpenAI、Google 等五家公司會自己辦事的 AI 代理在台推出或擴大服務，月費從免費到 200 美元不等。",
-   "story": "ai-agents-comparison-2026-12"
   }
  ]
 }
