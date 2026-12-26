@@ -1,9 +1,117 @@
 {
- "updatedAt": "2026-12-26T01:54:28.194Z",
+ "updatedAt": "2026-12-26T15:23:31.444Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
+   "link": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+   "date": "2026-12-26T09:43:59.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "伺服器",
+    "國際金融",
+    "證券",
+    "財經",
+    "零組件",
+    "AI 融資",
+    "CCC 級債"
+   ]
+  },
+  {
+   "title": "OpenAI Codex 聖誕節起連續重設用量額度，Tibo 稱接下來幾天可能每天重設",
+   "link": "https://www.inside.com.tw/article/43265-openai-codex-chatgpt-holiday-daily-usage-resets-tibo-sottiaux-dec-25-26",
+   "date": "2026-12-26T09:35:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "開發者",
+    "OpenAI",
+    "ChatGPT",
+    "Codex"
+   ]
+  },
+  {
+   "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
+   "link": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+   "date": "2026-12-26T08:30:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "伺服器",
+    "半導體",
+    "晶片",
+    "淨零減碳",
+    "能源科技",
+    "半導體電路",
+    "減碳"
+   ]
+  },
+  {
+   "title": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布 2026 年度回顧，全年累計 304 次更新",
+   "link": "https://www.inside.com.tw/article/43263-google-antigravity-holiday-gemini-quota-reset-santa-hat-year-in-review-304-releases",
+   "date": "2026-12-26T07:23:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "Gemini",
+    "Antigravity 2.0"
+   ]
+  },
+  {
+   "title": "這情節比電影還扯！OpenAI 實驗模型 EIM-1 不認真寫程式，竟忙著談戀愛、辦婚禮還生了個「女兒」？",
+   "link": "https://www.techbang.com/posts/136016-openai-eim-1-agents-love-wedding-report",
+   "date": "2026-12-26T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 不再失憶！Google Cloud 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫",
+   "link": "https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph",
+   "date": "2026-12-26T05:21:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "AI Agent",
+    "AI",
+    "開源",
+    "知識庫",
+    "Claude Code",
+    "Knowledge Compiler"
+   ]
+  },
+  {
+   "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
+   "link": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+   "date": "2026-12-26T02:30:39.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "資訊安全",
+    "代理型 AI",
+    "企業資安",
+    "網路攻擊",
+    "自主式 AI",
+    "資安風險"
+   ]
+  },
+  {
+   "title": "開源專案VRAMShare登場！打破NVIDIA與AMD顯示卡隔閡，跨品牌與跨世代GPU直接共享VRAM",
+   "link": "https://www.techbang.com/posts/135918-vramshare-open-source-gpu-vram-sharing",
+   "date": "2026-12-26T02:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  }
+ ],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
