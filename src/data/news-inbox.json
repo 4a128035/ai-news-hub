@@ -1,9 +1,52 @@
 {
- "updatedAt": "2026-12-25T16:02:48.803Z",
+ "updatedAt": "2026-12-26T01:54:28.194Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
+   "link": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+   "date": "2026-12-26T01:30:54.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "新創",
+    "AI 模型",
+    "RTX 4090",
+    "Ryzen 9 9950X3D",
+    "地板輻射",
+    "熱水器",
+    "算力出租"
+   ]
+  },
+  {
+   "title": "AI安全大鬥法！實測數據曝光：OpenAI包辦最安全前四名，開源模型遇到提示詞注入幾乎全倒？",
+   "link": "https://www.techbang.com/posts/135384-ai-cheating-test-openai-anthropic-best",
+   "date": "2026-12-26T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "明年AI進步體感將達十倍！Anthropic共同創辦人預言2027年具備完全遞迴自我改進能力",
+   "link": "https://www.techbang.com/posts/135839-anthropic-predicts-ai-recursive-self-improvement-2027",
+   "date": "2026-12-26T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "OpenAI 黑科技介入汽車設計！馬自達 CX-5 風阻大降 9.3%：4 小時噴出 1200 種方案效率太猛",
+   "link": "https://www.techbang.com/posts/135606-openai-mazda-ai-agents-car-design-drag-reduction",
+   "date": "2026-12-25T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
   {
    "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
    "link": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
@@ -190,7 +233,7 @@
    "source": "iThome"
   },
   {
-   "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機上離線聊天",
+   "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機離線聊天",
    "link": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
    "date": "2026-12-25T04:00:02.000Z",
    "source": "TechNews 科技新報",
