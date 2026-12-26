@@ -9,6 +9,13 @@
 .tc-5 { --cover: #7a2e1d; --pop: #e9a23b; --l-soft: #fbe9dc; --l-line: #e2c6b8; --d-bg: #1d1210; --d-soft: #3a231c; --d-line: #6b463a; }
 .tc-6 { --cover: #1f2430; --pop: #ff7a9c; --l-soft: #e9ecf2; --l-line: #c8cedb; --d-bg: #12151c; --d-soft: #252b38; --d-line: #48516a; }
 .tc-7 { --cover: #24462f; --pop: #d9a441; --l-soft: #e8f0e4; --l-line: #c3d3bf; --d-bg: #0f1a13; --d-soft: #20342a; --d-line: #43604d; }
+.tc-8 { --cover: #123f63; --pop: #f2b134; --l-soft: #e3eef6; --l-line: #bfd3e2; --d-bg: #0c1822; --d-soft: #1b3244; --d-line: #3d5c73; }
+.tc-9 { --cover: #5c4713; --pop: #ef8f72; --l-soft: #f5efda; --l-line: #dcd0a8; --d-bg: #1a160c; --d-soft: #332b17; --d-line: #64562f; }
+.tc-10 { --cover: #4b6310; --pop: #ff9b54; --l-soft: #f0f4dc; --l-line: #cfd8a8; --d-bg: #14180b; --d-soft: #2a3216; --d-line: #56622f; }
+.tc-11 { --cover: #9c2418; --pop: #ffc857; --l-soft: #fbeee6; --l-line: #ecccbc; --d-bg: #1f0f0c; --d-soft: #3d1e18; --d-line: #6f3a30; }
+.tc-12 { --cover: #2c4a5a; --pop: #ffae1a; --l-soft: #e8f0f3; --l-line: #bfd2da; --d-bg: #0f1a20; --d-soft: #1d333e; --d-line: #3c5a68; }
+.tc-13 { --cover: #41318a; --pop: #7fd6b8; --l-soft: #eeebfa; --l-line: #cdc5ec; --d-bg: #141026; --d-soft: #2a2250; --d-line: #51468a; }
+.tc-14 { --cover: #3a3f45; --pop: #ead94c; --l-soft: #eff0ee; --l-line: #cfd2ce; --d-bg: #15171a; --d-soft: #2a2e33; --d-line: #4d535a; }
 
 .tc {
   --bg: #fff; --ink: var(--l-ink, #22203f); --soft: var(--l-soft); --line: var(--l-line); --red: #b3261e; --bar: var(--cover);
@@ -78,7 +85,7 @@
 .tc .road div { padding: 20px; color: #fff; background: var(--cover); }
 .tc .road div:last-child { background: #a3271f; }
 .tc-1 .road div { background: #a3271f; }
-.tc-1 .road div:last-child { background: #3b3a78; }
+.tc:is(.tc-1, .tc-11) .road div:last-child { background: #3b3a78; }
 .tc .road p { margin: 8px 0 0; font-size: 16px; line-height: 1.75; }
 
 /* Family tree (book 1) */
@@ -130,7 +137,7 @@
 }
 @media (max-width: 480px) { .tc .road { grid-template-columns: minmax(0, 1fr); } }
 
-/* ── Overview: seven flat covers ── */
+/* ── Overview: flat covers ── */
 .tc-index { --kai: "LXGW WenKai TC", "DFKai-SB", serif; }
 .tc-index h1 { font: 700 clamp(38px, 6vw, 52px)/1.15 var(--kai); }
 .tc-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 28px 24px; margin-top: 36px; }

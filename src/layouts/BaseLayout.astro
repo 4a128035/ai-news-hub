@@ -132,6 +132,11 @@ const tabs = inTaichung ? bookLinks : inCourse ? courseLinks : topicLinks
     </footer>
 
     <script>
+      // The tab row can be wider than the screen: bring the current tab into view.
+      const row = document.querySelector<HTMLElement>('.topic-tabs')
+      const tab = row?.querySelector<HTMLElement>('[aria-current]')
+      if (row && tab) row.scrollLeft += tab.getBoundingClientRect().left - row.getBoundingClientRect().left - (row.clientWidth - tab.offsetWidth) / 2
+
       document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
         const dark = document.documentElement.classList.toggle('dark')
         try { localStorage.setItem('theme', dark ? 'dark' : 'light') } catch { /* storage blocked */ }

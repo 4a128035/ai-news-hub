@@ -173,6 +173,8 @@
   .topic-tab {
     @apply inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-3 text-[15px] font-bold text-white/75 transition-colors hover:text-white;
   }
+  /* 14 books: tighter tabs so the whole row fits on desktop; narrower screens scroll */
+  .topbar.is-taichung .topic-tab { @apply lg:px-1.5; }
   .topic-tab:hover > svg { color: #67e8f9; filter: drop-shadow(0 0 4px #22d3ee); }
   .topic-tab[aria-current='page'] { color: #fff; border-color: #22d3ee; box-shadow: inset 0 -10px 12px -10px rgb(34 211 238 / 0.7); }
   .topic-tab[aria-current='page'] > svg { color: #67e8f9; filter: drop-shadow(0 0 4px #22d3ee); }

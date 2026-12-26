@@ -11,7 +11,9 @@ if (!dir) { console.error('用法：node scripts/taichung-import.mjs <放 HTML �
 // The source speaks as a teacher; on the public site that could suggest a real teacher checked it.
 const WORDING = [
   ['老師的註腳：', '註腳：'], ['老師補充：', '補充：'], ['老師帶你看：', '一起看：'],
-  ['老師提醒：', '提醒：'], ['<b>老師提醒</b>', '<b>提醒</b>'], ['老師教你：', '小方法：'], ['<b>老師的判斷</b>', '<b>這一冊的判斷</b>']
+  ['老師提醒：', '提醒：'], ['<b>老師提醒</b>', '<b>提醒</b>'], ['老師教你：', '小方法：'], ['<b>老師的判斷</b>', '<b>這一冊的判斷</b>'],
+  ['老師最想你記住的一句', '最值得記住的一句'], ['<b>老師的讀法</b>', '<b>可以這樣讀</b>'], ['老師先透露答案：', '先透露答案：'],
+  ['老師最喜歡的判決', '最有意思的判決'], ['老師的建議：', '建議：'], ['老師只講發生過的事', '這裡只講發生過的事']
 ]
 // SVG width is a presentation attribute, which style-src does not block (unlike style="width").
 const bar = pct => `<svg class="bar" width="${+Number(pct).toFixed(1)}%" height="24" aria-hidden="true"><rect width="100%" height="100%"/></svg>`
@@ -45,6 +47,7 @@ for (const f of files) {
     .replace(/<\/?main>/g, '') // the site layout already has <main>
     .replace('<nav aria-label="章節">', '<nav class="chapters" aria-label="章節">')
     .replace(/<a href="(https:\/\/[^"]+)">/g, '<a href="$1" target="_blank" rel="noopener noreferrer">')
+    .replace(/<a href="http:\/\/[^"]+">(.*?)<\/a>/g, '$1') // the site only links to https; keep the source's name
   for (const [from, to] of WORDING) b = b.replaceAll(from, to)
   writeFileSync(`${out}/book-${nn}.html`, b.trim() + '\n')
   console.log(`第 ${Number(nn)} 冊 ← ${f}`)

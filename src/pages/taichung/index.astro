@@ -1,14 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import { books, bookUrl, volume } from '../../lib/taichung'
+import { books, bookUrl, cn, volume } from '../../lib/taichung'
 import '@fontsource/lxgw-wenkai-tc/700.css'
 import '../../styles/taichung.css'
 ---
 
-<BaseLayout title="台中歷史" description="七冊台中歷史讀本：霧峰林家、文化協會、中央書局、二二八、舊城的誕生與興衰，以及漢人來之前的台中。">
+<BaseLayout title="台中歷史" description={`${cn(books.length)}冊台中歷史讀本：從霧峰林家、文化協會、二二八，講到水與地震、女性、飲食、信仰、產業、選舉和建築。`}>
   <div class="tc-index mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6 sm:pt-14">
     <h1>台中歷史</h1>
-    <p class="mt-3 max-w-2xl text-lg text-ink-2">這一區和 AI 無關，純粹是站長的個人興趣：七冊讀本，從一個家族講到一座城市。照冊數讀最順，也可以挑有興趣的開始。</p>
+    <p class="mt-3 max-w-2xl text-lg text-ink-2">這一區和 AI 無關，純粹是站長的個人興趣：{cn(books.length)}冊讀本，從一個家族講到一座城市。照冊數讀最順，也可以挑有興趣的開始。</p>
     <ol class="tc-shelf">
       {books.map(b => (
         <li>
