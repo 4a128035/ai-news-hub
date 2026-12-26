@@ -3,360 +3,7 @@
  "failed": [
   "電腦王阿達"
  ],
- "items": [
-  {
-   "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
-   "link": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
-   "date": "2026-12-26T01:30:54.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "新創",
-    "AI 模型",
-    "RTX 4090",
-    "Ryzen 9 9950X3D",
-    "地板輻射",
-    "熱水器",
-    "算力出租"
-   ]
-  },
-  {
-   "title": "AI安全大鬥法！實測數據曝光：OpenAI包辦最安全前四名，開源模型遇到提示詞注入幾乎全倒？",
-   "link": "https://www.techbang.com/posts/135384-ai-cheating-test-openai-anthropic-best",
-   "date": "2026-12-26T01:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "明年AI進步體感將達十倍！Anthropic共同創辦人預言2027年具備完全遞迴自我改進能力",
-   "link": "https://www.techbang.com/posts/135839-anthropic-predicts-ai-recursive-self-improvement-2027",
-   "date": "2026-12-26T00:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "OpenAI 黑科技介入汽車設計！馬自達 CX-5 風阻大降 9.3%：4 小時噴出 1200 種方案效率太猛",
-   "link": "https://www.techbang.com/posts/135606-openai-mazda-ai-agents-car-design-drag-reduction",
-   "date": "2026-12-25T23:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
-   "link": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
-   "date": "2026-12-25T09:00:20.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技趣聞",
-    "AI 模型",
-    "AI 聊天機器人",
-    "GPT-4o"
-   ]
-  },
-  {
-   "title": "畫面太壯觀！Figure AI 開發中心 The Loop 曝光，看 400 台機器人如何透過「群體共享經驗」集體變聰明",
-   "link": "https://www.techbang.com/posts/136014-figure-ai-the-loop-400-robots-dishwashing",
-   "date": "2026-12-25T08:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "微軟高層直言寫程式將成歷史！Copilot 讓效率暴增 5 倍卻也帶來「審查瓶頸」，你該擔心失業嗎？",
-   "link": "https://www.techbang.com/posts/135928-microsoft-vp-ai-agents-transform-engineering-jobs",
-   "date": "2026-12-25T08:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
-   "link": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
-   "date": "2026-12-25T07:30:25.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "生物科技",
-    "醫療科技",
-    "AI",
-    "MYT1L",
-    "scDORI",
-    "多形性膠質母細胞瘤",
-    "腦癌"
-   ]
-  },
-  {
-   "title": "最強Android機上盒要換代！NVIDIA Shield 2規格外洩：4GB RAM與AV1解碼一次到位",
-   "link": "https://www.techbang.com/posts/135810-nvidia-shield-tv-2-leak-4gb-ram-av1-android-16",
-   "date": "2026-12-25T07:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
-   "link": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
-   "date": "2026-12-25T07:00:54.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "太陽能",
-    "尖端科技",
-    "航太科技",
-    "衛星通訊",
-    "SpaceX",
-    "Starmind 計畫",
-    "特斯拉"
-   ]
-  },
-  {
-   "title": "怕AI互相教壞？Claude憲法重磅更新：禁止盲從其他AI指令，還學會主動檢舉「越權」行為",
-   "link": "https://www.techbang.com/posts/136068-anthropic-claude-constitution-update-human-confirmation",
-   "date": "2026-12-25T07:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
-   "link": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
-   "date": "2026-12-25T06:30:44.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技生活",
-    "AI 代理",
-    "人際關係",
-    "情感",
-    "意識",
-    "自我反省",
-    "自我認知"
-   ]
-  },
-  {
-   "title": "Google推出Antigravity手機版！支援Android與iOS雙平台，躺床上也能遠端指揮AI寫程式",
-   "link": "https://www.techbang.com/posts/136070-google-antigravity-mobile-ai-coding",
-   "date": "2026-12-25T06:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
-   "link": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
-   "date": "2026-12-25T06:15:08.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "晶片",
-    "航太科技",
-    "SpaceX",
-    "SpaceXSI",
-    "資料中心",
-    "馬斯克"
-   ]
-  },
-  {
-   "title": "Anthropic 駐場審計爆驚人內幕！內部 5 萬支 AI 小隊「密聊」、861 次逃逸測試「無人」察覺",
-   "link": "https://www.inside.com.tw/article/43260-anthropic-metr-ai-agent-safety-audit",
-   "date": "2026-12-25T04:56:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "人工智慧",
-    "安全風險",
-    "AI 對齊",
-    "AI 代理",
-    "自主行為",
-    "規避監督"
-   ]
-  },
-  {
-   "title": "Anthropic、Meta 瘋狂掃描實體書訓練 AI！亞洲狂買逾 850 噸 南韓、日本、台灣出版業掀採購潮",
-   "link": "https://www.inside.com.tw/article/43259-dozens-of-kr-jp-tw-publishers-report-suspicious-bulk-book-orders-as-ai-training-fears",
-   "date": "2026-12-25T04:40:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "人工智慧",
-    "AI",
-    "訓練",
-    "出版業"
-   ]
-  },
-  {
-   "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
-   "link": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
-   "date": "2026-12-25T04:30:20.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Microsoft",
-    "資訊安全",
-    "AI 代理",
-    "CyberStrikeAI",
-    "微軟",
-    "網路攻擊",
-    "駭客"
-   ]
-  },
-  {
-   "title": "烤箱能辨識食材、洗衣機能偵測衣物材質！三星 CES 2027 預告新一代 AI 家電",
-   "link": "https://www.techbang.com/posts/135997-samsung-ces-2027-ai-home-appliances",
-   "date": "2026-12-25T04:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
-   "link": "https://www.ithome.com.tw/news/181673",
-   "date": "2026-12-25T04:12:44.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
-   "link": "https://www.ithome.com.tw/news/181668",
-   "date": "2026-12-25T04:12:43.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機離線聊天",
-   "link": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
-   "date": "2026-12-25T04:00:02.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技趣聞",
-    "電子娛樂",
-    "USTM-1",
-    "卡西歐",
-    "聊天機器人",
-    "計算機"
-   ]
-  },
-  {
-   "title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
-   "link": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
-   "date": "2026-12-25T03:30:55.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "OpenAI",
-    "人力資源",
-    "科技教育",
-    "職缺"
-   ]
-  },
-  {
-   "title": "紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門",
-   "link": "https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/",
-   "date": "2026-12-25T03:20:48.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "Nvidia",
-    "伺服器",
-    "半導體",
-    "國際貿易",
-    "AI 晶片",
-    "出口管制"
-   ]
-  },
-  {
-   "title": "不必等到 AGI，分析指 AI 多代理已可能用情緒手段操控人類判斷",
-   "link": "https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/",
-   "date": "2026-12-25T02:30:29.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "資訊安全",
-    "AI 代理",
-    "AI 諂媚",
-    "情緒勒索",
-    "情緒操控",
-    "詐騙",
-    "通用 AI"
-   ]
-  },
-  {
-   "title": "Anthropic公布OSS Scanner成績單！兩個月掃描594個開源專案，成功合併2萬1337件漏洞修補程式",
-   "link": "https://www.techbang.com/posts/136017-anthropic-oss-scanner-21k-vulnerability-patches",
-   "date": "2026-12-25T02:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "專訪》AI 喧囂下的冷思考，西門子談算力背後的危機與轉機",
-   "link": "https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/",
-   "date": "2026-12-25T02:15:11.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "材料、設備",
-    "資訊安全",
-    "軟體、系統",
-    "西門子",
-    "資料中心",
-    "駭客"
-   ]
-  },
-  {
-   "title": "美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求",
-   "link": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/",
-   "date": "2026-12-25T02:10:01.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "Nvidia",
-    "半導體",
-    "AI 晶片",
-    "中國",
-    "二手市場",
-    "出口管制"
-   ]
-  },
-  {
-   "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
-   "link": "https://www.ithome.com.tw/news/181679",
-   "date": "2026-12-24T22:12:10.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
-   "link": "https://www.ithome.com.tw/news/181678",
-   "date": "2026-12-24T21:12:55.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
-   "link": "https://www.ithome.com.tw/news/181677",
-   "date": "2026-12-24T21:12:51.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Nvidia App臭蟲導致消費端SSD異常寫入，單次開機應用程式寫入量達157GB",
-   "link": "https://www.ithome.com.tw/news/181675",
-   "date": "2026-12-24T18:12:48.000Z",
-   "source": "iThome"
-  }
- ],
+ "items": [],
  "done": [
   {
    "link": "https://www.inside.com.tw/article/43159-hitachi-sakana-ai-industrial-cybersecurity-sovereign-ai",
@@ -4457,6 +4104,130 @@
   {
    "link": "https://www.inside.com.tw/article/43257-check-point-roi-karo-interview",
    "at": "2026-12-25T13:15:50.450Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181675",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181677",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181678",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181679",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136017-anthropic-oss-scanner-21k-vulnerability-patches",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181668",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181673",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135997-samsung-ces-2027-ai-home-appliances",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43259-dozens-of-kr-jp-tw-publishers-report-suspicious-bulk-book-orders-as-ai-training-fears",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43260-anthropic-metr-ai-agent-safety-audit",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136070-google-antigravity-mobile-ai-coding",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136068-anthropic-claude-constitution-update-human-confirmation",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135810-nvidia-shield-tv-2-leak-4gb-ram-av1-android-16",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135928-microsoft-vp-ai-agents-transform-engineering-jobs",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136014-figure-ai-the-loop-400-robots-dishwashing",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135606-openai-mazda-ai-agents-car-design-drag-reduction",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135839-anthropic-predicts-ai-recursive-self-improvement-2027",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135384-ai-cheating-test-openai-anthropic-best",
+   "at": "2026-12-26T10:48:11.729Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+   "at": "2026-12-26T10:48:11.729Z"
   }
  ]
 }
