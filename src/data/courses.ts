@@ -18,5 +18,13 @@ export const courses: Course[] = [
     audience: '完全沒有技術背景的人',
     total: 5,
     upcoming: []
+  },
+  {
+    id: 'website',
+    title: '網站架設筆記',
+    description: '架網站時實際做過的事，用生活比喻說明每一步在做什麼、為什麼要做。',
+    audience: '做過簡單網站的初學者',
+    total: 1,
+    upcoming: []
   }
 ]

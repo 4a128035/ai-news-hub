@@ -1,0 +1,140 @@
+<!--meta
+{
+  "series": "website",
+  "lesson": 1,
+  "title": "網站搬家：廚房不動，只換「店面」",
+  "summary": "從 GitHub Pages 搬到 Cloudflare，每一步在做什麼、為什麼要做。",
+  "minutes": 12,
+  "audience": "做過簡單網站、還沒搬過家的初學者",
+  "learn": [
+    "原始碼、建置、託管、網域各是什麼，搬家換掉的是哪幾樣",
+    "怎麼用一把權限很小的鑰匙，讓 GitHub 自動更新網站",
+    "綁上網域時，DNS 和憑證各自負責什麼",
+    "安全標頭是什麼，能擋下哪些事",
+    "怎麼讓舊網址的訪客自動找到新網站"
+  ]
+}
+-->
+
+<section>
+  <h2><span class="num">01</span>搬家到底搬了什麼？</h2>
+  <p>這個網站原本放在 GitHub Pages，後來搬到 Cloudflare，並換上自己的網址。聽起來是大工程，其實多數東西都沒動。</p>
+  <div class="note analogy">
+    <span class="t">🎯 比喻：開一家便當店</span>
+    <p>GitHub 是<strong>廚房</strong>，保管食譜、把便當做好。Cloudflare 是<strong>店面</strong>，把做好的便當交給客人。網域是<strong>招牌上的店名</strong>。以前廚房和店面都在 GitHub，現在只有店面搬走。</p>
+  </div>
+  <table class="tbl">
+    <thead><tr><th></th><th>搬家前</th><th>搬家後</th></tr></thead>
+    <tbody>
+      <tr><td><b>原始碼（食譜）</b></td><td>GitHub</td><td>GitHub，沒變</td></tr>
+      <tr><td><b>建置（做便當）</b></td><td>GitHub Actions</td><td>GitHub Actions，沒變</td></tr>
+      <tr class="hl"><td><b>託管（店面）</b></td><td>GitHub Pages</td><td><strong>Cloudflare</strong></td></tr>
+      <tr class="hl"><td><b>網址（店名）</b></td><td>github.io 底下的子資料夾</td><td><strong>自己的網域</strong></td></tr>
+    </tbody>
+  </table>
+  <p>這裡說的是 <span class="term" tabindex="0">靜態網站<span class="tip"><b>靜態網站（Static site）</b><br>網頁事先做好、放著等人來拿，沒有會員系統或資料庫。</span></span>。搬家只要換個地方放檔案，不必搬資料庫。</p>
+  <div class="note life">
+    <span class="t">💡 GitHub Pages 不好嗎？</span>
+    <p>它免費又簡單，很適合起步，也能綁自己的網域。這次搬家的主要理由，是它<strong>不能自己設定安全標頭</strong>，第 06 節會說明那是什麼。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">02</span>先買一個網域</h2>
+  <p><span class="term" tabindex="0">網域<span class="tip"><b>網域（Domain）</b><br>網站的名字，例如 pingnotes.dev。</span></span> 不是買斷的，比較像租：每年續約，不續約別人就能買走。買之前注意四件事：</p>
+  <div class="points">
+    <div class="point"><span class="n">1</span><div><b>看續約價，不看首年價</b><p>有些網域第一年很便宜，第二年起貴好幾倍。</p></div></div>
+    <div class="point"><span class="n">2</span><div><b>用自己的帳號買</b><p>網域屬於帳號的擁有者。用別人的帳號買，網域就變成別人的。</p></div></div>
+    <div class="point"><span class="n">3</span><div><b>先開雙因素認證</b><p>帳號被盜，網域和網站會一起被拿走。</p></div></div>
+    <div class="point"><span class="n">4</span><div><b>註冊資料填真的</b><p>填假資料可能讓網域被停用。先確認註冊商會不會在公開查詢中隱藏你的個資。</p></div></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">03</span>告訴網站：你的地址變了</h2>
+  <p>放在 GitHub Pages 的專案網站，常常住在一個子資料夾裡，所以每個連結都要多帶一段路。搬到自己的網域後，網站直接住在最上層，那一段就要拿掉。</p>
+  <div class="compare">
+    <div class="cmp bad"><span class="tag">搬家前</span><p><code>/my-site/news/</code></p><p>每個連結都要帶著子資料夾的名字。</p></div>
+    <div class="cmp good"><span class="tag">搬家後</span><p><code>/news/</code></p><p>整個網域都是你的，不用再帶。</p></div>
+  </div>
+  <p>用 Astro 做的網站，改的是設定檔裡的 <code>site</code>（網址）和 <code>base</code>（子資料夾）。其他工具也有類似的設定。</p>
+  <div class="note key">
+    <span class="t">🔑 在「分支」上改</span>
+    <p><span class="term" tabindex="0">分支<span class="tip"><b>分支（Branch）</b><br>專案的平行副本，在裡面修改不會影響正式版。</span></span> 像是專案的影印本。先在影印本上改好、測好，再合併回正式版，線上的網站就不會受影響。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">04</span>給 GitHub 一把「只能開一扇門」的鑰匙</h2>
+  <p>GitHub 和 Cloudflare 是兩家公司。GitHub 要把網頁放進你的 Cloudflare 帳號，得先拿到你的許可，也就是 <span class="term" tabindex="0">API Token<span class="tip"><b>API Token（存取權杖）</b><br>給程式用的通行證，可以限制權限，也可以單獨作廢。</span></span>。</p>
+  <div class="grid">
+    <div class="mini"><span class="ico">🏠</span><span class="k">帳號 ID</span><span class="v">＝ 門牌號碼</span><p>說明要送到哪一個帳號。</p></div>
+    <div class="mini"><span class="ico">🔑</span><span class="k">API Token</span><span class="v">＝ 鑰匙</span><p>證明你同意它進門。</p></div>
+    <div class="mini"><span class="ico">🔒</span><span class="k">Secret</span><span class="v">＝ 保險箱</span><p>GitHub 存放鑰匙的地方，存進去就看不到內容。</p></div>
+  </div>
+  <div class="compare">
+    <div class="cmp bad"><span class="tag">❌ 危險的做法</span><p>給它所有權限，再把 Token 直接寫在程式碼裡。專案如果是公開的，等於把萬能鑰匙掛在門口。</p></div>
+    <div class="cmp good"><span class="tag">✅ 安全的做法</span><p>只給「更新網站」這一項權限，存進 Secret，並限定只有正式版分支能使用。</p></div>
+  </div>
+  <div class="note warn">
+    <span class="t">⚠️ Token 不要貼給任何人</span>
+    <p>包括聊天室、截圖和 AI 對話。不小心外流的話，馬上到後台作廢，再建一把新的。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">05</span>按一次推送，網站自己更新</h2>
+  <p><span class="term" tabindex="0">GitHub Actions<span class="tip"><b>GitHub Actions</b><br>GitHub 提供的臨時電腦，會照你寫好的清單自動做事。</span></span> 會照著一張工作清單做事。搬家時只需要改最後一步：從「放上 GitHub Pages」換成「上傳到 Cloudflare」。</p>
+  <ol class="steps">
+    <li><span class="who u">你</span>把改好的內容推送到 GitHub</li>
+    <li><span class="who p">GitHub</span>檢查套件有沒有已知漏洞，再把原始碼做成網頁</li>
+    <li><span class="who p">GitHub</span>拿出保險箱裡的鑰匙，把網頁上傳到 Cloudflare</li>
+    <li><span class="who a">Cloudflare</span>換上新網頁，訪客重新整理就看得到</li>
+  </ol>
+  <div class="note life">
+    <span class="t">💡 第一次部署失敗了</span>
+    <p>鑰匙沒問題，網頁也做好了，但 Cloudflare 回報：不知道要把網站放在哪個網址。先在後台開通免費的測試網址，再重跑一次就成功了。<strong>失敗時先看錯誤訊息停在哪一步，不要急著全部重來。</strong></p>
+  </div>
+  <p>這段期間舊網站一直照常運作。先在新家測試好，再請客人過去，搬家就不會中斷。</p>
+</section>
+
+<section>
+  <h2><span class="num">06</span>掛上招牌：DNS、憑證和安全標頭</h2>
+  <p>在 Cloudflare 後台把網域加到網站上時，如果網域也在同一個帳號，它會自動做好兩件事：</p>
+  <div class="grid">
+    <div class="mini"><span class="ico">📒</span><span class="k">DNS 紀錄</span><span class="v">＝ 電話簿</span><p>瀏覽器拿著網域名稱，查出要連到哪一個位址。</p></div>
+    <div class="mini"><span class="ico">🪪</span><span class="k">憑證</span><span class="v">＝ 身分證</span><p>證明這裡真的是這個網域，並讓連線可以加密。</p></div>
+  </div>
+  <p>接著打開「Always Use HTTPS」。這樣就算有人用沒加密的 <code>http://</code> 進來，也會自動轉到有加密的 <code>https://</code>。</p>
+  <h3>安全標頭：包裹上的注意事項</h3>
+  <p>伺服器送出網頁時，會附一張訪客看不到的便條給瀏覽器，這就是 <span class="term" tabindex="0">標頭<span class="tip"><b>HTTP 標頭（HTTP header）</b><br>跟著網頁一起送出的說明，告訴瀏覽器該怎麼處理它。</span></span>。像包裹上的「易碎」貼紙，提醒對方要怎麼處理。</p>
+  <table class="tbl">
+    <thead><tr><th>標頭</th><th>它告訴瀏覽器什麼</th></tr></thead>
+    <tbody>
+      <tr><td><b>HSTS</b></td><td>以後都只能用加密連線來找我</td></tr>
+      <tr><td><b>CSP</b></td><td>只執行我認可的程式，也不准別的網站把我嵌進去</td></tr>
+      <tr><td><b>nosniff</b></td><td>檔案是什麼類型就當什麼類型，不要自己猜</td></tr>
+      <tr><td><b>Permissions-Policy</b></td><td>我用不到相機、麥克風和定位，請關掉</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">07</span>在舊店門口貼「本店已搬遷」</h2>
+  <p>別人收藏的舊網址不會自己更新，所以舊網站要留一個跳轉頁，而且要帶訪客到<strong>同一頁</strong>，不是全部丟回首頁。</p>
+  <p>最標準的做法是 <span class="term" tabindex="0">301<span class="tip"><b>301 永久轉址</b><br>伺服器直接回答「這一頁永久搬到新網址了」，搜尋引擎也看得懂。</span></span>。GitHub Pages 不能自己設定 301 規則，所以這次改用網頁裡的一小段程式來跳轉。訪客感覺差不多，但搜尋引擎可能要久一點才會換成新網址。</p>
+</section>
+
+<section>
+  <h2><span class="num">08</span>自己動手看看</h2>
+  <p>在 Windows 打開 PowerShell，一次貼一行。這些指令只會讀取資料，不會改到任何東西。</p>
+  <div class="points">
+    <div class="point"><span class="n">1</span><div><b>查電話簿</b><p><code>nslookup pingnotes.dev 1.1.1.1</code></p><p>會看到幾組數字位址，那就是 DNS 查到的結果。</p></div></div>
+    <div class="point"><span class="n">2</span><div><b>故意走沒加密的門</b><p><code>curl.exe -sI http://pingnotes.dev/</code></p><p>會看到 <code>301</code>，還有開頭是 <code>https</code> 的新位置。</p></div></div>
+    <div class="point"><span class="n">3</span><div><b>看包裹上的便條</b><p><code>curl.exe -sI https://pingnotes.dev/</code></p><p>找找看 <code>Strict-Transport-Security</code>，它就是上面說的 HSTS。</p></div></div>
+  </div>
+  <div class="summary">
+    <span class="t">一句話記住這一課</span>
+    <p>食譜留在 GitHub，店面搬到 Cloudflare，再用一把小鑰匙把兩邊接起來。</p>
+  </div>
+</section>

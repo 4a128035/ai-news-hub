@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-27', type: 'new', title: '新增課程：《網站架設筆記》第 1 課〈網站搬家：廚房不動，只換「店面」〉',
+    detail: '用便當店的比喻，說明網站從 GitHub Pages 搬到 Cloudflare 的每一步：買網域、自動部署、DNS、憑證、安全標頭，以及怎麼讓舊網址自動跳轉。'
+  },
+  {
     date: '2026-12-27', type: 'site', title: '網站搬到新網址 pingnotes.dev',
     detail: '網站有了自己的網址 https://pingnotes.dev/，舊的 github.io 網址會自動跳轉過來，原本收藏的頁面不會失效。搬家的同時也補上更完整的瀏覽器安全設定（強制 HTTPS、防止被別的網站嵌入等）。內容與功能沒有改變。'
   },
