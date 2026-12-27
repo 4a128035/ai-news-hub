@@ -1,0 +1,23 @@
+name: Verify site (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: TLS versions and certificate
+        run: |
+          for v in tls1 tls1_1 tls1_2 tls1_3; do
+            if echo | timeout 15 openssl s_client -connect pingnotes.dev:443 -servername pingnotes.dev -$v >/tmp/$v.txt 2>&1 && grep -q "Verification: OK\|Verify return code: 0" /tmp/$v.txt; then echo "$v: OK"; else echo "$v: FAILED"; fi
+          done
+          echo | openssl s_client -connect pingnotes.dev:443 -servername pingnotes.dev 2>/dev/null | openssl x509 -noout -issuer -subject -dates
+      - name: HTTP redirect and headers
+        run: |
+          curl -s -o /dev/null -w "http -> %{http_code} %{redirect_url}\n" http://pingnotes.dev/
+          curl -sI https://pingnotes.dev/ | grep -iE "^HTTP|^content-type|^strict-transport|^x-content-type|^content-security-policy|^permissions-policy|^referrer-policy|^cross-origin|^access-control" | cut -c1-120
+          curl -s -o /dev/null -w "/.git/config -> %{http_code}\n" https://pingnotes.dev/.git/config
