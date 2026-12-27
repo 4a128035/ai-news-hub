@@ -13,7 +13,7 @@ To report a security issue privately, use **Security → Report a vulnerability*
 
 ## 網站的範圍
 
-本站是放在 GitHub Pages 的純靜態網站：沒有會員登入、沒有表單、不收集讀者的任何資料，也沒有後端伺服器或資料庫。安全檢查的對照結果見 [docs/asvs-l1.md](docs/asvs-l1.md)。
+本站是放在 Cloudflare 的純靜態網站：沒有會員登入、沒有表單、不收集讀者的任何資料，也沒有後端伺服器或資料庫。安全檢查的對照結果見 [docs/asvs-l1.md](docs/asvs-l1.md)。
 
 ## 媒體與著作權
 

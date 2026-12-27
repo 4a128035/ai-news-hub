@@ -13,6 +13,10 @@ export const typeLabel: Record<UpdateType, { text: string; cls: string }> = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-27', type: 'site', title: '網站搬到新網址 pingnotes.dev',
+    detail: '網站有了自己的網址 https://pingnotes.dev/，舊的 github.io 網址會自動跳轉過來，原本收藏的頁面不會失效。搬家的同時也補上更完整的瀏覽器安全設定（強制 HTTPS、防止被別的網站嵌入等）。內容與功能沒有改變。'
+  },
+  {
     date: '2026-12-26', type: 'new', title: '「台中歷史」新增第八到十四冊',
     detail: '七冊新讀本：水與地震、女性的故事、飲食、信仰與廟宇、產業、投票史，以及建築。內容一樣是個人學習筆記，由 AI 協助整理，部分內容未經查證，說法不一的地方寫在每一冊的註腳。'
   },

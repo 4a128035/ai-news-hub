@@ -1,8 +1,8 @@
 # OWASP ASVS 第 1 級對照表
 
 - **標準**：OWASP Application Security Verification Standard **5.0.0**（2025 年 5 月正式版），第 1 級（L1）共 70 條。
-- **對象**：本 repo 產生、部署在 GitHub Pages 的網站 <https://4a128035.github.io/ai-news-hub/>，以及收集新聞用的程式（`scripts/`）與 GitHub Actions。
-- **檢查日期**：2026-12-14。
+- **對象**：本 repo 產生、部署在 Cloudflare（Workers 靜態資源）的網站 <https://pingnotes.dev/>，以及收集新聞用的程式（`scripts/`）與 GitHub Actions。
+- **檢查日期**：2026-12-14（當時部署在 GitHub Pages）；2026-12-27 搬到 Cloudflare 後，重新用 `curl` 實測 HTTP 標頭、HTTPS 轉址與 TLS 版本，並更新下表中依賴主機的項目。OWASP ZAP 掃描尚未在新主機上重跑。
 - **方法**：逐條閱讀條文，對照原始碼、建置出的網頁（`dist/`）與正式網站實際回傳的 HTTP 標頭；另用 OWASP ZAP 2.17.0 做被動掃描（見文末）。
 
 ## 結論
@@ -21,7 +21,7 @@
 
 - 沒有會員、登入、密碼、工作階段（session）或權限分級。
 - 沒有表單、沒有上傳功能，不收集讀者的任何資料，也不使用 cookie。
-- 沒有後端伺服器、資料庫或對外 API；網頁在 GitHub Actions 上預先建置成 HTML，再交給 GitHub Pages 提供。
+- 沒有後端伺服器、資料庫或對外 API；網頁在 GitHub Actions 上預先建置成 HTML，再部署到 Cloudflare 提供。
 
 唯一的「外部輸入」是各家媒體的 **RSS**，只在建置階段由 `scripts/` 處理，讀者的瀏覽器不會接觸到原始的 RSS 資料。
 
@@ -76,8 +76,8 @@
 | 3.2.1 | 防止內容在錯誤的情境下被瀏覽器解讀 | 符合 | 只提供自己建置的 HTML／CSS／JS／SVG，沒有使用者上傳的檔案；內容類型都正確 |
 | 3.2.2 | 純文字要用安全的方式呈現 | 符合 | 前端程式沒有把文字當成 HTML 寫入 |
 | 3.3.1 | Cookie 要有 `Secure` 屬性 | 不適用 | 不使用 cookie（深淺色設定存在瀏覽器的 localStorage） |
-| 3.4.1 | 所有回應要有 HSTS，max-age 至少一年 | 符合 | GitHub Pages 回傳 `Strict-Transport-Security: max-age=31556952`（約 1 年又 6 小時） |
-| 3.4.2 | CORS 的 `Access-Control-Allow-Origin` 要是固定值或白名單 | 符合 | GitHub Pages 固定回傳 `*`；內容全是公開資料，也不帶任何登入憑證，固定的 `*` 不會洩漏資料 |
+| 3.4.1 | 所有回應要有 HSTS，max-age 至少一年 | 符合 | Cloudflare 回傳 `Strict-Transport-Security: max-age=31536000; includeSubDomains`（設定在 `public/_headers`，2026-12-27 實測）；`.dev` 網域另外在瀏覽器內建的 HSTS 預載名單中 |
+| 3.4.2 | CORS 的 `Access-Control-Allow-Origin` 要是固定值或白名單 | 符合 | Cloudflare 的靜態資源不回傳 `Access-Control-Allow-Origin`（2026-12-27 帶 `Origin` 標頭實測），跨網站的瀏覽器請求讀不到內容；內容本來就全是公開資料 |
 | 3.5.1 | 跨站請求敏感功能要驗證來源 | 不適用 | 沒有敏感功能 |
 | 3.5.2 | 依賴 CORS 預檢保護時不能被繞過 | 不適用 | 沒有敏感功能 |
 | 3.5.3 | 敏感功能不能用 GET | 不適用 | 沒有敏感功能，網站只接受讀取 |
@@ -130,8 +130,8 @@
 
 | 編號 | 要求（摘要） | 結果 | 說明 |
 |---|---|---|---|
-| 12.1.1 | 只啟用最新建議的 TLS 版本 | 符合 | 實測以 TLS 1.1 連線會被拒絕；由 GitHub Pages 提供 TLS 1.2／1.3 |
-| 12.2.1 | 對外服務一律用 TLS，不退回明文 | 符合 | 已啟用 GitHub Pages 的「強制 HTTPS」，http 會以 301 轉到 https；程式抓取的外部資料也一律是 https |
+| 12.1.1 | 只啟用最新建議的 TLS 版本 | 符合 | 實測以 TLS 1.1 連線會被拒絕；2026-12-27 實測 TLS 1.1 連線失敗，TLS 1.2 與 1.3 成功；由 Cloudflare 提供 |
+| 12.2.1 | 對外服務一律用 TLS，不退回明文 | 符合 | 已啟用 Cloudflare 的「Always Use HTTPS」，2026-12-27 實測 http 會以 301 轉到 https；程式抓取的外部資料也一律是 https |
 | 12.2.2 | 使用公開信任的憑證 | 符合 | 使用 GitHub 的公開憑證 |
 
 ### V13 組態
@@ -166,7 +166,7 @@
 
 - **日期**：2026-12-14。
 - **工具**：OWASP ZAP 2.17.0，自動化模式，只做爬取＋被動掃描（不送任何攻擊請求）。
-- **對象**：<https://4a128035.github.io/ai-news-hub/>，共 12 個網址。
+- **對象**：<https://4a128035.github.io/ai-news-hub/>（當時的 GitHub Pages 站），共 12 個網址。
 
 | 警示 | 風險 | 說明 |
 |---|---|---|
@@ -176,4 +176,12 @@
 | Re-examine Cache-control Directives | 資訊 | 快取設定的提醒，網站沒有私人資料，不影響安全 |
 | Retrieved from Cache | 資訊 | 內容來自 CDN 快取，屬正常現象 |
 
-沒有高風險警示。若之後要達到第 2 級，上面兩項需要換到能自訂 HTTP 標頭的主機（例如 Cloudflare Pages、Netlify）。
+沒有高風險警示。
+
+**搬到 Cloudflare 之後（2026-12-27）**：上表三項依賴主機設定的警示，都已用 `public/_headers` 或 Cloudflare 設定處理：
+
+- 防嵌入：回應多了 `Content-Security-Policy: frame-ancestors 'none'` 標頭（`<meta>` 形式的 CSP 照舊保留，兩者同時生效，取較嚴格者）。
+- `X-Content-Type-Options: nosniff`：已加入，首頁、靜態檔與 404 頁都有（實測）。
+- CORS：不再回傳 `Access-Control-Allow-Origin`（實測）。
+
+以上是用 `curl` 檢查回應標頭的結果；ZAP 尚未在新網址重新掃描，重掃之前，這三項只能說「標頭已實測存在」，不能說「掃描已通過」。
