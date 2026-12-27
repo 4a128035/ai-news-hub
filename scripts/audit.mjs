@@ -6,7 +6,7 @@ import { execSync } from 'node:child_process'
 const allow = {
   // picomatch ReDoS (<= 4.0.7, no patched release yet). Only used at build time on our own glob
   // patterns, never on visitor input, and the published site is static HTML.
-  'GHSA-fc5q-39xc-vjpf': '2026-12-31'
+
 }
 
 let out

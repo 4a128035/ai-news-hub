@@ -10,6 +10,27 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
 
+# Cloudflare serves text files without a charset. Send it explicitly (ASVS 4.1.1). The default value is
+# removed first because headers set by several rules are otherwise joined with a comma.
+/
+  ! Content-Type
+  Content-Type: text/html; charset=utf-8
+/*/
+  ! Content-Type
+  Content-Type: text/html; charset=utf-8
+/404.html
+  ! Content-Type
+  Content-Type: text/html; charset=utf-8
+/_astro/*.css
+  ! Content-Type
+  Content-Type: text/css; charset=utf-8
+/_astro/*.js
+  ! Content-Type
+  Content-Type: text/javascript; charset=utf-8
+/favicon.svg
+  ! Content-Type
+  Content-Type: image/svg+xml; charset=utf-8
+
 # Hashed build files never change under the same name.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
