@@ -2,7 +2,7 @@
 
 - **標準**：OWASP Application Security Verification Standard **5.0.0**（2025 年 5 月正式版），第 1 級（L1）共 70 條。
 - **對象**：本 repo 產生、部署在 Cloudflare（Workers 靜態資源）的網站 <https://pingnotes.dev/>，以及收集新聞用的程式（`scripts/`）與 GitHub Actions。
-- **檢查日期**：2026-12-14（當時部署在 GitHub Pages）；2026-12-27 搬到 Cloudflare 後，重新用 `curl` 實測 HTTP 標頭、HTTPS 轉址與 TLS 版本，並更新下表中依賴主機的項目。OWASP ZAP 掃描尚未在新主機上重跑。
+- **檢查日期**：2026-12-14（當時部署在 GitHub Pages）；**2026-12-27 搬到 Cloudflare 後重新檢查**，並在新網址重跑 OWASP ZAP 被動掃描。下表凡寫「2026-12-27 實測」的項目都是這次重新驗證的結果。
 - **方法**：逐條閱讀條文，對照原始碼、建置出的網頁（`dist/`）與正式網站實際回傳的 HTTP 標頭；另用 OWASP ZAP 2.17.0 做被動掃描（見文末）。
 
 ## 結論
@@ -86,7 +86,7 @@
 
 | 編號 | 要求（摘要） | 結果 | 說明 |
 |---|---|---|---|
-| 4.1.1 | 回應要有正確的 Content-Type 與字元編碼 | 符合 | 實測 HTML、CSS 都回傳 `charset=utf-8` |
+| 4.1.1 | 回應要有正確的 Content-Type 與字元編碼 | 符合 | 2026-12-27 實測 HTML、CSS、JS、SVG 的 `Content-Type` 都帶 `charset=utf-8`。Cloudflare 預設不帶 charset，所以在 `public/_headers` 明確設定 |
 | 4.4.1 | WebSocket 要用 WSS | 不適用 | 沒有 WebSocket |
 
 ### V5 檔案處理
@@ -130,15 +130,15 @@
 
 | 編號 | 要求（摘要） | 結果 | 說明 |
 |---|---|---|---|
-| 12.1.1 | 只啟用最新建議的 TLS 版本 | 符合 | 實測以 TLS 1.1 連線會被拒絕；2026-12-27 實測 TLS 1.1 連線失敗，TLS 1.2 與 1.3 成功；由 Cloudflare 提供 |
+| 12.1.1 | 只啟用最新建議的 TLS 版本 | 符合 | 2026-12-27 從 GitHub Actions 的外部主機用 `openssl` 實測：TLS 1.0、1.1 連線失敗，TLS 1.2 與 1.3 成功；由 Cloudflare 提供 |
 | 12.2.1 | 對外服務一律用 TLS，不退回明文 | 符合 | 已啟用 Cloudflare 的「Always Use HTTPS」，2026-12-27 實測 http 會以 301 轉到 https；程式抓取的外部資料也一律是 https |
-| 12.2.2 | 使用公開信任的憑證 | 符合 | 使用 GitHub 的公開憑證 |
+| 12.2.2 | 使用公開信任的憑證 | 符合 | Cloudflare 自動簽發的公開憑證（發行者 Google Trust Services，有效至 2027-02-25，自動續期），2026-12-27 從外部主機驗證通過 |
 
 ### V13 組態
 
 | 編號 | 要求（摘要） | 結果 | 說明 |
 |---|---|---|---|
-| 13.4.1 | 部署內容不含 `.git` 等版本控制資料 | 符合 | 只部署建置結果 `dist/`；實測 `/.git/config` 回 404 |
+| 13.4.1 | 部署內容不含 `.git` 等版本控制資料 | 符合 | 只部署建置結果 `dist/`；2026-12-27 實測 `https://pingnotes.dev/.git/config` 回 404 |
 
 ### V14 資料保護
 
@@ -152,12 +152,14 @@
 | 編號 | 要求（摘要） | 結果 | 說明 |
 |---|---|---|---|
 | 15.1.1 | 文件定義第三方套件的修補時限 | 符合 | 見上方「第三方套件的更新與修補時限」 |
-| 15.2.1 | 套件沒有超過修補時限 | 符合 | 2026-12-14 執行 `audit.mjs`：沒有高風險或嚴重漏洞；例外清單只有 1 項（picomatch，尚無修補版本，只在建置時處理自己的檔名規則），到期日 2026-12-31 |
+| 15.2.1 | 套件沒有超過修補時限 | 符合 | 2026-12-27 執行 `audit.mjs`：沒有高風險或嚴重漏洞，例外清單已清空（先前的 picomatch 例外不再出現於 `npm audit`，已移除）。**已知缺口**：部署用的 `wrangler` 在 `deploy.yml` 以 `npx` 固定版本（4.177.0）執行，不在 `package-lock.json` 內，所以不受 `audit.mjs` 與 Dependabot 檢查；它只在「部署」這個 job 執行，升級時要手動改版本號 |
 | 15.3.1 | 只回傳需要的資料欄位 | 不適用 | 沒有對外 API；網頁只呈現標題、摘要、連結等公開資訊 |
 
 ## 第 1 級以外，已經做到的
 
-- **內容安全政策（CSP，3.4.3，第 2 級）**：每頁都有 `<meta>` 形式的 CSP，只允許本站的程式與樣式，內嵌程式以 SHA-256 雜湊逐一列出。
+- **內容安全政策（CSP，3.4.3，第 2 級）**：每頁的 `<meta>` 內有 CSP，只允許本站的程式與樣式，內嵌程式以 SHA-256 雜湊逐一列出；2026-12-27 起同一份政策也以 HTTP 標頭送出（建置後由 `scripts/csp-headers.mjs` 合併各頁的雜湊，再加上只能用標頭設定的 `frame-ancestors 'none'`）。
+- **其他回應標頭（第 2 級）**：`X-Content-Type-Options: nosniff`、`Referrer-Policy`、`Permissions-Policy`、`Cross-Origin-Opener-Policy`，設定在 `public/_headers`。
+- **部署權限**：Cloudflare 帳號已開雙因素認證；部署用的 API Token 只有「Workers Scripts: Edit」，沒有 DNS 權限；Token 與帳號 ID 存在 GitHub 的 `cloudflare` environment secrets，且該 environment 只允許 `main` 分支使用。
 - **Referrer 政策（3.4.5，第 2 級）**：`strict-origin-when-cross-origin`，外部連結都加 `noopener noreferrer`。
 - **GitHub Actions**：預設權限唯讀，只有收集新聞的步驟能寫入 repo；所有 Actions 都以固定的版本碼（commit SHA）引用。
 - **資安回報管道**：見 [SECURITY.md](../SECURITY.md)，使用 GitHub 的私下回報功能。
@@ -178,10 +180,9 @@
 
 沒有高風險警示。
 
-**搬到 Cloudflare 之後（2026-12-27）**：上表三項依賴主機設定的警示，都已用 `public/_headers` 或 Cloudflare 設定處理：
+**搬到 Cloudflare 之後，重新掃描（2026-12-27）**
 
-- 防嵌入：回應多了 `Content-Security-Policy: frame-ancestors 'none'` 標頭（`<meta>` 形式的 CSP 照舊保留，兩者同時生效，取較嚴格者）。
-- `X-Content-Type-Options: nosniff`：已加入，首頁、靜態檔與 404 頁都有（實測）。
-- CORS：不再回傳 `Access-Control-Allow-Origin`（實測）。
-
-以上是用 `curl` 檢查回應標頭的結果；ZAP 尚未在新網址重新掃描，重掃之前，這三項只能說「標頭已實測存在」，不能說「掃描已通過」。
+- **工具與方式**：同樣是 OWASP ZAP 2.17.0，只做爬取＋被動掃描；對象是 <https://pingnotes.dev/>，爬到 420 個網址（含網站內的外部連結與靜態檔）。
+- **結果**：沒有高、中、低風險警示，只剩 2 則資訊等級：「CSP: Header & Meta」（同時有標頭與 `<meta>` 兩份 CSP，ZAP 無法合併分析，屬提醒；兩份內容一致）與「Re-examine Cache-control Directives」（頁面快取為 `max-age=0, must-revalidate`，網站沒有私人資料）。
+- 原本 GitHub Pages 時期的三項警示（CORS 回傳 `*`、缺少防嵌入標頭、缺少 `X-Content-Type-Options`）都已消失：Cloudflare 不回傳 `Access-Control-Allow-Origin`，防嵌入與 `nosniff` 由 `public/_headers` 提供。
+- **過程中的一次修正**：第一次重掃時，因為標頭裡的 CSP 只有 `frame-ancestors 'none'` 一項，ZAP 單獨評估它而報出 4 則中風險（缺少 `form-action`、萬用字元、`unsafe-inline`）。實際上瀏覽器會同時套用標頭與 `<meta>` 兩份政策、取較嚴格者，但為了不讓標頭看起來是缺漏的，改成標頭也送完整政策後，這 4 則就消失了。
