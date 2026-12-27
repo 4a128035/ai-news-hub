@@ -1,4 +1,4 @@
-/** Prefix a site path with the GitHub Pages base, e.g. url('news/') → '/ai-news-hub/news/'. */
+/** Prefix a site path with the site base (empty on the custom domain), e.g. url('news/') → '/news/'. */
 export function url(path = ''): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '')
   return `${base}/${path.replace(/^\//, '')}`

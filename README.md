@@ -2,7 +2,7 @@
 
 每天自動整理的中文 AI 新聞，依六個主題分類，看不懂的名詞有白話解說，不是資訊背景也看得懂。
 
-🌐 網站：https://4a128035.github.io/ai-news-hub/
+🌐 網站：https://pingnotes.dev/
 
 ## 網站內容
 
@@ -17,7 +17,7 @@
 
 ## 技術
 
-Astro 7・Tailwind CSS 4・GitHub Actions → GitHub Pages
+Astro 7・Tailwind CSS 4・GitHub Actions → Cloudflare（Workers 靜態資源）
 
 ## 本機開發
 
