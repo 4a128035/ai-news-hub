@@ -1,10 +1,14 @@
 {
   // Static site only: no Worker code. `wrangler deploy` uploads ./dist to Cloudflare.
   // Account ID and API token come from the CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN environment variables
-  // (GitHub Actions secrets), never from this file. The custom domain is attached in the Cloudflare dashboard.
+  // (GitHub Actions secrets), never from this file. The custom domain (pingnotes.dev) is attached in the
+  // Cloudflare dashboard, so the deploy token does not need any DNS permission.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "pingnotes",
   "compatibility_date": "2026-12-27",
+  // The site is only served from the custom domain, so the free test addresses are switched off.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
