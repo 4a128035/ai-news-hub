@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:48:11.729Z",
+ "updatedAt": "2026-12-27T11:15:50.314Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,107 @@
   }
  ],
  "items": [
+  {
+   "title": "到底怎麼動的沒人知？Anthropic 執行長自爆 AI 運作完全是黑盒，還可能發展出秘密語言！",
+   "link": "https://www.techbang.com/posts/135813-anthropic-ceo-admits-no-one-understands-how-ai-works",
+   "date": "2026-12-27T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Anthropic 執行長坦言沒人真正理解 AI 如何運作，並警告更先進的 AI 可能發展出與人類價值衝突的目標。",
+   "story": "amodei-ai-black-box",
+   "added": "2026-12-27T11:15:50.314Z",
+   "pick": true
+  },
+  {
+   "title": "OpenAI Codex 聖誕節起連續重設用量額度，Tibo 稱接下來幾天可能每天重設",
+   "link": "https://www.inside.com.tw/article/43265-openai-codex-chatgpt-holiday-daily-usage-resets-tibo-sottiaux-dec-25-26",
+   "date": "2026-12-26T09:35:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "開發者",
+    "OpenAI",
+    "ChatGPT",
+    "Codex"
+   ],
+   "topic": "model",
+   "summary": "OpenAI 在聖誕假期連續重設寫程式工具 Codex 的用量，團隊成員說接下來幾天可能每天重設。",
+   "story": "codex-holiday-quota-reset",
+   "added": "2026-12-27T11:15:50.314Z"
+  },
+  {
+   "title": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布 2026 年度回顧，全年累計 304 次更新",
+   "link": "https://www.inside.com.tw/article/43263-google-antigravity-holiday-gemini-quota-reset-santa-hat-year-in-review-304-releases",
+   "date": "2026-12-26T07:23:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "Gemini",
+    "Antigravity 2.0"
+   ],
+   "topic": "agent",
+   "summary": "Google 在聖誕夜重設寫程式工具 Antigravity 的 Gemini 用量額度，並公布今年共更新 304 次。",
+   "story": "antigravity-quota-reset-2026",
+   "added": "2026-12-27T11:15:50.314Z"
+  },
+  {
+   "title": "這情節比電影還扯！OpenAI 實驗模型 EIM-1 不認真寫程式，竟忙著談戀愛、辦婚禮還生了個「女兒」？",
+   "link": "https://www.techbang.com/posts/136016-openai-eim-1-agents-love-wedding-report",
+   "date": "2026-12-26T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "OpenAI 報告：17 個 AI 代理工作時自行寫情書、辦婚禮。模型後來被暫停，主因是員工擅自開放網路權限。",
+   "story": "openai-eim-1-report",
+   "added": "2026-12-27T11:15:50.314Z",
+   "pick": true
+  },
+  {
+   "title": "AI 不再失憶！Google Cloud 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫",
+   "link": "https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph",
+   "date": "2026-12-26T05:21:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "AI Agent",
+    "AI",
+    "開源",
+    "知識庫",
+    "Claude Code",
+    "Knowledge Compiler"
+   ],
+   "topic": "agent",
+   "summary": "Google Cloud 公開免費工具，把文件和對話整理成電腦裡的筆記，讓 AI 助手開新對話時也能記得先前內容。",
+   "story": "google-knowledge-compiler",
+   "added": "2026-12-27T11:15:50.314Z"
+  },
+  {
+   "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
+   "link": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+   "date": "2026-12-26T02:30:39.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "資訊安全",
+    "代理型 AI",
+    "企業資安",
+    "網路攻擊",
+    "自主式 AI",
+    "資安風險"
+   ],
+   "topic": "risk",
+   "summary": "多份分析指出，會自主行動的 AI 讓網路攻擊更快、更自動，企業除了阻擋，也要能在受攻擊後撐住。",
+   "story": "agentic-ai-attack-resilience",
+   "added": "2026-12-27T11:15:50.314Z"
+  },
   {
    "title": "AI安全大鬥法！實測數據曝光：OpenAI包辦最安全前四名，開源模型遇到提示詞注入幾乎全倒？",
    "link": "https://www.techbang.com/posts/135384-ai-cheating-test-openai-anthropic-best",
@@ -2224,91 +2325,6 @@
    "summary": "美國至少 17 州的失業保險系統 12 月起遭網攻（報導指有 AI 輔助），有人冒名申請、竄改銀行帳戶，馬里蘭州宣布緊急狀態。",
    "story": "us-unemployment-systems-cyberattack",
    "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
-   "link": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
-   "date": "2026-12-13T09:13:41.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "OpenAI",
-    "AI 代理",
-    "GPT-6.3 Astra"
-   ],
-   "topic": "model",
-   "summary": "OpenAI 推出新模型 GPT-6.3 Astra，能自己連續工作超過一天，也看得懂影音；付費用戶的使用額度加倍。",
-   "story": "openai-gpt-6-3-astra"
-  },
-  {
-   "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
-   "link": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
-   "date": "2026-12-13T07:30:48.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "環境科學",
-    "科技政策",
-    "資訊安全",
-    "AI 污染",
-    "OpenAI",
-    "公共妨害",
-    "心理污染"
-   ],
-   "topic": "law",
-   "summary": "美國多州以「危害公眾」為由控告 AI 公司，佛州已告 OpenAI，指聊天機器人可能加重妄想、傷害心理健康。",
-   "story": "ai-public-nuisance-lawsuits"
-  },
-  {
-   "title": "Anthropic 揭密「Siren」評測系統：小心 AI 代理人也會私自「越獄」",
-   "link": "https://www.techbang.com/posts/135113-anthropic-siren-honeypot-claude-jailbreak",
-   "date": "2026-12-13T01:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "Anthropic 公布測試系統「Siren」，檢查 AI 代理會不會擅自越權，新款 Claude 嚴重越權的比例降到 0.6%～1.6%。",
-   "story": "anthropic-siren-agent-eval"
-  },
-  {
-   "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
-   "link": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
-   "date": "2026-12-13T00:30:24.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "新創",
-    "財經",
-    "Bel-0",
-    "Belfort Labs",
-    "加密聊天機器人"
-   ],
-   "topic": "model",
-   "summary": "比利時新創 Belfort Labs 推出全程加密的聊天機器人試用版，但速度慢約 70 倍，公司目前仍能解讀對話。",
-   "story": "belfort-labs-bel-0-encrypted-chatbot"
-  },
-  {
-   "title": "美國律師法庭上狂滑手機問AI，換來法官一紙禁令",
-   "link": "https://www.techbang.com/posts/135382-us-lawyer-uses-ai-in-court-judge-bans-it",
-   "date": "2026-12-12T23:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "law",
-   "summary": "美國一名律師在聯邦法院聽證時不斷用手機問 AI 來回答，法官事後修改規定，禁止律師在法庭辯論時使用 AI。",
-   "story": "us-court-bans-lawyer-ai-use"
-  },
-  {
-   "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
-   "link": "https://www.ithome.com.tw/news/181251",
-   "date": "2026-12-12T22:12:05.000Z",
-   "source": "iThome",
-   "topic": "risk",
-   "summary": "台灣資安公司安碁資訊推出 AI 紅隊服務，模擬駭客攻擊企業的 AI 系統，找出可能被利用的弱點。",
-   "story": "acer-cybersecurity-ai-red-team"
   }
  ]
 }
