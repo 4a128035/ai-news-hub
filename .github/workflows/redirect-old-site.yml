@@ -1,0 +1,31 @@
+name: Redirect the old GitHub Pages address
+
+# One-off, run by hand after the Cloudflare site is live. It replaces the old GitHub Pages site with a page
+# that sends visitors to the same path on the new domain. GitHub Pages cannot send a real 301.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  redirect:
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      # The same file answers every address: it is the index page and the 404 page.
+      - run: mkdir out && cp old-site/index.html out/index.html && cp old-site/index.html out/404.html
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: out
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
