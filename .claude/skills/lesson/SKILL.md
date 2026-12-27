@@ -108,4 +108,4 @@ git push
 
 ## 7. 回報
 
-用中文告訴使用者：已上架哪一課、GitHub 正在部署約 1 分鐘後更新、網址（`/ai-news-hub/course/<series>/lesson-NN/`）。
+用中文告訴使用者：已上架哪一課、GitHub 正在部署約 1 分鐘後更新、網址（`/course/<series>/lesson-NN/`，網站是 https://pingnotes.dev）。

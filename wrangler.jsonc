@@ -1,0 +1,12 @@
+{
+  // Static site only: no Worker code. `wrangler deploy` uploads ./dist to Cloudflare.
+  // Account ID and API token come from the CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN environment variables
+  // (GitHub Actions secrets), never from this file. The custom domain is attached in the Cloudflare dashboard.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pingnotes",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

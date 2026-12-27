@@ -10,8 +10,7 @@ const themeInit = readFileSync(new URL('./src/scripts/theme-init.js', import.met
 const themeInitHash = /** @type {`sha256-${string}`} */ (`sha256-${createHash('sha256').update(themeInit).digest('base64')}`)
 
 export default defineConfig({
-  site: 'https://4a128035.github.io',
-  base: '/ai-news-hub',
+  site: 'https://pingnotes.dev',
   trailingSlash: 'always',
   vite: {
     plugins: [tailwindcss()],
