@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:15:50.314Z",
+ "updatedAt": "2026-12-29T11:05:17.129Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,351 @@
   }
  ],
  "items": [
+  {
+   "title": "Google Gemini 新規 2027 年 1 月上路：來源標示趨嚴、違規恐波及全帳號",
+   "link": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
+   "date": "2026-12-29T04:00:10.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "AI 內容",
+    "AI 服務",
+    "AI 規範",
+    "歐盟 AI 法案",
+    "生成式 AI"
+   ],
+   "topic": "risk",
+   "summary": "Google 更新 Gemini 等 AI 服務的使用規範，2027 年 1 月上路，來源標示要求更嚴，違規可能影響整個帳號。",
+   "story": "gemini-policy-update",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "OpenAI、Anthropic 遭前員工爆料放寬 AI 安全審查標準！美國 4 州提告要求獨立審查",
+   "link": "https://www.inside.com.tw/article/43281-four-us-states-sue-openai-anthropic-over-ai-safety-standards",
+   "date": "2026-12-29T03:58:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "安全",
+    "AI",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topic": "law",
+   "summary": "美國四州控告 AI 公司案公開 7 名研究人員證詞，指業者為趕進度放寬安全審查；OpenAI、Anthropic 否認。",
+   "story": "us-four-states-sue-ai-firms",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "美晶片出口管制法案將生效，經長：AI 趨勢不變、訂單持續",
+   "link": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue/",
+   "date": "2026-12-29T03:30:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "IC 設計",
+    "半導體",
+    "國際貿易",
+    "晶片",
+    "AI 晶片",
+    "晶片出口管制",
+    "龔明鑫"
+   ],
+   "topic": "law",
+   "summary": "美國國會通過的 AI 晶片出口管制法案，川普不簽署也不否決，仍將在 2027 年 1 月 2 日生效。",
+   "story": "us-ai-chip-export-law",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "Sony 更新 PlayStation 全球隱私政策：納玩家數據訓練 AI 模型，退出機制與用途成謎",
+   "link": "https://ccc.technews.tw/2026/12/29/sony-privacy-policy-update-controversy/",
+   "date": "2026-12-29T02:40:19.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PlayStation",
+    "資訊安全",
+    "電子娛樂",
+    "AI 訓練",
+    "機器學習模型",
+    "隱私"
+   ],
+   "topic": "risk",
+   "summary": "Sony 更新 PlayStation 全球隱私政策，將用玩家數據訓練 AI 模型，如何退出和實際用途仍不清楚。",
+   "story": "playstation-privacy-ai-training",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "Claude Desktop被爆內藏裝置掃描模組，Anthropic緊急撤銷",
+   "link": "https://www.ithome.com.tw/news/181737",
+   "date": "2026-12-29T02:12:56.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Claude 電腦版被發現暗藏會蒐集裝置資訊的模組，Anthropic 稱是防帳號濫用的測試，已在新版移除。",
+   "story": "claude-desktop-hidden-module",
+   "added": "2026-12-29T11:05:17.129Z",
+   "pick": true
+  },
+  {
+   "title": "遭批「間諜軟體」，Claude 桌面版移除 Umber Finch 隱藏模組",
+   "link": "https://infosecu.technews.tw/2026/12/29/anthropic-updates-claude-desktop-to-remove-a-recent-fraud-prevention-test/",
+   "date": "2026-12-29T02:04:36.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "資訊安全",
+    "Anthropic"
+   ],
+   "topic": "risk",
+   "summary": "Claude 電腦版被發現暗藏會蒐集裝置資訊的模組，Anthropic 稱是防帳號濫用的測試，已在新版移除。",
+   "story": "claude-desktop-hidden-module",
+   "added": "2026-12-29T11:05:17.129Z",
+   "pick": true
+  },
+  {
+   "title": "AI 代理助攻入侵五個遊戲下載網站，將合法下載檔案替換成惡意程式",
+   "link": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/",
+   "date": "2026-12-29T00:20:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "網路",
+    "資訊安全",
+    "Censys",
+    "PentestCode",
+    "多代理滲透測試",
+    "惡意執行檔",
+    "殭屍程式"
+   ],
+   "topic": "risk",
+   "summary": "資安人員發現，有駭客利用 AI 工具入侵五個遊戲下載網站，把正常的下載檔案換成惡意程式。",
+   "story": "game-download-sites-ai-hack",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "南韓推出全民免費 AI 服務「ModuAI」！效能達付費版 90%、三大財團聯手打造",
+   "link": "https://www.techbang.com/posts/136156-south-korea-lee-jae-myung-free-moduai-investment",
+   "date": "2026-12-28T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "南韓推出全民免費的 AI 服務 ModuAI，由 SK 電訊、Kakao、KT 合作提供，政府明年約投入 2,500 億韓元。",
+   "story": "korea-moduai",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "川普改口拒簽對中 AI 晶片出口管制法案，仍將放行生效",
+   "link": "https://www.inside.com.tw/article/43275-trump-china-ai-chip-export-control-bill",
+   "date": "2026-12-28T03:48:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "科技政策與法律",
+    "晶片",
+    "台灣",
+    "川普",
+    "半導體",
+    "晶片法案",
+    "美中關係",
+    "出口管制"
+   ],
+   "topic": "law",
+   "summary": "美國國會通過的 AI 晶片出口管制法案，川普不簽署也不否決，仍將在 2027 年 1 月 2 日生效。",
+   "story": "us-ai-chip-export-law",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "研究：病患一再反駁 AI 就放棄安全醫療建議，僅 16.7% 對話全程安全",
+   "link": "https://infosecu.technews.tw/2026/12/28/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "date": "2026-12-28T02:40:13.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "生物科技",
+    "資訊安全",
+    "醫療科技",
+    "AI",
+    "Claude Opus 5",
+    "DeepSeek-V4 Pro",
+    "Gemini 3.6 Flash"
+   ],
+   "topic": "risk",
+   "summary": "研究發現，病患一再反駁時，AI 可能放棄安全的醫療建議，只有 16.7% 的對話全程安全。",
+   "story": "ai-medical-advice-pushback",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
+   "link": "https://www.ithome.com.tw/news/181690",
+   "date": "2026-12-28T02:12:59.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "韓國海關入境申報網站遭疑似 AI 工具攻擊，約 86 萬名旅客的姓名、生日、部分護照號碼可能外洩。",
+   "story": "korea-customs-ai-attack",
+   "added": "2026-12-29T11:05:17.129Z",
+   "pick": true
+  },
+  {
+   "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
+   "link": "https://www.ithome.com.tw/news/181686",
+   "date": "2026-12-28T02:12:33.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Google 更新 AI 使用政策，禁止用 Gemini 破解主流加密技術，避免網路通訊和金融安全受威脅。",
+   "story": "gemini-policy-update",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "Google測試「AI摘要」全新廣告版位！推輪播格式與對話式贊助推薦，力圖挽救點擊率與營收成長",
+   "link": "https://www.techbang.com/posts/136042-google-ai-overview-ads-carousel-conversational-format",
+   "date": "2026-12-28T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "model",
+   "summary": "Google 正測試在搜尋的「AI 摘要」放輪播廣告，並規劃由 AI 說明推薦理由的贊助內容。",
+   "story": "google-ai-overview-ads",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "川普不簽署也不否決，AI 晶片管制法案仍將於 1/2 生效",
+   "link": "https://technews.tw/2026/12/28/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/",
+   "date": "2026-12-28T01:20:47.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "半導體",
+    "國際貿易",
+    "晶片",
+    "MegaSpeed",
+    "出口管制",
+    "川普"
+   ],
+   "topic": "law",
+   "summary": "美國國會通過的 AI 晶片出口管制法案，川普不簽署也不否決，仍將在 2027 年 1 月 2 日生效。",
+   "story": "us-ai-chip-export-law",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "AI 詐騙再進化！光靠強密碼不夠看，專家點名「簡訊驗證碼」成最大破口",
+   "link": "https://finance.technews.tw/2026/12/28/ai-scam-tactics-upgrade/",
+   "date": "2026-12-28T00:30:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "理財",
+    "資訊安全",
+    "交易警示",
+    "個人資金",
+    "密碼",
+    "帳戶盜用",
+    "網路攻擊"
+   ],
+   "topic": "risk",
+   "summary": "專家提醒，AI 詐騙手法升級，光靠強密碼已不夠，簡訊驗證碼成為最大破口。",
+   "story": "sms-code-ai-scam",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "Gemini Carbon、Neon 加上密碼分析防護，防堵主流加密遭破解",
+   "link": "https://infosecu.technews.tw/2026/12/28/google-adds-dedicated-safeguards-against-cryptanalysis-misuse-in-gemini/",
+   "date": "2026-12-28T00:14:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "PQC",
+    "資訊安全"
+   ],
+   "topic": "risk",
+   "summary": "Google 更新 AI 使用政策，禁止用 Gemini 破解主流加密技術，避免網路通訊和金融安全受威脅。",
+   "story": "gemini-policy-update",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "既有生成式AI系統得加上「機器看得懂」的標記，歐盟AI內容標記寬限期12月2日屆滿",
+   "link": "https://www.ithome.com.tw/news/181732",
+   "date": "2026-12-27T22:12:18.000Z",
+   "source": "iThome",
+   "topic": "law",
+   "summary": "歐盟規定 AI 生成內容要加上機器能辨識的標記，寬限期 12 月 2 日已結束，違規最高罰全球營收 3%。",
+   "story": "eu-ai-content-marking",
+   "added": "2026-12-29T11:05:17.129Z",
+   "pick": true
+  },
+  {
+   "title": "AI乳癌篩檢報告能否不經醫師判讀？美國FDA明年1月將審議自主判讀AI",
+   "link": "https://www.ithome.com.tw/news/181734",
+   "date": "2026-12-27T22:12:07.000Z",
+   "source": "iThome",
+   "topic": "law",
+   "summary": "美國 FDA 將在 2027 年 1 月審議一款乳癌篩檢 AI，討論能否讓它不經醫師，自行完成無異常的報告。",
+   "story": "fda-ai-mammogram",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+   "link": "https://www.ithome.com.tw/news/181707",
+   "date": "2026-12-27T18:12:20.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "駭客用 AI 攻擊工具 ARTEX 鎖定 51 個美國政府組織，AI 還冒充空軍上校申請帳號，並竊取資料。",
+   "story": "artex-us-government",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
+   "link": "https://www.ithome.com.tw/news/181708",
+   "date": "2026-12-27T18:12:15.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "美國醫療機構 Orlando Health 遭 AI 駭客工具攻擊，關閉部分系統逾一週，病歷和預約受影響，急診照常。",
+   "story": "orlando-health-artex",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+   "link": "https://www.ithome.com.tw/news/181703",
+   "date": "2026-12-27T17:12:54.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "駭客用 AI 攻擊工具 ARTEX 鎖定 51 個美國政府組織，AI 還冒充空軍上校申請帳號，並竊取資料。",
+   "story": "artex-us-government",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "Google Gemini爆出重大隱私漏洞！移除用戶ID竟能即時偷看全球對話標題，研究員獲頒3.1萬美元獎金",
+   "link": "https://www.techbang.com/posts/136027-google-gemini-privacy-vulnerability-chat-titles",
+   "date": "2026-12-27T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "研究員發現 Gemini 漏洞，不登入也能看到別人的對話標題；對話內容未外洩，Google 已在 11 月修復。",
+   "story": "gemini-chat-title-leak",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "title": "比對手慢太久！iPhone用戶還要等，新一代Siri AI Agent傳最快2027年底才現身",
+   "link": "https://www.techbang.com/posts/135068-apple-ai-agent-delayed-to-2027",
+   "date": "2026-12-27T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "agent",
+   "summary": "外媒報導，蘋果能自動辦事的新一代 Siri 最快 2027 年底才推出，進度落後對手。",
+   "story": "apple-siri-agent-2027",
+   "added": "2026-12-29T11:05:17.129Z"
+  },
   {
    "title": "到底怎麼動的沒人知？Anthropic 執行長自爆 AI 運作完全是黑盒，還可能發展出秘密語言！",
    "link": "https://www.techbang.com/posts/135813-anthropic-ceo-admits-no-one-understands-how-ai-works",
@@ -1895,436 +2240,6 @@
    "summary": "微軟在 Copilot 生成或修改的 Office 文件加上 AI 標記，預設開啟且無法關閉，但沒有標記不代表一定是人寫的。",
    "story": "microsoft-office-copilot-ai-labels",
    "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "GPT-6 效能大突破！OpenAI 推出 Skydive 電腦操作功能 讓 AI 幫你點滑鼠、修圖速度快 10 倍",
-   "link": "https://www.techbang.com/posts/135717-openai-skydive-real-time-video-streaming",
-   "date": "2026-12-15T10:05:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "agent",
-   "summary": "OpenAI 推出 Skydive，讓 ChatGPT 用語音或文字即時操控 Mac 電腦，比舊功能快 10 倍以上，先開放部分付費用戶。",
-   "story": "openai-skydive",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "Apple Watch 兩大 AI 功能延後推出！當手錶開始聆聽周遭，誰來保障旁人的隱私？",
-   "link": "https://www.inside.com.tw/article/43183-apple-watch-siri-recap-live-rewind-delay-privacy",
-   "date": "2026-12-15T10:01:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Apple",
-    "資安",
-    "siri",
-    "人工智慧",
-    "Apple Watch",
-    "隱私",
-    "爭議",
-    "Siri AI"
-   ],
-   "topic": "device",
-   "summary": "Apple Watch 兩項會聆聽周遭聲音的 AI 新功能延後推出，外界對旁人隱私的疑慮仍未消除。",
-   "story": "apple-watch-ai-features-delayed",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "紐約市立法禁止 AI 個人化定價 新法明年底生效",
-   "link": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
-   "date": "2026-12-15T08:10:06.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技生活",
-    "財經",
-    "個人化定價",
-    "零售業"
-   ],
-   "topic": "law",
-   "summary": "紐約市立法禁止 AI 個人化定價（依每個人的資料開出不同價格），新法明年底生效。",
-   "story": "nyc-bans-ai-personalized-pricing",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "Gemini agent 也來了！打造跨裝置持續對話與背景任務處理、還可以打電話，首波開放 4 國免費使用",
-   "link": "https://www.techbang.com/posts/135715-gemini-agent-cross-device-calling-background-tasks",
-   "date": "2026-12-15T07:01:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "agent",
-   "summary": "Google 推出 Gemini 代理人，能整理郵件行程、比價下單、打電話給商家，重要操作會先問你；先在美加澳韓免費開放。",
-   "story": "google-gemini-agent",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "ChatGPT 能用說的操控 Mac 了！OpenAI 推出 Skydive，速度達現有電腦操作功能 10 倍以上",
-   "link": "https://www.inside.com.tw/article/43177-openai-skydive-chatgpt-voice-control-mac",
-   "date": "2026-12-15T06:16:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "OpenAI",
-    "人工智慧",
-    "電腦操作",
-    "GPT-6.1 Terra",
-    "人機介面",
-    "Skydive"
-   ],
-   "topic": "agent",
-   "summary": "OpenAI 推出 Skydive，讓 ChatGPT 用語音或文字即時操控 Mac 電腦，比舊功能快 10 倍以上，先開放部分付費用戶。",
-   "story": "openai-skydive",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "OpenAI 正式發表 GPT-6.3 Astra！首次原生理解音訊與影片，單次任務可獨立運作逾 24 小時",
-   "link": "https://www.techbang.com/posts/135665-openai-gpt-6-3-astra-native-audio-video-tasks",
-   "date": "2026-12-15T06:15:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "model",
-   "summary": "OpenAI 推出新模型 GPT-6.3 Astra，能自己連續工作超過一天，也看得懂影音；付費用戶的使用額度加倍。",
-   "story": "openai-gpt-6-3-astra",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "繁體中文版 Siri AI 正式上線",
-   "link": "https://technews.tw/2026/12/15/siri-ai-traditional-chinese/",
-   "date": "2026-12-15T04:51:09.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Apple",
-    "科技生活",
-    "Siri AI",
-    "繁體中文",
-    "蘋果"
-   ],
-   "topic": "model",
-   "summary": "蘋果推出繁中版 Siri AI 測試版，能看懂螢幕、跨 App 辦事，需 iPhone 15 Pro 以上，正式版預計年底前推出。",
-   "story": "apple-siri-ai-zh-tw",
-   "added": "2026-12-16T11:26:30.488Z",
-   "pick": true
-  },
-  {
-   "title": "【10 種用法一次看】Apple Siri AI 繁中版登場！能一次處理千封郵件、整理桌面",
-   "link": "https://www.inside.com.tw/article/43176-apple-siri-ai-traditional-chinese-ios-27-3",
-   "date": "2026-12-15T04:27:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Apple",
-    "人工智慧",
-    "siri",
-    "Apple Intelligence"
-   ],
-   "topic": "model",
-   "summary": "蘋果推出繁中版 Siri AI 測試版，能看懂螢幕、跨 App 辦事，需 iPhone 15 Pro 以上，正式版預計年底前推出。",
-   "story": "apple-siri-ai-zh-tw",
-   "added": "2026-12-16T11:26:30.488Z",
-   "pick": true
-  },
-  {
-   "title": "使用中文的駭客組織以AI代理人竊密、掠財，臺灣遭鎖定組織全球最多",
-   "link": "https://www.ithome.com.tw/news/181319",
-   "date": "2026-12-15T04:12:38.000Z",
-   "source": "iThome",
-   "topic": "risk",
-   "summary": "資安公司 Zscaler 發現中文駭客組織用 AI 代理自動入侵政府與加密貨幣平台，鎖定 50 多家組織，台灣 6 家居全球之冠。",
-   "story": "chinese-hackers-ai-agents-taiwan",
-   "added": "2026-12-16T11:26:30.488Z",
-   "pick": true
-  },
-  {
-   "title": "iOS 27.3 推出！Siri AI 繁體中文版上線：跨 App 操作、視覺辨識實測，4 大有感進化一次看",
-   "link": "https://www.techbang.com/posts/135591-siri-ai-chinese-hands-on",
-   "date": "2026-12-15T03:55:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "教學"
-   ],
-   "topic": "model",
-   "summary": "蘋果推出繁中版 Siri AI 測試版，能看懂螢幕、跨 App 辦事，需 iPhone 15 Pro 以上，正式版預計年底前推出。",
-   "story": "apple-siri-ai-zh-tw",
-   "added": "2026-12-16T11:26:30.488Z",
-   "pick": true
-  },
-  {
-   "title": "ChatGPT 能力大躍進，Skydive 新功能操控電腦快 17 倍",
-   "link": "https://technews.tw/2026/12/15/using-skydive-in-the-chatgpt-desktop-app/",
-   "date": "2026-12-15T03:44:11.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "OpenAI",
-    "電腦"
-   ],
-   "topic": "agent",
-   "summary": "OpenAI 推出 Skydive，讓 ChatGPT 用語音或文字即時操控 Mac 電腦，比舊功能快 10 倍以上，先開放部分付費用戶。",
-   "story": "openai-skydive",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "Muse 之後 Google 免費 AI 助理也來了！Gemini Agent 全年無休看信、購物一句話就交辦",
-   "link": "https://www.inside.com.tw/article/43174-google-gemini-agent-tab-proactive-chat-free-us-canada-australia-south-korea",
-   "date": "2026-12-15T03:37:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Google",
-    "人工智慧",
-    "AI Agent",
-    "語音助理",
-    "隱私",
-    "AI 代理"
-   ],
-   "topic": "agent",
-   "summary": "Google 推出 Gemini 代理人，能整理郵件行程、比價下單、打電話給商家，重要操作會先問你；先在美加澳韓免費開放。",
-   "story": "google-gemini-agent",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "OpenAI推出Skydive，讓AI即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式",
-   "link": "https://www.ithome.com.tw/news/181301",
-   "date": "2026-12-15T02:12:42.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "OpenAI 推出 Skydive，讓 ChatGPT 用語音或文字即時操控 Mac 電腦，比舊功能快 10 倍以上，先開放部分付費用戶。",
-   "story": "openai-skydive",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "Google重新打造Gemini個人AI代理人，迎戰Meta Muse及OpenAI Dots",
-   "link": "https://www.ithome.com.tw/news/181302",
-   "date": "2026-12-15T02:12:33.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "Google 推出 Gemini 代理人，能整理郵件行程、比價下單、打電話給商家，重要操作會先問你；先在美加澳韓免費開放。",
-   "story": "google-gemini-agent",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "AI 竊聽疑慮難消 Apple Watch 兩大新功能延後上線",
-   "link": "https://technews.tw/2026/12/15/ai-eavesdropping-concerns-apple-watch-delays-new-features/",
-   "date": "2026-12-15T01:40:38.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Apple",
-    "Apple Intelligence",
-    "Apple Watch",
-    "AI 竊聽",
-    "Live Rewind",
-    "Siri Recap",
-    "蘋果"
-   ],
-   "topic": "device",
-   "summary": "Apple Watch 兩項會聆聽周遭聲音的 AI 新功能延後推出，外界對旁人隱私的疑慮仍未消除。",
-   "story": "apple-watch-ai-features-delayed",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "OpenAI更新旗艦模型GPT-6.3 Astra，新增24小時持續推理與原生影音理解能力",
-   "link": "https://www.ithome.com.tw/news/181279",
-   "date": "2026-12-15T00:12:00.000Z",
-   "source": "iThome",
-   "topic": "model",
-   "summary": "OpenAI 推出新模型 GPT-6.3 Astra，能自己連續工作超過一天，也看得懂影音；付費用戶的使用額度加倍。",
-   "story": "openai-gpt-6-3-astra",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "挑戰 Muse！全新助理 Gemini agent 登場，Google 生態系大力支援",
-   "link": "https://technews.tw/2026/12/15/google-introduces-the-new-gemini-agent/",
-   "date": "2026-12-15T00:04:46.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "AI agent",
-    "Gemini 4",
-    "Gemini Live"
-   ],
-   "topic": "agent",
-   "summary": "Google 推出 Gemini 代理人，能整理郵件行程、比價下單、打電話給商家，重要操作會先問你；先在美加澳韓免費開放。",
-   "story": "google-gemini-agent",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
-   "link": "https://www.ithome.com.tw/news/181346",
-   "date": "2026-12-14T23:12:50.000Z",
-   "source": "iThome",
-   "topic": "risk",
-   "summary": "微軟發現駭客用 AI 代理工具入侵一款診斷軟體的更新管道，不到 2 小時散布竊密程式，數百家企業受害。",
-   "story": "deutz-serdia-ai-supply-chain-attack",
-   "added": "2026-12-16T11:26:30.488Z"
-  },
-  {
-   "title": "勞動部發布職場AI應用指引，錄取、考核及解僱等重要人事決策仍宜由人員判斷",
-   "link": "https://www.ithome.com.tw/news/181348",
-   "date": "2026-12-14T22:12:56.000Z",
-   "source": "iThome",
-   "topic": "law",
-   "summary": "勞動部發布雇主使用 AI 的指引，提醒錄取、考核、升遷、解僱等重要人事決定應由人判斷，也要注意歧視與個資問題。",
-   "story": "tw-labor-ministry-ai-guidelines",
-   "added": "2026-12-16T11:26:30.488Z",
-   "pick": true
-  },
-  {
-   "title": "Anthropic 遭控遊說華府操控 AI 監管！薩克斯：恐藉合規門檻打壓開源模型",
-   "link": "https://www.inside.com.tw/article/43165-anthropic-david-sacks-ai-regulation-compute-threshold-open-source",
-   "date": "2026-12-14T07:35:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "科技政策與法律",
-    "人工智慧",
-    "Anthropic",
-    "AI",
-    "開源模型",
-    "人工智慧監管",
-    "政治遊說"
-   ],
-   "topic": "law",
-   "summary": "Anthropic 執行長受訪時被質疑花大錢遊說華府，他承認是為了對抗反監管勢力；也有人批評此舉恐藉法規打壓開源模型。",
-   "story": "anthropic-lobbying-regulation",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "想退坑 Meta AI 助理 Muse？刪 App 沒用，得進設定「重置」才算真的清掉",
-   "link": "https://www.techbang.com/posts/135653-how-to-properly-reset-meta-ai-muse",
-   "date": "2026-12-14T06:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "Meta 的 AI 助理 Muse 把記憶存在雲端，刪掉 App 不會清除，要到設定裡「重置」；預設也會拿資料改進 AI。",
-   "story": "meta-muse-reset-privacy",
-   "added": "2026-12-14T11:28:39.760Z",
-   "pick": true
-  },
-  {
-   "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
-   "link": "https://www.ithome.com.tw/news/181277",
-   "date": "2026-12-14T04:12:05.000Z",
-   "source": "iThome",
-   "topic": "risk",
-   "summary": "數位發展部用四家公司的資安 AI 模型檢測政府系統，找出 2,174 個嚴重和高風險漏洞，明年 1 月起擴大掃描。",
-   "story": "taiwan-gov-ai-vulnerability-scan",
-   "added": "2026-12-14T11:28:39.760Z",
-   "pick": true
-  },
-  {
-   "title": "歐盟《人工智慧法案》AI 脫衣禁令正式生效！違規最高重罰新台幣 12 億元或全球年營收 7%",
-   "link": "https://www.techbang.com/posts/135530-eu-ai-act-ai-undressing-ban-fines",
-   "date": "2026-12-14T03:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "law",
-   "summary": "歐盟 AI 法案禁止未經同意用 AI 產生裸露影像的「脫衣」應用，12 月 2 日起實施，違者最高罰全球年營收 7%。",
-   "story": "eu-ai-act-nudify-ban",
-   "added": "2026-12-14T11:28:39.760Z",
-   "pick": true
-  },
-  {
-   "title": "Google Search Live 導入視覺回饋功能，由 Gemini 4 Live 強力驅動",
-   "link": "https://www.kocpc.com.tw/archives/707055",
-   "date": "2026-12-14T03:02:20.000Z",
-   "source": "電腦王阿達",
-   "tags": [
-    "AI 趨勢與相關新聞",
-    "ai",
-    "Google",
-    "Search Live",
-    "視覺回饋"
-   ],
-   "topic": "model",
-   "summary": "Google 搜尋的即時語音對話加入畫面輔助，由新模型 Gemini 4 Live 驅動，會在螢幕顯示步驟和比較表，回應也更快。",
-   "story": "google-search-live-gemini-4-live",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "真的有收買華府政客！Dario Amodei《60 分鐘》81 分鐘完整版 5 大爭議：承認砸錢打監管戰、暗酸白宮顧問、連重大決策都問 Claude",
-   "link": "https://www.kocpc.com.tw/archives/707053",
-   "date": "2026-12-14T02:43:20.000Z",
-   "source": "電腦王阿達",
-   "tags": [
-    "AI 趨勢與相關新聞",
-    "最新科技新聞",
-    "Anthropic",
-    "Claude",
-    "Dario Amodei"
-   ],
-   "topic": "law",
-   "summary": "Anthropic 執行長受訪時被質疑花大錢遊說華府，他承認是為了對抗反監管勢力；也有人批評此舉恐藉法規打壓開源模型。",
-   "story": "anthropic-lobbying-regulation",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
-   "link": "https://www.ithome.com.tw/news/181270",
-   "date": "2026-12-14T02:12:42.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "Anthropic 把會自己辦事的 AI 代理 Claude Duet 開放給台灣等 150 多國的付費用戶，能代為規劃並執行工作。",
-   "story": "claude-duet-150-countries",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "【擴散篇】從4個Agent應用到全府8萬人，臺北市政府如何實現AI無門檻、人人都能用？",
-   "link": "https://www.ithome.com.tw/news/179779",
-   "date": "2026-12-13T19:12:44.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
-   "story": "taipei-civiclaw-ai-agent",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "【治理篇】從「用工序換算力」到資安與行政制度，臺北市政府如何治理AI Agent？",
-   "link": "https://www.ithome.com.tw/news/179732",
-   "date": "2026-12-13T19:12:31.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
-   "story": "taipei-civiclaw-ai-agent",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "【起源篇】從公務員缺工到CiviClaw的誕生，臺北市政府為何發展AI Agent？",
-   "link": "https://www.ithome.com.tw/news/179690",
-   "date": "2026-12-13T19:12:17.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
-   "story": "taipei-civiclaw-ai-agent",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "臺北市政府AI轉型之路",
-   "link": "https://www.ithome.com.tw/article/181249",
-   "date": "2026-12-13T19:12:06.000Z",
-   "source": "iThome",
-   "topic": "agent",
-   "summary": "臺北市政府自組團隊打造 AI 公務代理人 CiviClaw 幫公務員辦事，目標 2027 年底全府都能使用。",
-   "story": "taipei-civiclaw-ai-agent",
-   "added": "2026-12-14T11:28:39.760Z"
-  },
-  {
-   "title": "美國17州失業保險系統遭AI輔助網攻，部分州政府薪資與承包款項支付系統亦因服務商資安事件而停擺",
-   "link": "https://www.ithome.com.tw/news/181280",
-   "date": "2026-12-13T17:12:01.000Z",
-   "source": "iThome",
-   "topic": "risk",
-   "summary": "美國至少 17 州的失業保險系統 12 月起遭網攻（報導指有 AI 輔助），有人冒名申請、竄改銀行帳戶，馬里蘭州宣布緊急狀態。",
-   "story": "us-unemployment-systems-cyberattack",
-   "added": "2026-12-14T11:28:39.760Z"
   }
  ]
 }
