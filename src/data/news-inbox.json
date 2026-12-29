@@ -1,9 +1,151 @@
 {
- "updatedAt": "2026-12-29T04:03:35.806Z",
+ "updatedAt": "2026-12-29T16:50:41.219Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+   "link": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+   "date": "2026-12-29T10:50:28.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "社群",
+    "Adam Mosseri",
+    "AI 龍頭",
+    "Anthropic",
+    "IPO",
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "AI也要領薪水？Anthropic驚傳曾討論給Claude「人權」與銀行帳戶，官方急發聲明澄清",
+   "link": "https://www.techbang.com/posts/135983-anthropic-s1-filing-ai-salaries-bank-accounts",
+   "date": "2026-12-29T08:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
+   "link": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+   "date": "2026-12-29T08:10:36.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "半導體",
+    "國際貿易",
+    "晶片",
+    "財經",
+    "AI 晶片",
+    "SpaceX"
+   ]
+  },
+  {
+   "title": "Sony隱私權政策悄悄改寫！PlayStation玩家資料將用於訓練AI，且不提供拒絕退出選項",
+   "link": "https://www.techbang.com/posts/136115-sony-playstation-ai-training-no-opt-out",
+   "date": "2026-12-29T08:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
+   "link": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
+   "date": "2026-12-29T07:59:34.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "iOS",
+    "OpenAI",
+    "Codex Cloud",
+    "預覽"
+   ]
+  },
+  {
+   "title": "Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI",
+   "link": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
+   "date": "2026-12-29T06:40:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "資訊安全",
+    "AI 代理",
+    "AI 實驗室",
+    "AI 監督",
+    "Google DeepMind"
+   ]
+  },
+  {
+   "title": "粉絲靠 AI 製鬼滅之刃電影完結篇，索尼出手下架",
+   "link": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
+   "date": "2026-12-29T06:30:51.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "電子娛樂",
+    "AI 工具",
+    "電影",
+    "鬼滅之刃"
+   ]
+  },
+  {
+   "title": "Apple MacBook Pro 14 M6 評測：M6 晶片、16GB 記憶體實測，本地 AI 應用跑得動嗎？",
+   "link": "https://www.techbang.com/posts/135989-macbook-pro-14-m6-review-local-ai-performance",
+   "date": "2026-12-29T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "評測"
+   ]
+  },
+  {
+   "title": "AI 寫程式只要幾分鐘，審查卻要好幾天：我們讓另一個 AI 專門來找碴（讀者來稿）",
+   "link": "https://www.techbang.com/posts/135440-using-ai-to-speed-up-code-reviews",
+   "date": "2026-12-29T06:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器",
+   "link": "https://www.ithome.com.tw/news/181755",
+   "date": "2026-12-29T04:12:39.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
+   "link": "https://www.ithome.com.tw/news/181760",
+   "date": "2026-12-29T04:12:33.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險",
+   "link": "https://www.ithome.com.tw/news/181759",
+   "date": "2026-12-29T04:12:15.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
+   "link": "https://www.ithome.com.tw/news/181773",
+   "date": "2026-12-28T20:12:13.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏洞企圖竊取AI模型的API金鑰",
+   "link": "https://www.ithome.com.tw/news/181771",
+   "date": "2026-12-28T19:12:33.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
   {
    "link": "https://www.ithome.com.tw/news/181282",
