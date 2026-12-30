@@ -1,9 +1,186 @@
 {
- "updatedAt": "2026-12-29T16:50:41.219Z",
+ "updatedAt": "2026-12-30T02:19:13.226Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "貝瑞：AI 泡沫破了但美股仍可能創高 伺機空輝達",
+   "link": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
+   "date": "2026-12-30T02:15:09.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "財經",
+    "AI 資本支出",
+    "AI基礎建設",
+    "輝達"
+   ]
+  },
+  {
+   "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
+   "link": "https://technews.tw/2026/12/30/jensen-huang-controversy-nvidia-ai-market-grip-loosening/",
+   "date": "2026-12-30T01:45:32.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "GPU",
+    "OpenAI",
+    "處理器",
+    "AI 晶片",
+    "Cuda",
+    "晶圓代工",
+    "輝達"
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra 學會聽聲辨字！僅靠手機錄下寫字摩擦聲，零訓練神經網路成功還原完整英文句子",
+   "link": "https://www.techbang.com/posts/136085-gpt-6-3-astra-transcribe-writing-sounds-zero-training",
+   "date": "2026-12-30T01:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "民主黨擬嚴管 AI 馬斯克等五巨頭將赴國會作證",
+   "link": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
+   "date": "2026-12-30T00:45:33.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "AI 產業",
+    "AI 監管",
+    "Dario Amodei",
+    "Sam Altman",
+    "皮查伊",
+    "祖克柏"
+   ]
+  },
+  {
+   "title": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
+   "link": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+   "date": "2026-12-30T00:34:35.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "Google",
+    "資訊安全"
+   ]
+  },
+  {
+   "title": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
+   "link": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+   "date": "2026-12-30T00:30:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "科技生活",
+    "AI 語音",
+    "Ampixa Labs",
+    "QR code",
+    "文字轉語音",
+    "網站伺服器"
+   ]
+  },
+  {
+   "title": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚",
+   "link": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
+   "date": "2026-12-30T00:15:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "財經",
+    "Databricks",
+    "IPO",
+    "Lambda",
+    "Nscale"
+   ]
+  },
+  {
+   "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+   "link": "https://www.ithome.com.tw/news/181735",
+   "date": "2026-12-30T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
+   "link": "https://www.ithome.com.tw/news/181671",
+   "date": "2026-12-30T00:12:00.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 幻覺攻進法庭，連律師都被騙",
+   "link": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/",
+   "date": "2026-12-30T00:00:06.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技政策",
+    "資訊安全",
+    "金融政策",
+    "AI 對話紀錄",
+    "FTX 風暴",
+    "法庭書狀"
+   ]
+  },
+  {
+   "title": "當 ChatGPT 走進房仲業，下一場房地產產業革命即將展開？",
+   "link": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/",
+   "date": "2026-12-29T23:50:17.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "房地產",
+    "AI 代理",
+    "AI 工具",
+    "AI 房仲",
+    "Real Estate Agent",
+    "房仲"
+   ]
+  },
+  {
+   "title": "刪掉對話還不夠！ChatGPT 記憶功能要另外檢查，已刪紀錄最長可能留 30 天",
+   "link": "https://infosecu.technews.tw/2026/12/30/chatgpts-memory-feature-raises-privacy-concerns/",
+   "date": "2026-12-29T23:40:12.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "ChatGPT",
+    "資訊安全",
+    "對話紀錄",
+    "隱私"
+   ]
+  },
+  {
+   "title": "零時差攻擊也不怕！趨勢科技TrendAI推Minus One先制防禦 四大支柱守護AI時代資安",
+   "link": "https://www.techbang.com/posts/136195-trend-micro-trendai-minus-one-preemptive-defense",
+   "date": "2026-12-29T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "把討論錄成 Podcast 餵給 AI 代理，瑞典新創辦公室電話亭被擠爆",
+   "link": "https://technews.tw/2026/12/30/all-my-employees-talk-to-ai-out-loud-our-phone-booths-are-always-full/",
+   "date": "2026-12-29T23:20:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技趣聞",
+    "職場",
+    "Podcast",
+    "Vesence",
+    "辦公室",
+    "隱私"
+   ]
+  },
   {
    "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
    "link": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
