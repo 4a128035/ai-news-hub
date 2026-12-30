@@ -3,326 +3,7 @@
  "failed": [
   "電腦王阿達"
  ],
- "items": [
-  {
-   "title": "貝瑞：AI 泡沫破了但美股仍可能創高 伺機空輝達",
-   "link": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
-   "date": "2026-12-30T02:15:09.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "財經",
-    "AI 資本支出",
-    "AI基礎建設",
-    "輝達"
-   ]
-  },
-  {
-   "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
-   "link": "https://technews.tw/2026/12/30/jensen-huang-controversy-nvidia-ai-market-grip-loosening/",
-   "date": "2026-12-30T01:45:32.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "OpenAI",
-    "處理器",
-    "AI 晶片",
-    "Cuda",
-    "晶圓代工",
-    "輝達"
-   ]
-  },
-  {
-   "title": "GPT-6.3 Astra 學會聽聲辨字！僅靠手機錄下寫字摩擦聲，零訓練神經網路成功還原完整英文句子",
-   "link": "https://www.techbang.com/posts/136085-gpt-6-3-astra-transcribe-writing-sounds-zero-training",
-   "date": "2026-12-30T01:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "民主黨擬嚴管 AI 馬斯克等五巨頭將赴國會作證",
-   "link": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
-   "date": "2026-12-30T00:45:33.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際觀察",
-    "AI 產業",
-    "AI 監管",
-    "Dario Amodei",
-    "Sam Altman",
-    "皮查伊",
-    "祖克柏"
-   ]
-  },
-  {
-   "title": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
-   "link": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
-   "date": "2026-12-30T00:34:35.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "資訊安全"
-   ]
-  },
-  {
-   "title": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
-   "link": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
-   "date": "2026-12-30T00:30:30.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "科技生活",
-    "AI 語音",
-    "Ampixa Labs",
-    "QR code",
-    "文字轉語音",
-    "網站伺服器"
-   ]
-  },
-  {
-   "title": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚",
-   "link": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
-   "date": "2026-12-30T00:15:06.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "財經",
-    "Databricks",
-    "IPO",
-    "Lambda",
-    "Nscale"
-   ]
-  },
-  {
-   "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
-   "link": "https://www.ithome.com.tw/news/181735",
-   "date": "2026-12-30T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
-   "link": "https://www.ithome.com.tw/news/181671",
-   "date": "2026-12-30T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "AI 幻覺攻進法庭，連律師都被騙",
-   "link": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/",
-   "date": "2026-12-30T00:00:06.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技政策",
-    "資訊安全",
-    "金融政策",
-    "AI 對話紀錄",
-    "FTX 風暴",
-    "法庭書狀"
-   ]
-  },
-  {
-   "title": "當 ChatGPT 走進房仲業，下一場房地產產業革命即將展開？",
-   "link": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/",
-   "date": "2026-12-29T23:50:17.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "ChatGPT",
-    "OpenAI",
-    "房地產",
-    "AI 代理",
-    "AI 工具",
-    "AI 房仲",
-    "Real Estate Agent",
-    "房仲"
-   ]
-  },
-  {
-   "title": "刪掉對話還不夠！ChatGPT 記憶功能要另外檢查，已刪紀錄最長可能留 30 天",
-   "link": "https://infosecu.technews.tw/2026/12/30/chatgpts-memory-feature-raises-privacy-concerns/",
-   "date": "2026-12-29T23:40:12.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "資訊安全",
-    "對話紀錄",
-    "隱私"
-   ]
-  },
-  {
-   "title": "零時差攻擊也不怕！趨勢科技TrendAI推Minus One先制防禦 四大支柱守護AI時代資安",
-   "link": "https://www.techbang.com/posts/136195-trend-micro-trendai-minus-one-preemptive-defense",
-   "date": "2026-12-29T23:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "把討論錄成 Podcast 餵給 AI 代理，瑞典新創辦公室電話亭被擠爆",
-   "link": "https://technews.tw/2026/12/30/all-my-employees-talk-to-ai-out-loud-our-phone-booths-are-always-full/",
-   "date": "2026-12-29T23:20:52.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技趣聞",
-    "職場",
-    "Podcast",
-    "Vesence",
-    "辦公室",
-    "隱私"
-   ]
-  },
-  {
-   "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
-   "link": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
-   "date": "2026-12-29T10:50:28.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "社群",
-    "Adam Mosseri",
-    "AI 龍頭",
-    "Anthropic",
-    "IPO",
-    "OpenAI"
-   ]
-  },
-  {
-   "title": "AI也要領薪水？Anthropic驚傳曾討論給Claude「人權」與銀行帳戶，官方急發聲明澄清",
-   "link": "https://www.techbang.com/posts/135983-anthropic-s1-filing-ai-salaries-bank-accounts",
-   "date": "2026-12-29T08:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
-   "link": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
-   "date": "2026-12-29T08:10:36.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "半導體",
-    "國際貿易",
-    "晶片",
-    "財經",
-    "AI 晶片",
-    "SpaceX"
-   ]
-  },
-  {
-   "title": "Sony隱私權政策悄悄改寫！PlayStation玩家資料將用於訓練AI，且不提供拒絕退出選項",
-   "link": "https://www.techbang.com/posts/136115-sony-playstation-ai-training-no-opt-out",
-   "date": "2026-12-29T08:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
-   "link": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
-   "date": "2026-12-29T07:59:34.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "iOS",
-    "OpenAI",
-    "Codex Cloud",
-    "預覽"
-   ]
-  },
-  {
-   "title": "Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI",
-   "link": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
-   "date": "2026-12-29T06:40:42.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "資訊安全",
-    "AI 代理",
-    "AI 實驗室",
-    "AI 監督",
-    "Google DeepMind"
-   ]
-  },
-  {
-   "title": "粉絲靠 AI 製鬼滅之刃電影完結篇，索尼出手下架",
-   "link": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
-   "date": "2026-12-29T06:30:51.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "電子娛樂",
-    "AI 工具",
-    "電影",
-    "鬼滅之刃"
-   ]
-  },
-  {
-   "title": "Apple MacBook Pro 14 M6 評測：M6 晶片、16GB 記憶體實測，本地 AI 應用跑得動嗎？",
-   "link": "https://www.techbang.com/posts/135989-macbook-pro-14-m6-review-local-ai-performance",
-   "date": "2026-12-29T06:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "評測"
-   ]
-  },
-  {
-   "title": "AI 寫程式只要幾分鐘，審查卻要好幾天：我們讓另一個 AI 專門來找碴（讀者來稿）",
-   "link": "https://www.techbang.com/posts/135440-using-ai-to-speed-up-code-reviews",
-   "date": "2026-12-29T06:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器",
-   "link": "https://www.ithome.com.tw/news/181755",
-   "date": "2026-12-29T04:12:39.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
-   "link": "https://www.ithome.com.tw/news/181760",
-   "date": "2026-12-29T04:12:33.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險",
-   "link": "https://www.ithome.com.tw/news/181759",
-   "date": "2026-12-29T04:12:15.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
-   "link": "https://www.ithome.com.tw/news/181773",
-   "date": "2026-12-28T20:12:13.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏洞企圖竊取AI模型的API金鑰",
-   "link": "https://www.ithome.com.tw/news/181771",
-   "date": "2026-12-28T19:12:33.000Z",
-   "source": "iThome"
-  }
- ],
+ "items": [],
  "done": [
   {
    "link": "https://www.ithome.com.tw/news/181282",
@@ -2895,6 +2576,118 @@
   {
    "link": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
    "at": "2026-12-29T11:05:17.129Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181771",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181773",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181759",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181760",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181755",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135440-using-ai-to-speed-up-code-reviews",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135989-macbook-pro-14-m6-review-local-ai-performance",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136115-sony-playstation-ai-training-no-opt-out",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/135983-anthropic-s1-filing-ai-salaries-bank-accounts",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/all-my-employees-talk-to-ai-out-loud-our-phone-booths-are-always-full/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136195-trend-micro-trendai-minus-one-preemptive-defense",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/30/chatgpts-memory-feature-raises-privacy-concerns/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181735",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181671",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136085-gpt-6-3-astra-transcribe-writing-sounds-zero-training",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/jensen-huang-controversy-nvidia-ai-market-grip-loosening/",
+   "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
+   "at": "2026-12-30T11:15:49.073Z"
   }
  ]
 }
