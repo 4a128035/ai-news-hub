@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:15:49.073Z",
+ "updatedAt": "2026-12-31T11:55:20.263Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -22,6 +22,266 @@
   }
  ],
  "items": [
+  {
+   "title": "Anthropic 傳成功擋駭 Google 模型權重是否遭竊成謎",
+   "link": "https://infosecu.technews.tw/2026/12/31/what-we-know-about-the-hack-that-hit-googles-ai-models/",
+   "date": "2026-12-31T01:30:55.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Gemini",
+    "資訊安全",
+    "AI 模型",
+    "Alphabet",
+    "Anthropic",
+    "Gemini 4 Carbon",
+    "Gemini 4 Hydrogen"
+   ],
+   "topic": "risk",
+   "summary": "Google 遭駭後，傳出 Anthropic 也曾偵測並擋下類似攻擊；Google 的模型權重（AI 核心檔案）是否被偷仍不明。",
+   "story": "google-gemini-code-theft",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "全球1.7萬個GitHub專案集體抵制Anthropic，新授權條款嚴禁Claude偷原始碼",
+   "link": "https://www.techbang.com/posts/136220-github-projects-boycott-anthropic-mitnc-license",
+   "date": "2026-12-31T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "law",
+   "summary": "近 1.8 萬個 GitHub 公開程式專案改用新授權條款，禁止 Anthropic 使用，抗議它取得訓練資料的做法。",
+   "story": "github-anti-anthropic-license",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "韓國出版業聯手向 AI 議價，台灣呢？",
+   "link": "https://finance.technews.tw/2026/12/31/worried-by-ai-data-collectors-south-korean-publishers-team-up-to-negotiate-book-deals/",
+   "date": "2026-12-30T23:50:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Big Data",
+    "科技政策",
+    "金融政策",
+    "開放資料",
+    "AI 資料",
+    "K-Pub Data",
+    "主權 AI"
+   ],
+   "topic": "law",
+   "summary": "韓國出版業試辦 AI 訓練資料的授權交易平台；台灣也有三位資深出版人聯名表達憂心。",
+   "story": "korea-publishers-ai-licensing",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "數發部證實 MyData 遭 AI 工具繞過身分驗證，45.9 萬戶戶籍謄本欄位恐遭下載",
+   "link": "https://www.inside.com.tw/article/43286-moda-mydata-ai-bypass-authentication-458986-households-registry-api-leak-december-29",
+   "date": "2026-12-30T17:19:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "資安",
+    "科技政策與法律",
+    "個資外洩",
+    "MyData",
+    "數發部"
+   ],
+   "topic": "risk",
+   "summary": "數發部證實，有人用 AI 工具繞過 MyData 的身分驗證，約 45.9 萬戶的戶籍謄本資料可能遭下載。",
+   "story": "mydata-ai-bypass",
+   "added": "2026-12-31T11:55:20.263Z",
+   "pick": true
+  },
+  {
+   "title": "Firecrawl 推出人物搜尋，讓ChatGPT 與 Claude 可查 2.5 億筆職場檔案",
+   "link": "https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria",
+   "date": "2026-12-30T16:24:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "開發者",
+    "ChatGPT",
+    "Claude",
+    "Firecrawl"
+   ],
+   "topic": "agent",
+   "summary": "Firecrawl 推出人物搜尋，讓 ChatGPT 和 Claude 能從 2.5 億筆職場檔案查到某人的職稱、工作經歷與技能。",
+   "story": "firecrawl-people-search",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
+   "link": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
+   "date": "2026-12-30T08:50:10.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Android 手機",
+    "Gemini",
+    "Google",
+    "行動通訊",
+    "AI",
+    "Gemma 4",
+    "離線聊天"
+   ],
+   "topic": "model",
+   "summary": "外媒發現 Google 應用程式可能加入 Gemini 離線聊天，下載 Gemma 4 模型後，沒網路也能用；尚未正式推出。",
+   "story": "gemini-offline-chat",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "Gemini 測試環境遭未授權存取，Google 證實兩款模型程式碼外流、核心資料未受波及",
+   "link": "https://www.techbang.com/posts/136200-google-confirms-gemini-model-source-code-leak",
+   "date": "2026-12-30T07:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "Google 說明，駭客利用員工憑證漏洞複製兩款 Gemini 4 的部分程式碼，目前沒有客戶資料外洩的跡象。",
+   "story": "google-gemini-code-theft",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
+   "link": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/",
+   "date": "2026-12-30T06:50:42.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Claude",
+    "資訊安全",
+    "Anthropic",
+    "個人用戶",
+    "假帳號",
+    "對話紀錄",
+    "裝置檢測"
+   ],
+   "topic": "risk",
+   "summary": "Anthropic 承認手機版 Claude 也有裝置掃描測試，稱是為了防帳號濫用，已停用並承諾刪除資料。",
+   "story": "claude-desktop-hidden-module",
+   "added": "2026-12-31T11:55:20.263Z",
+   "pick": true
+  },
+  {
+   "title": "Claude Desktop 被挖出監控使用者電腦，Anthropic 稱是反帳號農場測試且已關閉",
+   "link": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+   "date": "2026-12-30T04:20:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "隱私",
+    "Anthropic",
+    "Claude"
+   ],
+   "topic": "risk",
+   "summary": "Anthropic 承認手機版 Claude 也有裝置掃描測試，稱是為了防帳號濫用，已停用並承諾刪除資料。",
+   "story": "claude-desktop-hidden-module",
+   "added": "2026-12-31T11:55:20.263Z",
+   "pick": true
+  },
+  {
+   "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+   "link": "https://www.ithome.com.tw/news/181797",
+   "date": "2026-12-30T04:12:56.000Z",
+   "source": "iThome",
+   "topic": "law",
+   "summary": "美國眾議院明年 2 月 9 日將舉行 AI 聽證會，五大科技公司執行長會出席；民主黨想立法強制監管 AI。",
+   "story": "us-democrats-ai-hearing",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+   "link": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
+   "date": "2026-12-30T03:40:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "資安",
+    "Google",
+    "Gemini",
+    "Alphabet",
+    "資訊安全",
+    "Gemini 4"
+   ],
+   "topic": "risk",
+   "summary": "Google 說明，駭客利用員工憑證漏洞複製兩款 Gemini 4 的部分程式碼，目前沒有客戶資料外洩的跡象。",
+   "story": "google-gemini-code-theft",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮",
+   "link": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+   "date": "2026-12-30T03:30:26.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "國際觀察",
+    "網路",
+    "資訊安全",
+    "AI 駭客",
+    "ARTEX",
+    "代理式 AI",
+    "網路安全"
+   ],
+   "topic": "risk",
+   "summary": "AI 駭客工具 Artex 在全球引發多起攻擊，歐美有醫院停擺，新加坡有百萬筆個資外洩。",
+   "story": "artex-global-attacks",
+   "added": "2026-12-31T11:55:20.263Z",
+   "pick": true
+  },
+  {
+   "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+   "link": "https://www.ithome.com.tw/news/181793",
+   "date": "2026-12-30T03:12:40.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Google 說明，駭客利用員工憑證漏洞複製兩款 Gemini 4 的部分程式碼，目前沒有客戶資料外洩的跡象。",
+   "story": "google-gemini-code-theft",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
+   "link": "https://www.ithome.com.tw/news/181798",
+   "date": "2026-12-30T03:12:21.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "Anthropic 承認手機版 Claude 也有裝置掃描測試，稱是為了防帳號濫用，已停用並承諾刪除資料。",
+   "story": "claude-desktop-hidden-module",
+   "added": "2026-12-31T11:55:20.263Z",
+   "pick": true
+  },
+  {
+   "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+   "link": "https://www.ithome.com.tw/news/181796",
+   "date": "2026-12-30T03:12:10.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "資安公司的 AI 找到 Linux 系統潛藏 26 年的漏洞，可免密碼取得最高權限；修補已釋出，多數系統還沒更新。",
+   "story": "glibc-ai-found-flaw",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "title": "韓國個資監管機關：使用者同意 AI 代理執行，業者仍須負個資外洩責任",
+   "link": "https://finance.technews.tw/2026/12/30/pipc-ai-service-providers-remain-liable-for-data-leaks-even-with-user-approval/",
+   "date": "2026-12-30T02:35:07.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "科技政策",
+    "資訊安全",
+    "AI 代理",
+    "PIPC",
+    "個人資訊保護法",
+    "韓國"
+   ],
+   "topic": "law",
+   "summary": "韓國個資監管機關表示，就算使用者同意讓 AI 代理執行，發生個資外洩時業者仍須負責。",
+   "story": "korea-pipc-agent-liability",
+   "added": "2026-12-31T11:55:20.263Z"
+  },
   {
    "title": "民主黨擬嚴管 AI 馬斯克等五巨頭將赴國會作證",
    "link": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
@@ -1909,310 +2169,6 @@
    "story": "ai-agent-ie-attacks-weekly",
    "added": "2026-12-19T10:55:54.378Z",
    "pick": true
-  },
-  {
-   "title": "千萬別亂下載！富士發聲明點名這幾款熱銷機型，裝了AI非官方韌體恐永久損壞",
-   "link": "https://www.techbang.com/posts/135769-fujifilm-warns-ai-firmware-bricks-cameras",
-   "date": "2026-12-17T08:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "device",
-   "summary": "富士軟片提醒別裝網路流傳、用 AI 寫的非官方相機韌體，可能當機、毀損記憶卡或變磚，且官方不提供救援。",
-   "story": "fujifilm-ai-unofficial-firmware",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "假冒Anthropic員工發辭職信痛斥公司虛偽！官方火速闢謠：查無此人",
-   "link": "https://www.techbang.com/posts/135847-anthropic-debunks-fake-employee-resignation-letter",
-   "date": "2026-12-17T08:15:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "網路瘋傳一封自稱 Anthropic 員工的辭職信痛批公司，Anthropic 查證後表示查無此人，是假訊息。",
-   "story": "fake-anthropic-resignation-letter",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "韓國四大商業銀行全淪陷！友利、渣打相繼證實遭 AI 駭客入侵，逾 1.4 萬筆個資外洩",
-   "link": "https://infosecu.technews.tw/2026/12/17/personal-info-leaked-from-2-more-banks-in-hacks/",
-   "date": "2026-12-17T08:10:37.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "網路",
-    "資訊安全",
-    "個資外洩",
-    "銀行",
-    "韓國",
-    "駭客"
-   ],
-   "topic": "risk",
-   "summary": "報導指韓國四大商業銀行遭 AI 駭客入侵，友利、渣打已證實，逾 1.4 萬筆個資外洩。",
-   "story": "korea-banks-ai-hack",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "Google 推出 Gemini Titanium 資安模型！48 小時助研究員找出逾百個零時差漏洞",
-   "link": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
-   "date": "2026-12-17T06:09:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Google",
-    "資安",
-    "Gemini",
-    "AI",
-    "Gemini Titanium",
-    "紅隊演練",
-    "zero-day"
-   ],
-   "topic": "model",
-   "summary": "Google 推出專找資安漏洞的 AI 模型 Gemini Titanium，初期只開放給審查過的夥伴。",
-   "story": "google-gemini-titanium-security",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "微軟確認 Copilot 重返 Win11 工作列搜尋！年底前推送可選開關，不強制取代本地搜尋",
-   "link": "https://www.techbang.com/posts/135348-microsoft-copilot-returns-win11-taskbar-search",
-   "date": "2026-12-17T06:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "device",
-   "summary": "微軟確認 Copilot 會回到 Windows 11 工作列搜尋，改為使用者自願開啟，預設仍以本地搜尋為主。",
-   "story": "windows-11-copilot-taskbar-search",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
-   "link": "https://www.ithome.com.tw/news/181421",
-   "date": "2026-12-17T04:12:41.000Z",
-   "source": "iThome",
-   "topic": "law",
-   "summary": "美國四州檢察長起訴 Google、OpenAI 等 9 家中美 AI 業者，要求設獨立安全監督。",
-   "story": "us-four-states-sue-ai-firms",
-   "added": "2026-12-18T12:04:53.059Z",
-   "pick": true
-  },
-  {
-   "title": "Google發布首款全雙工模型Gemini Live Duplex 1可同步看、聽、講",
-   "link": "https://www.ithome.com.tw/news/181422",
-   "date": "2026-12-17T04:12:38.000Z",
-   "source": "iThome",
-   "topic": "model",
-   "summary": "Google 推出能同時看、聽、說的語音模型 Gemini Live Duplex 1，另有支援 70 多種語言的版本。",
-   "story": "google-gemini-live-duplex",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "Google 推出全雙工模型 Gemini Live Duplex 1，能邊看邊聽邊說",
-   "link": "https://technews.tw/2026/12/17/google-launches-upgraded-gemini-live-1-just-14-days-after-its-last-audio-model/",
-   "date": "2026-12-17T03:55:31.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Google",
-    "Gemini 4 Live",
-    "Gemini Live Duplex 1"
-   ],
-   "topic": "model",
-   "summary": "Google 推出能同時看、聽、說的語音模型 Gemini Live Duplex 1，另有支援 70 多種語言的版本。",
-   "story": "google-gemini-live-duplex",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "Adobe推出一鍵停用生成式AI功能，率先支援Photoshop及Lightroom",
-   "link": "https://www.ithome.com.tw/news/181415",
-   "date": "2026-12-17T03:12:13.000Z",
-   "source": "iThome",
-   "topic": "gen",
-   "summary": "專業攝影師反彈後，Adobe 讓使用者可在 Photoshop、Lightroom 中關閉生成式 AI 功能。",
-   "story": "adobe-genai-off-switch",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-   "link": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/",
-   "date": "2026-12-17T02:40:16.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "科技教育",
-    "AI 工具",
-    "AI 搜尋",
-    "FTC",
-    "兒童隱私"
-   ],
-   "topic": "law",
-   "summary": "Google 與美國 FTC 達成 10 億美元和解，之後將讓學校與家長可以關閉搜尋引擎的 AI 功能。",
-   "story": "google-ftc-settlement-ai-off",
-   "added": "2026-12-18T12:04:53.059Z",
-   "pick": true
-  },
-  {
-   "title": "美四州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
-   "link": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/",
-   "date": "2026-12-17T02:10:29.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Google",
-    "Meta",
-    "OpenAI",
-    "國際觀察",
-    "科技政策",
-    "AI 公司",
-    "Alphabet"
-   ],
-   "topic": "law",
-   "summary": "美國四州檢察長起訴 Google、OpenAI 等 9 家中美 AI 業者，要求設獨立安全監督。",
-   "story": "us-four-states-sue-ai-firms",
-   "added": "2026-12-18T12:04:53.059Z",
-   "pick": true
-  },
-  {
-   "title": "Google 發表資安專用模型 Gemini Titanium，供關鍵基礎設施與政府夥伴採用",
-   "link": "https://infosecu.technews.tw/2026/12/17/gemini-titanium/",
-   "date": "2026-12-17T01:57:51.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "資訊安全"
-   ],
-   "topic": "model",
-   "summary": "Google 推出專找資安漏洞的 AI 模型 Gemini Titanium，初期只開放給審查過的夥伴。",
-   "story": "google-gemini-titanium-security",
-   "added": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "title": "生成式 AI 非人人買單，Adobe 開放 Photoshop、Lightroom 關閉",
-   "link": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/",
-   "date": "2026-12-17T01:44:35.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技生活",
-    "軟體、系統",
-    "Adobe",
-    "AI 標籤",
-    "生成式 AI"
-   ],
-   "topic": "gen",
-   "summary": "生成式 AI 修圖功能引發專業攝影師反彈，Adobe 讓使用者可在 Photoshop、Lightroom 中關閉這些功能。",
-   "story": "adobe-genai-off-switch",
-   "added": "2026-12-17T10:52:03.974Z",
-   "pick": true
-  },
-  {
-   "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
-   "link": "https://www.ithome.com.tw/news/181406",
-   "date": "2026-12-17T01:12:52.000Z",
-   "source": "iThome",
-   "topic": "model",
-   "summary": "Google 推出專找資安漏洞的 AI 模型 Gemini Titanium，初期只開放給審查過的夥伴。",
-   "story": "google-gemini-titanium-security",
-   "added": "2026-12-17T10:52:03.974Z",
-   "pick": true
-  },
-  {
-   "title": "Google修復AI開發工具Antigravity「SSD殺手」漏洞！終結3.5小時狂寫287GB的異常損耗問題",
-   "link": "https://www.techbang.com/posts/135806-google-antigravity-ssd-killer-bug-fix",
-   "date": "2026-12-17T01:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "Google 的 AI 開發工具 Antigravity 被發現狂寫硬碟，3.5 小時寫入 287GB。Google 已推出修復版。",
-   "story": "google-antigravity-ssd-bug",
-   "added": "2026-12-17T10:52:03.974Z"
-  },
-  {
-   "title": "埃及推兒童 AI 憲章，列出四類風險並區分法例與指引",
-   "link": "https://technews.tw/2026/12/17/egypt-introduces-ai-charter-for-children/",
-   "date": "2026-12-17T00:20:19.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "社群",
-    "科技政策",
-    "AI 監管",
-    "兒少網路保護",
-    "埃及",
-    "數位安全"
-   ],
-   "topic": "law",
-   "summary": "埃及推出保護兒童的負責任 AI 國家憲章，列出四類風險，並區分哪些有法律約束、哪些只是指引。",
-   "story": "egypt-child-ai-charter",
-   "added": "2026-12-17T10:52:03.974Z",
-   "pick": true
-  },
-  {
-   "title": "AI 代理接管生活一個月，省下瑣事時間卻讓人陷入「過度保護」與螢幕依賴的兩難",
-   "link": "https://technews.tw/2026/12/17/ai-agent-life-experiment/",
-   "date": "2026-12-16T23:40:00.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技生活",
-    "AI 代理",
-    "代辦事項",
-    "生活管理",
-    "螢幕時間"
-   ],
-   "topic": "agent",
-   "summary": "有人讓 AI 代理接手生活瑣事一個月，省下不少時間，卻也出現被過度保護與更依賴螢幕的兩難。",
-   "story": "ai-agent-month-life-experiment",
-   "added": "2026-12-17T10:52:03.974Z"
-  },
-  {
-   "title": "智慧眼鏡才是 Gemini 最佳載體！Google 打造最佳免手持操作體驗",
-   "link": "https://technews.tw/2026/12/17/smart-glasses-best-vehicle-gemini-google-hands-free-experience/",
-   "date": "2026-12-16T23:20:34.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "xR/AR/VR/MR",
-    "穿戴式裝置",
-    "Gentle Monster",
-    "Google Android XR",
-    "Intelligent Eyewear"
-   ],
-   "topic": "device",
-   "summary": "報導指 Google 認為智慧眼鏡是 Gemini 最適合的載體，主打不用動手的操作體驗。",
-   "story": "gemini-smart-glasses",
-   "added": "2026-12-17T10:52:03.974Z"
-  },
-  {
-   "title": "福特新世代系統搭載自研 AI 模型，L2+ 功能下放平價車型",
-   "link": "https://technews.tw/2026/12/17/ford-new-generation-system-inhouse-ai-l2-plus-affordable-models/",
-   "date": "2026-12-16T23:00:01.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "技術分析",
-    "會員專區",
-    "汽車科技",
-    "自駕車",
-    "AI 模型",
-    "Ford",
-    "Latitude AI"
-   ],
-   "topic": "device",
-   "summary": "福特的新世代車用系統搭載自家研發的 AI 模型，部分 L2+ 輔助駕駛功能將下放到較平價的車型。",
-   "story": "ford-in-house-ai-l2plus",
-   "added": "2026-12-17T10:52:03.974Z"
   }
  ]
 }

@@ -3,541 +3,7 @@
  "failed": [
   "電腦王阿達"
  ],
- "items": [
-  {
-   "title": "紐時：黃仁勳協助星企 Megaspeed 拓展中國 AI 業務，一場晚宴牽出 8.2 億美元交易",
-   "link": "https://technews.tw/2026/12/31/jensen-huang-singapore-megaspeed-820m-deal-bypasses-us-chip-ban/",
-   "date": "2026-12-31T01:50:55.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "半導體",
-    "國際觀察",
-    "晶片",
-    "AI 晶片",
-    "Blackwell",
-    "MegaSpeed"
-   ]
-  },
-  {
-   "title": "Anthropic 傳成功擋駭 Google 模型權重是否遭竊成謎",
-   "link": "https://infosecu.technews.tw/2026/12/31/what-we-know-about-the-hack-that-hit-googles-ai-models/",
-   "date": "2026-12-31T01:30:55.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "資訊安全",
-    "AI 模型",
-    "Alphabet",
-    "Anthropic",
-    "Gemini 4 Carbon",
-    "Gemini 4 Hydrogen"
-   ]
-  },
-  {
-   "title": "AI 前景疑慮升高獲利蒙陰影，三星股價創 26 年來最大單季跌幅",
-   "link": "https://finance.technews.tw/2026/12/31/samsung-shares-post-worst-quarter-in-26-years-as-ai-doubts-grow/",
-   "date": "2026-12-31T01:20:19.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "半導體",
-    "晶片",
-    "記憶體",
-    "財經",
-    "SK 海力士",
-    "三星電子",
-    "股價"
-   ]
-  },
-  {
-   "title": "搶攻 AI 用電商機 NRG 砸 32 億美元德州蓋電廠",
-   "link": "https://technews.tw/2026/12/31/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center/",
-   "date": "2026-12-31T00:50:13.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "能源科技",
-    "AI 資料中心",
-    "NRG Energy",
-    "天然氣發電廠",
-    "德州"
-   ]
-  },
-  {
-   "title": "AI 衝擊新人就業與薪資，企業轉向爭取資深人才",
-   "link": "https://technews.tw/2026/12/31/ais-impact-on-jobs-is-becoming-clearer/",
-   "date": "2026-12-31T00:30:34.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "人力資源",
-    "職場",
-    "AI 失業",
-    "新鮮人",
-    "職缺",
-    "薪資"
-   ]
-  },
-  {
-   "title": "全球1.7萬個GitHub專案集體抵制Anthropic，新授權條款嚴禁Claude偷原始碼",
-   "link": "https://www.techbang.com/posts/136220-github-projects-boycott-anthropic-mitnc-license",
-   "date": "2026-12-31T00:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險的核實費率",
-   "link": "https://www.ithome.com.tw/news/181816",
-   "date": "2026-12-31T00:12:28.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "微軟分析2027年AI資安趨勢，AI代理安全控管、網路犯罪自動化與AI輔助犯罪調查成焦點",
-   "link": "https://www.ithome.com.tw/news/181812",
-   "date": "2026-12-31T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Proofpoint完成63億美元併購Varonis，擴大企業資料與AI代理安全布局",
-   "link": "https://www.ithome.com.tw/news/181789",
-   "date": "2026-12-31T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "分析2027年資安發展趨勢，Forcepoint點出AI代理治理缺口、軟體供應鏈攻擊與雲端服務集中化風險",
-   "link": "https://www.ithome.com.tw/news/181772",
-   "date": "2026-12-31T00:12:00.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Rapidus 攜手 NVIDIA 布局 AI 晶圓廠，日本半導體復興尋求新突破",
-   "link": "https://technews.tw/2026/12/31/japans-rapidus-taps-nvidia-to-speed-up-chipmaking/",
-   "date": "2026-12-31T00:00:52.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "半導體",
-    "晶圓",
-    "晶片",
-    "2 奈米",
-    "Rapidus",
-    "Rapidus DREAM"
-   ]
-  },
-  {
-   "title": "韓國出版業聯手向 AI 議價，台灣呢？",
-   "link": "https://finance.technews.tw/2026/12/31/worried-by-ai-data-collectors-south-korean-publishers-team-up-to-negotiate-book-deals/",
-   "date": "2026-12-30T23:50:30.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Big Data",
-    "科技政策",
-    "金融政策",
-    "開放資料",
-    "AI 資料",
-    "K-Pub Data",
-    "主權 AI"
-   ]
-  },
-  {
-   "title": "傳 Grok 利用 Claude 進行訓練，馬斯克稱相關資料微乎其微",
-   "link": "https://technews.tw/2026/12/31/grok-trained-claude-musk-says-data-minimal/",
-   "date": "2026-12-30T23:26:51.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Claude",
-    "Grok",
-    "Anthropic",
-    "SpaceX",
-    "馬斯克"
-   ]
-  },
-  {
-   "title": "免費字型 Slop Sans 即時畫紅線抓「AI 味」，實測準確度卻褒貶不一",
-   "link": "https://technews.tw/2026/12/31/ai-slop-detection-font/",
-   "date": "2026-12-30T23:20:32.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "數位內容",
-    "網路",
-    "軟體、系統",
-    "AI 寫作",
-    "AI 廢文",
-    "字體",
-    "拼字檢查"
-   ]
-  },
-  {
-   "title": "光驗證身分還不夠，a16z 點出企業開放外部 AI 代理的三大授權關卡",
-   "link": "https://infosecu.technews.tw/2026/12/31/cybersecurity-considerations-for-ai-agent-authorization-products/",
-   "date": "2026-12-30T23:10:10.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "資訊安全",
-    "a16z",
-    "AI 代理",
-    "身分驗證"
-   ]
-  },
-  {
-   "title": "「人類真的很笨！」Meta AI 長 Alexandr Wang 閉門談話曝光，事後為用詞道歉",
-   "link": "https://www.inside.com.tw/article/43294-meta-ai-chief-alexandr-wang-humans-stupid-leaked-audio-apology",
-   "date": "2026-12-30T17:24:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Meta",
-    "人工智慧",
-    "創業",
-    "AI",
-    "新創",
-    "Alexandr Wang"
-   ]
-  },
-  {
-   "title": "數發部證實 MyData 遭 AI 工具繞過身分驗證，45.9 萬戶戶籍謄本欄位恐遭下載",
-   "link": "https://www.inside.com.tw/article/43286-moda-mydata-ai-bypass-authentication-458986-households-registry-api-leak-december-29",
-   "date": "2026-12-30T17:19:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "資安",
-    "科技政策與法律",
-    "個資外洩",
-    "MyData",
-    "數發部"
-   ]
-  },
-  {
-   "title": "Firecrawl 推出人物搜尋，讓ChatGPT 與 Claude 可查 2.5 億筆職場檔案",
-   "link": "https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria",
-   "date": "2026-12-30T16:24:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "人工智慧",
-    "開發者",
-    "ChatGPT",
-    "Claude",
-    "Firecrawl"
-   ]
-  },
-  {
-   "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
-   "link": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
-   "date": "2026-12-30T10:00:04.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "中國觀察",
-    "AI 晶片",
-    "資料中心",
-    "走私",
-    "輝達"
-   ]
-  },
-  {
-   "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
-   "link": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
-   "date": "2026-12-30T08:50:10.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Android 手機",
-    "Gemini",
-    "Google",
-    "行動通訊",
-    "AI",
-    "Gemma 4",
-    "離線聊天"
-   ]
-  },
-  {
-   "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
-   "link": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
-   "date": "2026-12-30T08:45:34.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "半導體",
-    "AI 模型",
-    "中小企業",
-    "圖形處理器",
-    "韓國"
-   ]
-  },
-  {
-   "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
-   "link": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
-   "date": "2026-12-30T08:34:51.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Copilot",
-    "Microsoft",
-    "Microsoft AI",
-    "Mustafa Suleyman",
-    "微軟"
-   ]
-  },
-  {
-   "title": "義大利因需求疑慮，放棄申請歐盟 AI 資料中心補助",
-   "link": "https://technews.tw/2026/12/30/italy-ai-data-center/",
-   "date": "2026-12-30T08:12:08.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "伺服器",
-    "半導體",
-    "義大利",
-    "資料中心"
-   ]
-  },
-  {
-   "title": "Gemini 測試環境遭未授權存取，Google 證實兩款模型程式碼外流、核心資料未受波及",
-   "link": "https://www.techbang.com/posts/136200-google-confirms-gemini-model-source-code-leak",
-   "date": "2026-12-30T07:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
-   "link": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/",
-   "date": "2026-12-30T06:50:42.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Claude",
-    "資訊安全",
-    "Anthropic",
-    "個人用戶",
-    "假帳號",
-    "對話紀錄",
-    "裝置檢測"
-   ]
-  },
-  {
-   "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
-   "link": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/",
-   "date": "2026-12-30T06:30:53.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "OpenAI",
-    "半導體",
-    "國際貿易",
-    "晶片",
-    "AI 推論",
-    "AI 晶片",
-    "Jalapeño"
-   ]
-  },
-  {
-   "title": "華為營收創新高！今年突破 1 兆人民幣，2027 年聚焦 AI 算力基建",
-   "link": "https://technews.tw/2026/12/30/huawei-touts-sales-ai-chips/",
-   "date": "2026-12-30T06:18:03.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "中國觀察",
-    "晶片",
-    "AI 基礎設施",
-    "華為"
-   ]
-  },
-  {
-   "title": "AI 進入奇點加速，2027 半導體產業還跟得上嗎？",
-   "link": "https://technews.tw/2026/12/30/ai-singularity-acceleration-2027-semiconductor-industry/",
-   "date": "2026-12-30T06:09:24.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "半導體",
-    "封裝測試",
-    "晶片",
-    "處理器",
-    "記憶體",
-    "HBM"
-   ]
-  },
-  {
-   "title": "AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家",
-   "link": "https://technews.tw/2026/12/30/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/",
-   "date": "2026-12-30T06:00:46.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際觀察",
-    "旅遊",
-    "AI 基礎建設",
-    "飯店業",
-    "餐飲業"
-   ]
-  },
-  {
-   "title": "Claude Desktop 被挖出監控使用者電腦，Anthropic 稱是反帳號農場測試且已關閉",
-   "link": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
-   "date": "2026-12-30T04:20:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "人工智慧",
-    "隱私",
-    "Anthropic",
-    "Claude"
-   ]
-  },
-  {
-   "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
-   "link": "https://www.ithome.com.tw/news/181797",
-   "date": "2026-12-30T04:12:56.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
-   "link": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
-   "date": "2026-12-30T03:40:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "人工智慧",
-    "資安",
-    "Google",
-    "Gemini",
-    "Alphabet",
-    "資訊安全",
-    "Gemini 4"
-   ]
-  },
-  {
-   "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮",
-   "link": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
-   "date": "2026-12-30T03:30:26.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際觀察",
-    "網路",
-    "資訊安全",
-    "AI 駭客",
-    "ARTEX",
-    "代理式 AI",
-    "網路安全"
-   ]
-  },
-  {
-   "title": "企業 AI 閘道成駭客新跳板！開源 LiteLLM 爆多起攻擊，目標從盜算力轉向入侵內網",
-   "link": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
-   "date": "2026-12-30T03:25:26.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "資訊安全",
-    "AI 模型",
-    "AI 閘道",
-    "LiteLLM",
-    "金鑰",
-    "駭客"
-   ]
-  },
-  {
-   "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
-   "link": "https://www.ithome.com.tw/news/181793",
-   "date": "2026-12-30T03:12:40.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
-   "link": "https://www.ithome.com.tw/news/181798",
-   "date": "2026-12-30T03:12:21.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
-   "link": "https://www.ithome.com.tw/news/181796",
-   "date": "2026-12-30T03:12:10.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "RSI 加速 AI 進化，奇點是否近在眼前？",
-   "link": "https://technews.tw/2026/12/30/have-we-reached-the-singularity/",
-   "date": "2026-12-30T02:49:01.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "尖端科技",
-    "Anthropic",
-    "Elon Musk",
-    "Google DeepMind",
-    "OpenAI",
-    "奇點"
-   ]
-  },
-  {
-   "title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉",
-   "link": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
-   "date": "2026-12-30T02:40:32.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Meta",
-    "人力資源",
-    "AI 發展",
-    "AI 風險",
-    "人類",
-    "智力",
-    "汪滔"
-   ]
-  },
-  {
-   "title": "韓國個資監管機關：使用者同意 AI 代理執行，業者仍須負個資外洩責任",
-   "link": "https://finance.technews.tw/2026/12/30/pipc-ai-service-providers-remain-liable-for-data-leaks-even-with-user-approval/",
-   "date": "2026-12-30T02:35:07.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "公司治理",
-    "科技政策",
-    "資訊安全",
-    "AI 代理",
-    "PIPC",
-    "個人資訊保護法",
-    "韓國"
-   ]
-  },
-  {
-   "title": "韓國三家晶片商聯手推「GPNPU」架構！結合 GPU 與 NPU 效率大增 33 倍，正面叫陣輝達 CUDA",
-   "link": "https://technews.tw/2026/12/30/a-33x-efficiency-gain-without-nvidias-cuda-chokehold/",
-   "date": "2026-12-30T02:25:38.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "半導體",
-    "晶片",
-    "Cuda",
-    "GPNPU",
-    "無晶圓廠",
-    "輝達"
-   ]
-  },
-  {
-   "title": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
-   "link": "https://www.ithome.com.tw/news/181808",
-   "date": "2026-12-29T20:12:24.000Z",
-   "source": "iThome"
-  }
- ],
+ "items": [],
  "done": [
   {
    "link": "https://www.ithome.com.tw/news/181406",
@@ -2718,6 +2184,174 @@
   {
    "link": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
    "at": "2026-12-30T11:15:49.073Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181808",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/a-33x-efficiency-gain-without-nvidias-cuda-chokehold/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/30/pipc-ai-service-providers-remain-liable-for-data-leaks-even-with-user-approval/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/have-we-reached-the-singularity/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181796",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181798",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181793",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181797",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/ai-singularity-acceleration-2027-semiconductor-industry/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/huawei-touts-sales-ai-chips/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136200-google-confirms-gemini-model-source-code-leak",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/italy-ai-data-center/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43286-moda-mydata-ai-bypass-authentication-458986-households-registry-api-leak-december-29",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43294-meta-ai-chief-alexandr-wang-humans-stupid-leaked-audio-apology",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/31/cybersecurity-considerations-for-ai-agent-authorization-products/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/ai-slop-detection-font/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/grok-trained-claude-musk-says-data-minimal/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/31/worried-by-ai-data-collectors-south-korean-publishers-team-up-to-negotiate-book-deals/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/japans-rapidus-taps-nvidia-to-speed-up-chipmaking/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181812",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181789",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181772",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181816",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136220-github-projects-boycott-anthropic-mitnc-license",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/ais-impact-on-jobs-is-becoming-clearer/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/31/samsung-shares-post-worst-quarter-in-26-years-as-ai-doubts-grow/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/31/what-we-know-about-the-hack-that-hit-googles-ai-models/",
+   "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/jensen-huang-singapore-megaspeed-820m-deal-bypasses-us-chip-ban/",
+   "at": "2026-12-31T11:55:20.263Z"
   }
  ]
 }
