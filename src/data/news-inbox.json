@@ -3,354 +3,7 @@
  "failed": [
   "電腦王阿達"
  ],
- "items": [
-  {
-   "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
-   "link": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
-   "date": "2027-01-01T02:00:20.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "軟體、系統",
-    "AI",
-    "Cuda",
-    "輝達"
-   ]
-  },
-  {
-   "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
-   "link": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
-   "date": "2027-01-01T01:30:39.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Amazon",
-    "數位內容",
-    "數位廣告",
-    "2D 平面",
-    "AI 垃圾",
-    "AI 生成",
-    "世界模型"
-   ]
-  },
-  {
-   "title": "Intel下一代資料中心GPU路線圖曝光！搭載Xe5架構與18A-P製程，Crescent Island推論卡效能直指輝達Blackwell",
-   "link": "https://www.techbang.com/posts/136237-intel-crescent-island-ces-2027-xe5-18ap-roadmap",
-   "date": "2027-01-01T01:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "AI代理人打電話超煩？南韓政府發布緊急指南：遇到不表明身份或亂盧的AI，客服可直接掛斷！",
-   "link": "https://www.techbang.com/posts/136224-south-korea-public-sector-ai-call-response-guidelines",
-   "date": "2026-12-31T23:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "使用率不高！Google 將取消 Pixel 手機 AI「拍照指導」功能",
-   "link": "https://www.inside.com.tw/article/43302-google-pixel-camera-coach-discontinued",
-   "date": "2026-12-31T16:28:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Google",
-    "人工智慧",
-    "Gemini",
-    "AI",
-    "Pixel",
-    "拍照指導"
-   ]
-  },
-  {
-   "title": "傳英特爾擬收購成立半年 CPU 新創 Rosaic Labs，罕見開放 Atom 技術搶攻 AI 資料中心",
-   "link": "https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/",
-   "date": "2026-12-31T08:10:00.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "公司治理",
-    "半導體",
-    "新創",
-    "晶圓",
-    "晶片",
-    "Atom",
-    "Rosaic Labs"
-   ]
-  },
-  {
-   "title": "LG 將於 CES 2027 發表「LG Onspire」，靠主控 AI 代理告別手動操作",
-   "link": "https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/",
-   "date": "2026-12-31T08:05:03.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "汽車科技",
-    "軟體、系統",
-    "AI 代理",
-    "CES 2027",
-    "LG Onspire",
-    "LG 電子"
-   ]
-  },
-  {
-   "title": "OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
-   "link": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/",
-   "date": "2026-12-31T07:30:57.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "OpenAI",
-    "半導體",
-    "晶圓",
-    "晶片",
-    "AI 模型",
-    "AI 算力",
-    "Jalapeño"
-   ]
-  },
-  {
-   "title": "CEO也要失業了？澳洲投資機構驚傳不補聘執行長 改由AI與合夥人共同決策",
-   "link": "https://www.techbang.com/posts/136264-australian-firm-replaces-ceo-with-ai",
-   "date": "2026-12-31T07:15:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "多鄰國跌深 分析師看好潛力、AI 助降營運成本",
-   "link": "https://finance.technews.tw/2026/12/31/duolingo-stock-is-down-nearly-70-from-its-peak-why-its-a-smart-bet-for-2027/",
-   "date": "2026-12-31T07:00:51.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "科技教育",
-    "財經",
-    "軟體、系統",
-    "Duolingo",
-    "多鄰國",
-    "語言學習"
-   ]
-  },
-  {
-   "title": "「現金為王」時代來臨？AI 網攻癱瘓數位支付，全球重新擁抱現金",
-   "link": "https://technews.tw/2026/12/31/ai-attack-cash-is-king/",
-   "date": "2026-12-31T06:36:03.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Fintech",
-    "支付方案",
-    "現金"
-   ]
-  },
-  {
-   "title": "AI 威脅加劇，美國公布傳統加密演算法淘汰時程",
-   "link": "https://technews.tw/2026/12/31/us-government-pqc/",
-   "date": "2026-12-31T05:36:52.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "PQC",
-    "Diffie-Hellman",
-    "傳統加密",
-    "數位簽章演算法",
-    "橢圓曲線配對",
-    "美國政府"
-   ]
-  },
-  {
-   "title": "傳 SpaceX 蒸餾 Claude 長達一年多，馬斯克嗆《紐時》「簡直是垃圾」",
-   "link": "https://www.inside.com.tw/article/43301-spacex-anthropic-claude-distillation-grok",
-   "date": "2026-12-31T04:46:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "人工智慧",
-    "AI",
-    "SpaceX",
-    "模型",
-    "Anthropic",
-    "xAI",
-    "蒸餾",
-    "Grok"
-   ]
-  },
-  {
-   "title": "AI 狂熱退燒及升息陰影籠罩，全球股市震盪迎接 2027 年",
-   "link": "https://finance.technews.tw/2026/12/31/ai-enthusiasm-fading-rate-hike-shadows-global-stock-market-volatility-2027/",
-   "date": "2026-12-31T04:40:22.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "國際金融",
-    "財經",
-    "AI 投資",
-    "Fed",
-    "升息",
-    "科技股",
-    "網路攻擊"
-   ]
-  },
-  {
-   "title": "美超微晶片走私案爆內幕，訴狀指輝達員工遭收買",
-   "link": "https://technews.tw/2026/12/31/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chips-to-reach-china-lawsuit-claims/",
-   "date": "2026-12-31T04:20:52.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Nvidia",
-    "半導體",
-    "國際貿易",
-    "晶片",
-    "美超微",
-    "走私",
-    "輝達"
-   ]
-  },
-  {
-   "title": "營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎",
-   "link": "https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/",
-   "date": "2026-12-31T03:40:04.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Gemini",
-    "Google",
-    "資訊安全",
-    "AI 模型",
-    "AI 競爭",
-    "Alphabet",
-    "SEC"
-   ]
-  },
-  {
-   "title": "全球 AI 研發算力需求持續升溫 GMI Cloud 攜手頂尖研究機構簽下逾 7 億美元協議",
-   "link": "https://www.inside.com.tw/article/43298-GMI%20Cloud",
-   "date": "2026-12-31T03:40:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "品牌",
-    "GPU",
-    "雲端基礎設施",
-    "AI 基礎設施",
-    "高效能算力",
-    "前沿人工智慧"
-   ]
-  },
-  {
-   "title": "華爾街知名分析師公布 2027 年五大科技股，亞馬遜取代輝達入列",
-   "link": "https://finance.technews.tw/2026/12/31/microsoft-palantir-apple-crowdstrike-and-amazon-are-dan-ives-top-tech-picks-for-2027/",
-   "date": "2026-12-31T03:30:06.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "半導體",
-    "網路",
-    "證券",
-    "財經",
-    "CrowdStrike",
-    "Dan Ives",
-    "Palantir"
-   ]
-  },
-  {
-   "title": "Epic 執行長：低品質 AI 遊戲難留住玩家，善用 AI 做出好遊戲的開發者將勝出",
-   "link": "https://technews.tw/2026/12/31/epic-ceo-doesnt-think-low-quality-vibe-coded-games-will-become-the-standard/",
-   "date": "2026-12-31T03:00:16.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "遊戲軟體",
-    "電子娛樂",
-    "AI 遊戲",
-    "Epic Games",
-    "Tim Sweeney",
-    "vibe coding"
-   ]
-  },
-  {
-   "title": "既是金主又是賣家！輝達深度綁定「Neocloud」生態圈，分析師預警 2027 年恐爆併購潮",
-   "link": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/",
-   "date": "2026-12-31T02:55:10.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "GPU",
-    "Nvidia",
-    "晶片",
-    "雲端",
-    "AI 基礎設施",
-    "CoreWeave",
-    "Neocloud"
-   ]
-  },
-  {
-   "title": "OpenAI 推出 GPT-Ada 殺入 3D 動畫界！寫程式模擬物理細節、連音效都能自動對齊",
-   "link": "https://www.techbang.com/posts/136204-openai-gpt-ada-3d-animation-creation",
-   "date": "2026-12-31T02:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ]
-  },
-  {
-   "title": "iOS 28 三大傳聞搶先看：多工與通知中心大改版、Siri 升級 AI 代理",
-   "link": "https://technews.tw/2026/12/31/ios-28-three-new-features/",
-   "date": "2026-12-31T02:10:27.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "Apple",
-    "iOS",
-    "軟體、系統",
-    "AI 代理",
-    "iOS 28",
-    "Siri AI",
-    "多工設計"
-   ]
-  },
-  {
-   "title": "歐盟研究整合雙相浸沒式液冷與熱泵，提高AI資料中心廢熱再利用效率",
-   "link": "https://www.ithome.com.tw/news/181854",
-   "date": "2026-12-30T22:12:44.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
-   "link": "https://www.ithome.com.tw/news/181856",
-   "date": "2026-12-30T22:12:10.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
-   "link": "https://www.ithome.com.tw/news/181849",
-   "date": "2026-12-30T21:12:32.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "南韓已完成約3千個核心系統資安檢查，明年1月將提前部署自主資安AI模型",
-   "link": "https://www.ithome.com.tw/news/181845",
-   "date": "2026-12-30T20:12:29.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "傳Anthropic阻止駭客竊取Claude程式碼、敏感資料的行動",
-   "link": "https://www.ithome.com.tw/news/181836",
-   "date": "2026-12-30T18:12:23.000Z",
-   "source": "iThome"
-  },
-  {
-   "title": "美國政府首度點名受AI威脅的密碼演算法，呼籲加速移轉至後量子密碼學",
-   "link": "https://www.ithome.com.tw/news/181835",
-   "date": "2026-12-30T17:12:16.000Z",
-   "source": "iThome"
-  }
- ],
+ "items": [],
  "done": [
   {
    "link": "https://www.ithome.com.tw/news/181421",
@@ -2599,6 +2252,118 @@
   {
    "link": "https://technews.tw/2026/12/31/jensen-huang-singapore-megaspeed-820m-deal-bypasses-us-chip-ban/",
    "at": "2026-12-31T11:55:20.263Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181835",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181836",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181845",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181849",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181856",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.ithome.com.tw/news/181854",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/ios-28-three-new-features/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136204-openai-gpt-ada-3d-animation-creation",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/epic-ceo-doesnt-think-low-quality-vibe-coded-games-will-become-the-standard/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/31/microsoft-palantir-apple-crowdstrike-and-amazon-are-dan-ives-top-tech-picks-for-2027/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43298-GMI%20Cloud",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chips-to-reach-china-lawsuit-claims/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/31/ai-enthusiasm-fading-rate-hike-shadows-global-stock-market-volatility-2027/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43301-spacex-anthropic-claude-distillation-grok",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/us-government-pqc/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/ai-attack-cash-is-king/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/31/duolingo-stock-is-down-nearly-70-from-its-peak-why-its-a-smart-bet-for-2027/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136264-australian-firm-replaces-ceo-with-ai",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.inside.com.tw/article/43302-google-pixel-camera-coach-discontinued",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136224-south-korea-public-sector-ai-call-response-guidelines",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://www.techbang.com/posts/136237-intel-crescent-island-ces-2027-xe5-18ap-roadmap",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+   "at": "2027-01-01T11:48:51.181Z"
+  },
+  {
+   "link": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+   "at": "2027-01-01T11:48:51.181Z"
   }
  ]
 }
