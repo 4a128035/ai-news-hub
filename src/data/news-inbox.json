@@ -1,9 +1,57 @@
 {
- "updatedAt": "2026-12-31T16:50:18.933Z",
+ "updatedAt": "2027-01-01T02:18:30.239Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+   "link": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+   "date": "2027-01-01T02:00:20.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Nvidia",
+    "軟體、系統",
+    "AI",
+    "Cuda",
+    "輝達"
+   ]
+  },
+  {
+   "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+   "link": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+   "date": "2027-01-01T01:30:39.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "Amazon",
+    "數位內容",
+    "數位廣告",
+    "2D 平面",
+    "AI 垃圾",
+    "AI 生成",
+    "世界模型"
+   ]
+  },
+  {
+   "title": "Intel下一代資料中心GPU路線圖曝光！搭載Xe5架構與18A-P製程，Crescent Island推論卡效能直指輝達Blackwell",
+   "link": "https://www.techbang.com/posts/136237-intel-crescent-island-ces-2027-xe5-18ap-roadmap",
+   "date": "2027-01-01T01:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI代理人打電話超煩？南韓政府發布緊急指南：遇到不表明身份或亂盧的AI，客服可直接掛斷！",
+   "link": "https://www.techbang.com/posts/136224-south-korea-public-sector-ai-call-response-guidelines",
+   "date": "2026-12-31T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
   {
    "title": "使用率不高！Google 將取消 Pixel 手機 AI「拍照指導」功能",
    "link": "https://www.inside.com.tw/article/43302-google-pixel-camera-coach-discontinued",
