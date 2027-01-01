@@ -1,254 +1,154 @@
 {
- "updatedAt": "2027-01-01T02:18:30.239Z",
+ "updatedAt": "2027-01-01T16:57:49.735Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂",
+   "link": "https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/",
+   "date": "2027-01-01T08:45:48.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "財經",
+    "AI 失業",
+    "AI 投資",
+    "估值修正"
+   ]
+  },
+  {
+   "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+   "link": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+   "date": "2027-01-01T07:45:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "汽車科技",
+    "AI 駕駛",
+    "DrivingBench",
+    "Gemini",
+    "GPT-6 Astra",
+    "Model 3",
+    "實體 AI"
+   ]
+  },
+  {
+   "title": "美超微 AI 晶片走私案，股東訴訟指 NVIDIA 員工涉嫌收賄、梁見後可能知情",
+   "link": "https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit",
+   "date": "2027-01-01T07:43:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "半導體",
+    "科技政策與法律",
+    "晶片",
+    "NVIDIA",
+    "Supermicro",
+    "美超微",
+    "出口管制"
+   ]
+  },
+  {
+   "title": "摩托羅拉 Moto AI Pin 智慧吊墜規格流出！1600 萬畫素鏡頭與實體隱私蓋，挑戰 CES 2027",
+   "link": "https://www.techbang.com/posts/136210-motorola-moto-ai-pin-smart-pendant-ces-2027",
+   "date": "2027-01-01T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Claude Code 創辦人公開 12 項工作秘訣：95% 工作交給 Projects，AI 自己寫程式、測試與維護",
+   "link": "https://www.techbang.com/posts/136111-claude-code-founder-12-tips-95-percent-ai-projects",
+   "date": "2027-01-01T06:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "AI 下一個戰場是 CPU？SemiAnalysis 看好 AMD 2027 年稱霸，力壓 NVIDIA、Intel",
+   "link": "https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027",
+   "date": "2027-01-01T04:47:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "半導體",
+    "人工智慧",
+    "晶片",
+    "AI Agent",
+    "AI",
+    "CPU",
+    "伺服器",
+    "AMD"
+   ]
+  },
+  {
+   "title": "美航管 AI 系統被控瞎指揮，吹哨者批：這種建議根本是拿人命開玩笑",
+   "link": "https://www.techbang.com/posts/136074-faa-ai-tool-safety-risks-whistleblower",
+   "date": "2027-01-01T04:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+   "link": "https://www.ithome.com.tw/news/181859",
+   "date": "2027-01-01T04:01:07.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "英前大臣只靠iPhone搭配AI，幾小時就開發出「末日App」還能自動演算避難清單",
+   "link": "https://www.techbang.com/posts/136257-uk-minister-ai-emergency-app",
+   "date": "2027-01-01T03:11:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+   "link": "https://www.ithome.com.tw/news/181858",
+   "date": "2027-01-01T03:01:19.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+   "link": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+   "date": "2027-01-01T03:00:30.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "科技政策",
+    "資訊安全",
+    "AI 攻擊",
+    "網路攻擊",
+    "美國政府",
+    "資安"
+   ]
+  },
+  {
+   "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+   "link": "https://www.ithome.com.tw/news/181862",
+   "date": "2026-12-31T19:01:38.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+   "link": "https://www.ithome.com.tw/news/181861",
+   "date": "2026-12-31T18:01:08.000Z",
+   "source": "iThome"
+  },
+  {
+   "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+   "link": "https://www.ithome.com.tw/news/181860",
+   "date": "2026-12-31T17:01:08.000Z",
+   "source": "iThome"
+  }
+ ],
  "done": [
-  {
-   "link": "https://www.ithome.com.tw/news/181421",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135830-openai-chatgpt-agent-email-restaurant-booking",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181422",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/google-launches-upgraded-gemini-live-1-just-14-days-after-its-last-audio-model/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/17/personal-info-leaked-from-2-more-banks-in-hacks/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135769-fujifilm-warns-ai-firmware-bricks-cameras",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135847-anthropic-debunks-fake-employee-resignation-letter",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135348-microsoft-copilot-returns-win11-taskbar-search",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/17/gemini-titanium/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181415",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181426",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181430",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181437",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181448",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181446",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181454",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181447",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181456",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/us-senators-investigate-nvidia-chips-china-taiwan/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/17/global-memory-supply-will-still-be-insufficient-in-2030/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/ai-fobo-anxiety/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/17/cybersecurity/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/17/anthropic-economic-index-productivity-up-pay-flat/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/south-korea-ai-agent-competition-heats-up/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/17/ai-disruption-hits-advertising-industry-and-weighs-on-european-media-stocks/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/google-flow-upgrade/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181418",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/ai-makes-mathematicians-useful-not-obsolete/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/ai-singularity-arrived/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/in-the-ai-%e2%80%8b%e2%80%8bera-the-value-of-judgment-rises-senior-level-job-openings-in-the-u-s-surge-by-20/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.inside.com.tw/article/43196-anthropic-17-billion-nvidia-chip-debt-financing",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.inside.com.tw/article/43197-arm-anthropic-mhs-ai-agents-robots",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135676-google-gemini-notebook-update-93-less-hallucination",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.inside.com.tw/article/43203-spacex-broadcom-custom-ai-chip-tsmc",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/china-ai-companies-computing-power-shortage-struggles/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135823-meta-tips-manage-ai-permissions-muse",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/17/anthropic-data-centre-partner-pays-steep-borrowing-cost-on-5bn-debt-sale/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/17/atlassian/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135840-stolen-nvidia-chips-recovered-us",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-17/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/us-democrats-plan-ai-electricity-tax/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135200-8-levels-of-ai-proficiency",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135893-trump-g20-opposes-international-ai-regulation",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/chevron-ai-power-microsoft-20-year-ppa/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/bytedance-ceo-ai-short-dramas/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/swiss-startup-weight-space-labs-theta-neural-network-foundation-model/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135860-south-korea-free-ai-domestic-models",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/us-ai-chip-smuggling-tracking-disable-rules/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/18/who-is-accountable-when-ai-writes-code-for-a-regulated-device/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181405",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181372",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/18/cutting-edge-ai-agent-exploits-loopholes/",
-   "at": "2026-12-18T12:04:53.059Z"
-  },
   {
    "link": "https://www.techbang.com/posts/135800-openai-gpt-6-3-astra-shredded-docs-frontend-agent",
    "at": "2026-12-19T10:55:54.378Z"
