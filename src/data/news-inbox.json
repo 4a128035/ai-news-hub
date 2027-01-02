@@ -1,9 +1,57 @@
 {
- "updatedAt": "2027-01-01T16:57:49.735Z",
+ "updatedAt": "2027-01-02T02:18:55.294Z",
  "failed": [
   "電腦王阿達"
  ],
  "items": [
+  {
+   "title": "科技高層替子女設螢幕界線，但不排斥孩子學 AI",
+   "link": "https://technews.tw/2027/01/02/tech-leaders-and-ceos-parenting-advice-on-screen-time-chores-and-ai/",
+   "date": "2027-01-02T01:30:17.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "名人談",
+    "科技教育",
+    "科技生活",
+    "AI 育兒",
+    "螢幕時間"
+   ]
+  },
+  {
+   "title": "AI 代理元年變資安噩夢！全球掀破千億美元併購潮，引爆 12 兆元防駭商機",
+   "link": "https://infosecu.technews.tw/2027/01/02/ai-hackers-cybersecurity-ma-boom-taiwan-stocks-rise/",
+   "date": "2027-01-02T01:00:13.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "PQC",
+    "財經",
+    "資訊安全",
+    "AI 代理",
+    "ARTEX",
+    "後量子密碼學",
+    "網路攻擊"
+   ]
+  },
+  {
+   "title": "AI找漏洞快到嚇死人！2026年iOS與Android修補量翻倍暴增，連老舊缺陷都被挖出來",
+   "link": "https://www.techbang.com/posts/136136-ai-drives-record-apple-ios-vulnerability-patches",
+   "date": "2027-01-02T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "Google AI晶片產量明年傳將追平輝達！Meta傳簽下大筆TPU算力租賃訂單",
+   "link": "https://www.techbang.com/posts/136267-google-ai-chips-catch-up-nvidia-meta-tpu-lease",
+   "date": "2027-01-01T23:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
   {
    "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂",
    "link": "https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/",
