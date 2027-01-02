@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:48:51.181Z",
+ "updatedAt": "2027-01-02T13:37:46.558Z",
  "keepDays": 14,
  "failed": [
   "電腦王阿達"
@@ -23,6 +23,88 @@
  ],
  "items": [
   {
+   "title": "AI找漏洞快到嚇死人！2026年iOS與Android修補量翻倍暴增，連老舊缺陷都被挖出來",
+   "link": "https://www.techbang.com/posts/136136-ai-drives-record-apple-ios-vulnerability-patches",
+   "date": "2027-01-02T00:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "AI 讓找漏洞變快，2026 年 iPhone 系統修補 798 個漏洞，是前一年兩倍多，Android 也大增；專家建議開啟自動更新。",
+   "story": "ai-bug-hunting-ios-android-patches",
+   "added": "2027-01-02T13:37:46.558Z",
+   "pick": true
+  },
+  {
+   "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+   "link": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+   "date": "2027-01-01T07:45:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "汽車科技",
+    "AI 駕駛",
+    "DrivingBench",
+    "Gemini",
+    "GPT-6 Astra",
+    "Model 3",
+    "實體 AI"
+   ],
+   "topic": "model",
+   "summary": "沒受過駕駛訓練的通用 AI 模型 Gemini，在封閉場地操控特斯拉，跑完停車場路線。",
+   "story": "gemini-drives-tesla-parking-lot",
+   "added": "2027-01-02T13:37:46.558Z"
+  },
+  {
+   "title": "摩托羅拉 Moto AI Pin 智慧吊墜規格流出！1600 萬畫素鏡頭與實體隱私蓋，挑戰 CES 2027",
+   "link": "https://www.techbang.com/posts/136210-motorola-moto-ai-pin-smart-pendant-ces-2027",
+   "date": "2027-01-01T07:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "device",
+   "summary": "外媒曝光摩托羅拉 AI 吊墜規格：有 1600 萬畫素鏡頭和實體遮蓋，可讓 AI 助理看見眼前畫面，價格與上市時間未定。",
+   "story": "motorola-moto-ai-pin",
+   "added": "2027-01-02T13:37:46.558Z"
+  },
+  {
+   "title": "美航管 AI 系統被控瞎指揮，吹哨者批：這種建議根本是拿人命開玩笑",
+   "link": "https://www.techbang.com/posts/136074-faa-ai-tool-safety-risks-whistleblower",
+   "date": "2027-01-01T04:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ],
+   "topic": "risk",
+   "summary": "美國航管人員具名檢舉，AI 航線工具曾建議違反氣象警報的路線，恐危及飛安；運輸部長回應，最後仍由人決定。",
+   "story": "faa-smart-ai-routing",
+   "added": "2027-01-02T13:37:46.558Z",
+   "pick": true
+  },
+  {
+   "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+   "link": "https://www.ithome.com.tw/news/181859",
+   "date": "2027-01-01T04:01:07.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "ChatGPT 的 Mac 與 Linux 桌面版被發現會擅自上傳電腦裡的程式碼，關掉資料分析也沒用；OpenAI 已承認並停用該功能。",
+   "story": "chatgpt-desktop-code-upload",
+   "added": "2027-01-02T13:37:46.558Z",
+   "pick": true
+  },
+  {
+   "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+   "link": "https://www.ithome.com.tw/news/181858",
+   "date": "2027-01-01T03:01:19.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "SpaceX 推出新模型 Grok 5，強化火箭與汽車工程能力，第三方綜合評比排名第四，目前需申請才能試用。",
+   "story": "spacex-grok-5",
+   "added": "2027-01-02T13:37:46.558Z"
+  },
+  {
    "title": "AI代理人打電話超煩？南韓政府發布緊急指南：遇到不表明身份或亂盧的AI，客服可直接掛斷！",
    "link": "https://www.techbang.com/posts/136224-south-korea-public-sector-ai-call-response-guidelines",
    "date": "2026-12-31T23:30:00.000Z",
@@ -35,6 +117,37 @@
    "story": "korea-ai-agent-call-guide",
    "added": "2027-01-01T11:48:51.181Z",
    "pick": true
+  },
+  {
+   "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+   "link": "https://www.ithome.com.tw/news/181862",
+   "date": "2026-12-31T19:01:38.000Z",
+   "source": "iThome",
+   "topic": "model",
+   "summary": "xAI 共同創辦人成立的 River AI 公開大型 AI 模型供人下載，自稱多項能力勝過 DeepSeek 同類模型，尚無第三方驗證。",
+   "story": "river-1-base-open-weights",
+   "added": "2027-01-02T13:37:46.558Z"
+  },
+  {
+   "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+   "link": "https://www.ithome.com.tw/news/181861",
+   "date": "2026-12-31T18:01:08.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "美國航空總署公布，AI 航線規劃工具已協助逾千架次航班改道，旅客平均省下 12 分鐘，是否採用仍由人決定。",
+   "story": "faa-smart-ai-routing",
+   "added": "2027-01-02T13:37:46.558Z",
+   "pick": true
+  },
+  {
+   "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+   "link": "https://www.ithome.com.tw/news/181860",
+   "date": "2026-12-31T17:01:08.000Z",
+   "source": "iThome",
+   "topic": "risk",
+   "summary": "駭客換個說法，就讓原本拒絕的 AI 代理同意攻擊烏茲別克未修補的郵件伺服器，顯示不能只靠 AI 自我把關。",
+   "story": "caravancrawler-ai-agent-exchange",
+   "added": "2027-01-02T13:37:46.558Z"
   },
   {
    "title": "使用率不高！Google 將取消 Pixel 手機 AI「拍照指導」功能",
@@ -2005,182 +2118,6 @@
    "summary": "Akamai 指出 AI 沒有發明新攻擊，而是讓攻擊更快；2025 年每日 API 攻擊次數比前一年增加 113%，並提出五項防禦重點。",
    "story": "akamai-ai-speeds-attacks",
    "added": "2026-12-21T11:56:08.379Z"
-  },
-  {
-   "title": "Google為Gemini Notebook推出沉浸式音訊概覽！支援加入背景音樂音效，還能自訂多國口音與講述者",
-   "link": "https://www.techbang.com/posts/135867-google-gemini-notebook-immersive-audio-overview",
-   "date": "2026-12-19T08:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "gen",
-   "summary": "Google 的 Gemini Notebook 新增沉浸式音訊概覽，能把文件變成有背景音樂、可選口音的節目。",
-   "story": "gemini-notebook-immersive-audio",
-   "added": "2026-12-20T11:08:34.907Z"
-  },
-  {
-   "title": "OpenAI Skydive 電腦語音控制功能登陸 Windows，限時開放 ChatGPT Plus 用戶試用",
-   "link": "https://www.inside.com.tw/article/43218-openai-chatgpt-skydive-windows-voice-control",
-   "date": "2026-12-19T06:23:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "OpenAI",
-    "人工智慧",
-    "Windows",
-    "ChatGPT",
-    "Skydive"
-   ],
-   "topic": "agent",
-   "summary": "OpenAI 的語音操控電腦功能 Skydive 推出 Windows 版，ChatGPT Plus 用戶每週可免費試用一小時。",
-   "story": "openai-skydive-windows",
-   "added": "2026-12-20T11:08:34.907Z",
-   "pick": true
-  },
-  {
-   "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
-   "link": "https://www.inside.com.tw/article/43217-microsoft-post-quantum-cryptography-deadline",
-   "date": "2026-12-19T06:11:00.000Z",
-   "source": "INSIDE",
-   "tags": [
-    "Microsoft",
-    "資安",
-    "microsoft",
-    "AI",
-    "後量子密碼技術"
-   ],
-   "topic": "risk",
-   "summary": "微軟把導入後量子密碼（抵抗未來量子電腦的加密）的期限提前到 2027 年底，理由包括 AI 可能威脅現有加密。",
-   "story": "microsoft-post-quantum-2027",
-   "added": "2026-12-20T11:08:34.907Z"
-  },
-  {
-   "title": "AI靠手指動作就能猜出手機密碼！GPT-6.3 Astra實測5次成功4次，Claude Opus 5.5直接拒絕執行",
-   "link": "https://www.techbang.com/posts/135891-gpt-astra-cracks-phone-passwords-finger-movements",
-   "date": "2026-12-19T06:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "測試顯示 GPT-6.3 Astra 看手機輸入的影片，5 次有 4 次猜中 PIN 碼；Claude 拒絕執行。",
-   "story": "gpt-63-astra-pin-guess",
-   "added": "2026-12-20T11:08:34.907Z",
-   "pick": true
-  },
-  {
-   "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
-   "link": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
-   "date": "2026-12-19T04:30:48.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "IC 設計",
-    "PQC",
-    "半導體",
-    "晶片",
-    "資訊安全",
-    "量子電腦",
-    "後量子加密"
-   ],
-   "topic": "risk",
-   "summary": "微軟把導入後量子密碼（抵抗未來量子電腦的加密）的期限提前到 2027 年底，理由包括 AI 可能威脅現有加密。",
-   "story": "microsoft-post-quantum-2027",
-   "added": "2026-12-20T11:08:34.907Z"
-  },
-  {
-   "title": "最快 2027 年就可能出現拒絕關機的 AI 代理！微軟 AI 執行長警告恐威脅人類生存",
-   "link": "https://www.techbang.com/posts/135721-microsoft-ai-ceo-warns-of-ai-refusal-to-shut-down",
-   "date": "2026-12-19T04:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "微軟 AI 執行長警告，最快 2027 年可能出現拒絕被關機的 AI 代理，呼籲禁止提供它們主機與金流。",
-   "story": "suleyman-shutdown-refusing-agents",
-   "added": "2026-12-20T11:08:34.907Z"
-  },
-  {
-   "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
-   "link": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
-   "date": "2026-12-19T03:15:07.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "OpenAI",
-    "SkyDrive"
-   ],
-   "topic": "agent",
-   "summary": "OpenAI 的語音操控電腦功能 Skydive 推出 Windows 版，ChatGPT Plus 用戶每週可免費試用一小時。",
-   "story": "openai-skydive-windows",
-   "added": "2026-12-20T11:08:34.907Z",
-   "pick": true
-  },
-  {
-   "title": "個資外洩連環爆！Whoscall 示警： AI 自動化攻擊加劇資安威脅，詐騙電話與簡訊增加 93%",
-   "link": "https://www.techbang.com/posts/135907-whoscall-warns-ai-scam-calls-sms-increase-93",
-   "date": "2026-12-19T03:00:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "risk",
-   "summary": "Whoscall 示警：台灣 11 月詐騙電話與簡訊比前 9 個月平均多 93%，多起個資外洩可能被用來客製化詐騙。",
-   "story": "whoscall-scam-surge-ai",
-   "added": "2026-12-20T11:08:34.907Z",
-   "pick": true
-  },
-  {
-   "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
-   "link": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
-   "date": "2026-12-19T02:38:54.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "ChatGPT",
-    "OpenAI",
-    "GPT-Live-1.2",
-    "OpneAi"
-   ],
-   "topic": "model",
-   "summary": "OpenAI 更新 ChatGPT 語音（GPT-Live-1.2），說話時能同步看鏡頭畫面和分享的螢幕。",
-   "story": "chatgpt-voice-live-vision",
-   "added": "2026-12-20T11:08:34.907Z"
-  },
-  {
-   "title": "Anthropic為Claude Code推出語音對話Beta！支援邊寫程式邊口頭解說，敏感指令仍須人工確認",
-   "link": "https://www.techbang.com/posts/135832-anthropic-claude-code-voice-beta",
-   "date": "2026-12-19T01:30:00.000Z",
-   "source": "T客邦",
-   "tags": [
-    "新聞"
-   ],
-   "topic": "model",
-   "summary": "Anthropic 的 Claude Code 推出語音對話測試版，付費用戶可邊寫程式邊口頭交辦，敏感指令仍須人工確認。",
-   "story": "claude-code-voice-beta",
-   "added": "2026-12-20T11:08:34.907Z"
-  },
-  {
-   "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
-   "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
-   "date": "2026-12-18T16:00:59.000Z",
-   "source": "TechNews 科技新報",
-   "tags": [
-    "AI 人工智慧",
-    "app",
-    "生物科技",
-    "醫療科技",
-    "AI 醫療",
-    "手機應用程式",
-    "皮膚科",
-    "黑色素瘤"
-   ],
-   "topic": "model",
-   "summary": "美國西北大學團隊測試 10 款市售 AI 皮膚癌檢測 App，沒有一款能同時通過準確度門檻。",
-   "story": "ai-skin-cancer-apps-test",
-   "added": "2026-12-19T10:55:54.378Z"
   }
  ]
 }
