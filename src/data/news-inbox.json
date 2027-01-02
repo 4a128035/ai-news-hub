@@ -1,158 +1,121 @@
 {
- "updatedAt": "2027-01-02T02:18:55.294Z",
+ "updatedAt": "2027-01-02T15:54:24.970Z",
  "failed": [
   "電腦王阿達"
  ],
- "items": [],
+ "items": [
+  {
+   "title": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+   "link": "https://technews.tw/2027/01/02/fan-spends-2000-on-kling-to-animate-demon-slayer-finale-ahead-of-official-release-as-ai-copyright-infringement-becomes-a-nightmare-for-japans-anime-industry/",
+   "date": "2027-01-02T07:45:10.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "數位內容",
+    "Youtube",
+    "侵權",
+    "動畫電影",
+    "版權",
+    "鬼滅之刃"
+   ]
+  },
+  {
+   "title": "從 MIT 輟學生到 Meta 首位 AI 長，汪滔不到十年的崛起之路",
+   "link": "https://technews.tw/2027/01/02/how-alexandr-wang-rose-from-scale-ai-founder-to-meta-chief-ai-officer/",
+   "date": "2027-01-02T07:30:20.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "人力資源",
+    "職場",
+    "AI 長",
+    "Meta",
+    "Scale AI",
+    "汪滔"
+   ]
+  },
+  {
+   "title": "攻擊者濫用開源多代理滲透測試框架，16 小時入侵 37 個政府及企業系統",
+   "link": "https://infosecu.technews.tw/2027/01/02/ai-hacking-agents-break-into-dozens-of-government-and-business-systems-in-just-16-hours/",
+   "date": "2027-01-02T07:00:52.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "網路",
+    "資訊安全",
+    "AI 代理",
+    "Group-IB",
+    "PentestCode",
+    "密罐",
+    "滲透測試"
+   ]
+  },
+  {
+   "title": "AI 引爆企業搶錢潮！台灣 2026 發債、聯貸、中小企業放款三創新高",
+   "link": "https://finance.technews.tw/2027/01/02/corporations-scrambling-for-cash/",
+   "date": "2027-01-02T06:12:45.000Z",
+   "source": "TechNews 科技新報",
+   "tags": [
+    "AI 人工智慧",
+    "公司治理",
+    "半導體",
+    "國際金融",
+    "財經",
+    "中小企業放款",
+    "企業聯貸",
+    "央行升息"
+   ]
+  },
+  {
+   "title": "Google TPU 加速追趕 NVIDIA，單季 AI 晶片出貨算力占比首破 25%",
+   "link": "https://www.inside.com.tw/article/43307-google-tpu-nvidia-ai-compute-market-share-2026",
+   "date": "2027-01-02T04:57:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "Google",
+    "半導體",
+    "晶片",
+    "NVIDIA",
+    "TPU",
+    "AI 晶片",
+    "AI 算力"
+   ]
+  },
+  {
+   "title": "Claude 隱私爭議延燒！Anthropic 遭提集體訴訟，另證實誤傳私人對話標題長達約兩年半",
+   "link": "https://www.inside.com.tw/article/43306-anthropic-claude-privacy-lawsuit-umber-finch-sift",
+   "date": "2027-01-02T03:40:00.000Z",
+   "source": "INSIDE",
+   "tags": [
+    "人工智慧",
+    "資安",
+    "隱私",
+    "Anthropic",
+    "Claude",
+    "間諜程式"
+   ]
+  },
+  {
+   "title": "解決了眼前的問題，卻丟失了長遠的智力？陶哲軒示警：AI竟是知識界的「垃圾食物」",
+   "link": "https://www.techbang.com/posts/136181-terence-tao-ai-cognitive-obesity-math-gyms",
+   "date": "2027-01-02T03:00:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  },
+  {
+   "title": "OpenAI揭露7款未公開內部模型！ECI能力分數單年狂飆22.3點，研發迭代縮短至每四週一版",
+   "link": "https://www.techbang.com/posts/136150-openai-reveals-7-internal-models-eci-jump",
+   "date": "2027-01-02T02:30:00.000Z",
+   "source": "T客邦",
+   "tags": [
+    "新聞"
+   ]
+  }
+ ],
  "done": [
-  {
-   "link": "https://www.techbang.com/posts/135800-openai-gpt-6-3-astra-shredded-docs-frontend-agent",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.inside.com.tw/article/43208-gpt-6-3-astra-shredded-document-mosaic-reconstruction-privacy",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181476",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/18/chatgpt-privacy-risks/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135861-openai-chat-work-merger-chatgpt-reasoning-codex-sharing",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135934-claude-quick-write-voice-input-interpretation",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181466",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/18/out-of-otp-begins/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181480",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181478",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181485",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181483",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181458",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/18/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.inside.com.tw/article/43189-claude-home-screen-widgets-ios-android-beta-pro-max-ultra-connected-app-usage-limits",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/us-telegram-taiwan-ai-chip-smuggling-hub/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/meta-enterprise-ai-strategy/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://ccc.technews.tw/2026/12/18/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/ai-cuts-fusion-plasma-analysis-from-hours-to-seconds/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/microsoft-withheld-copilot-figure-after-seat-growth-slowed-sharply/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.ithome.com.tw/news/181464",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/openai-ex-researcher-warns-pause-superintelligence-training-decades-safety-theater/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/ben-affleck-says-ai-isnt-conscious-its-floating-point-calculations/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/muse-on-ai-glasses-is-starting-to-roll-out-in-the-us-only/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://infosecu.technews.tw/2026/12/18/us-banks-ai-cyberattacks-state-espionage-china/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135521-openai-vs-anthropic-culture-differences",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/rightback-ai-japanese-users-spend-3x-more-daily-chats/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/18/hwacom-ai-pqc/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
-  {
-   "link": "https://www.techbang.com/posts/135911-athub-technology-gisa-listing-ai-transformation",
-   "at": "2026-12-19T10:55:54.378Z"
-  },
   {
    "link": "https://www.techbang.com/posts/135907-whoscall-warns-ai-scam-calls-sms-increase-93",
    "at": "2026-12-20T11:08:34.907Z"
